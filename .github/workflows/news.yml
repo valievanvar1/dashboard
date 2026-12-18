@@ -1,0 +1,42 @@
+name: news
+
+on:
+  schedule:
+    - cron: "40 8 * * *"   # 05:40 Буэнос-Айрес
+    - cron: "10 16 * * *"  # 13:10 Буэнос-Айрес
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - topics.json
+      - scripts/fetch_news.py
+      - .github/workflows/news.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch news
+        run: python scripts/fetch_news.py
+      - name: Commit news.json
+        run: |
+          git config user.name "anvar-os-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.json
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "news: $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git push
+          fi
