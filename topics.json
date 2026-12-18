@@ -1,0 +1,9 @@
+{
+  "per_topic": 8,
+  "topics": [
+    { "id": "ml", "name": "Mercado Libre", "query": "\"Mercado Libre\" vendedores OR envíos OR comisiones", "lang": "es" },
+    { "id": "ar", "name": "Аргентина: деньги", "query": "dólar blue OR inflación OR importaciones Argentina", "lang": "es" },
+    { "id": "china", "name": "Импорт из Китая", "query": "importar de China Argentina courier OR aduana OR AFIP OR ARCA", "lang": "es" },
+    { "id": "ai", "name": "AI-агенты", "query": "Claude OR Anthropic OR \"AI-агенты\" OR \"Hermes Agent\"", "lang": "ru" }
+  ]
+}

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anvar OS · утро</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+  :root {
+    --bg: #0d0f12;
+    --panel: #15181d;
+    --panel-2: #1b1f26;
+    --line: #262b33;
+    --text: #e8eaed;
+    --muted: #8b929c;
+    --accent: #f5a524;
+    --up: #3ccf8e;
+    --down: #ff6b6b;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  a { color: inherit; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 24px 20px 40px; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+  .hello { font-size: 28px; font-weight: 650; letter-spacing: -0.02em; }
+  .date { color: var(--muted); margin-top: 4px; text-transform: capitalize; }
+  .brand { color: var(--muted); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(12, 1fr); }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; min-width: 0; }
+  .panel h2 { margin: 0 0 14px; font-size: 12px; font-weight: 600; color: var(--muted); letter-spacing: .12em; text-transform: uppercase;
+    display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .panel h2 small { font-weight: 400; letter-spacing: 0; text-transform: none; font-size: 12px; }
+  .c-4 { grid-column: span 4; } .c-5 { grid-column: span 5; } .c-7 { grid-column: span 7; } .c-8 { grid-column: span 8; } .c-12 { grid-column: span 12; }
+  @media (max-width: 900px) { .c-4, .c-5, .c-7, .c-8 { grid-column: span 12; } }
+
+  /* clock */
+  .bigtime { font-size: 54px; font-weight: 600; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; line-height: 1; }
+  .bigtime .sec { font-size: 22px; color: var(--muted); margin-left: 4px; }
+  .zones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 18px; }
+  .zone { background: var(--panel-2); border-radius: 10px; padding: 8px 10px; }
+  .zone .n { color: var(--muted); font-size: 12px; }
+  .zone .t { font-size: 18px; font-variant-numeric: tabular-nums; }
+
+  /* weather */
+  .wnow { display: flex; align-items: center; gap: 14px; }
+  .wicon { font-size: 44px; line-height: 1; }
+  .wtemp { font-size: 44px; font-weight: 600; letter-spacing: -0.02em; }
+  .wdesc { color: var(--muted); }
+  .wmeta { display: flex; gap: 14px; flex-wrap: wrap; color: var(--muted); font-size: 13px; margin-top: 10px; }
+  .wdays { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; }
+  .wday { background: var(--panel-2); border-radius: 10px; padding: 8px 10px; text-align: center; }
+  .wday .d { color: var(--muted); font-size: 12px; text-transform: capitalize; }
+  .wday .i { font-size: 20px; }
+  .wday .r { font-variant-numeric: tabular-nums; font-size: 13px; }
+
+  /* rates */
+  .rates { display: grid; gap: 8px; }
+  .rate { display: flex; justify-content: space-between; align-items: baseline; background: var(--panel-2); border-radius: 10px; padding: 10px 12px; }
+  .rate .n { color: var(--muted); font-size: 13px; }
+  .rate .v { font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .rate .s { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; margin-left: 6px; font-weight: 400; }
+  .up { color: var(--up) !important; } .down { color: var(--down) !important; }
+
+  /* tasks */
+  .addrow { display: flex; gap: 8px; margin-bottom: 12px; }
+  .addrow input, .addrow select { background: var(--panel-2); color: var(--text); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; font: inherit; }
+  .addrow input { flex: 1; min-width: 0; }
+  .btn { background: var(--accent); color: #111; border: 0; border-radius: 10px; padding: 9px 14px; font: inherit; font-weight: 600; cursor: pointer; }
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+  .tab { background: transparent; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+  .tab.on { background: var(--panel-2); color: var(--text); border-color: #3a414c; }
+  .tab .cnt { opacity: .6; margin-left: 4px; }
+  ul.tasks { list-style: none; margin: 0; padding: 0; }
+  ul.tasks li { display: flex; align-items: center; gap: 10px; padding: 8px 4px; border-bottom: 1px solid var(--line); }
+  ul.tasks li:last-child { border-bottom: 0; }
+  ul.tasks input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--accent); flex: none; }
+  ul.tasks .txt { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+  ul.tasks li.done .txt { color: var(--muted); text-decoration: line-through; }
+  .mini { background: transparent; border: 0; color: var(--muted); cursor: pointer; font-size: 13px; padding: 2px 4px; }
+  .mini:hover { color: var(--text); }
+  .empty { color: var(--muted); font-size: 14px; padding: 8px 4px; }
+
+  /* news */
+  .news { display: grid; gap: 2px; }
+  .item { display: block; text-decoration: none; padding: 10px 4px; border-bottom: 1px solid var(--line); }
+  .item:last-child { border-bottom: 0; }
+  .item .t { font-weight: 500; }
+  .item:hover .t { color: var(--accent); }
+  .item .m { color: var(--muted); font-size: 12px; margin-top: 2px; }
+
+  footer { color: var(--muted); font-size: 12px; margin-top: 22px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <div class="hello" id="hello">Доброе утро, Анвар</div>
+      <div class="date" id="today">—</div>
+    </div>
+    <div class="brand">Anvar OS · Buenos Aires</div>
+  </header>
+
+  <div class="grid">
+    <section class="panel c-4">
+      <h2>Время <small>Буэнос-Айрес</small></h2>
+      <div class="bigtime"><span id="t-main">--:--</span><span class="sec" id="t-sec">--</span></div>
+      <div class="zones">
+        <div class="zone"><div class="n">Москва</div><div class="t" id="t-msk">--:--</div></div>
+        <div class="zone"><div class="n">Пекин</div><div class="t" id="t-cn">--:--</div></div>
+        <div class="zone"><div class="n">Сан-Паулу</div><div class="t" id="t-sp">--:--</div></div>
+      </div>
+    </section>
+
+    <section class="panel c-4">
+      <h2>Погода <small id="w-upd"></small></h2>
+      <div class="wnow">
+        <div class="wicon" id="w-icon">·</div>
+        <div>
+          <div class="wtemp" id="w-temp">—</div>
+          <div class="wdesc" id="w-desc">загружаю…</div>
+        </div>
+      </div>
+      <div class="wmeta">
+        <span>Ощущается <b id="w-feels">—</b></span>
+        <span>Влажность <b id="w-hum">—</b></span>
+        <span>Ветер <b id="w-wind">—</b></span>
+      </div>
+      <div class="wdays" id="w-days"></div>
+    </section>
+
+    <section class="panel c-4">
+      <h2>Курсы <small id="r-upd"></small></h2>
+      <div class="rates">
+        <div class="rate"><span class="n">USD/ARS blue</span><span class="v" id="r-blue">—</span></div>
+        <div class="rate"><span class="n">USD/ARS oficial</span><span class="v" id="r-ofi">—</span></div>
+        <div class="rate"><span class="n">USD/RUB</span><span class="v" id="r-rub">—</span></div>
+        <div class="rate"><span class="n">USD/CNY</span><span class="v" id="r-cny">—</span></div>
+        <div class="rate"><span class="n">BTC/USDT</span><span class="v" id="r-btc">—</span></div>
+      </div>
+    </section>
+
+    <section class="panel c-5">
+      <h2>Задачи <small>хранятся только в этом браузере</small></h2>
+      <form class="addrow" id="t-form" autocomplete="off">
+        <input id="t-input" placeholder="Новая задача…" maxlength="300">
+        <select id="t-list" aria-label="Список">
+          <option value="today">Сегодня</option>
+          <option value="inbox">Inbox</option>
+          <option value="later">Потом</option>
+        </select>
+        <button class="btn" type="submit">+</button>
+      </form>
+      <div class="tabs" id="t-tabs"></div>
+      <ul class="tasks" id="t-ul"></ul>
+    </section>
+
+    <section class="panel c-7">
+      <h2>Новости <small id="n-upd"></small></h2>
+      <div class="tabs" id="n-tabs"></div>
+      <div class="news" id="n-list"><div class="empty">загружаю…</div></div>
+    </section>
+  </div>
+
+  <footer>
+    <span>Погода: Open-Meteo · ARS: DolarApi · RUB/CNY: currency-api · BTC: Binance</span>
+    <span>Новости обновляются GitHub Action каждое утро</span>
+  </footer>
+</div>
+
+<script>
+(() => {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const TZ = "America/Argentina/Buenos_Aires";
+
+  /* ---------- storage (safe) ---------- */
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* ignore */ } }
+  };
+
+  async function getJSON(url, ms = 10000) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), ms);
+    try {
+      const r = await fetch(url, { signal: ctrl.signal, cache: "no-store" });
+      if (!r.ok) throw new Error(r.status);
+      return await r.json();
+    } finally { clearTimeout(timer); }
+  }
+  const hhmm = (d = new Date()) => new Intl.DateTimeFormat("ru-RU", { timeZone: TZ, hour: "2-digit", minute: "2-digit" }).format(d);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  /* ---------- clock & greeting ---------- */
+  function tzTime(tz, sec) {
+    return new Intl.DateTimeFormat("ru-RU", { timeZone: tz, hour: "2-digit", minute: "2-digit", second: sec ? "2-digit" : undefined }).format(new Date());
+  }
+  function tick() {
+    const full = tzTime(TZ, true).split(":");
+    $("t-main").textContent = full[0] + ":" + full[1];
+    $("t-sec").textContent = full[2];
+    $("t-msk").textContent = tzTime("Europe/Moscow");
+    $("t-cn").textContent = tzTime("Asia/Shanghai");
+    $("t-sp").textContent = tzTime("America/Sao_Paulo");
+    const h = Number(full[0]);
+    const g = h < 5 ? "Доброй ночи" : h < 12 ? "Доброе утро" : h < 18 ? "Добрый день" : "Добрый вечер";
+    $("hello").textContent = g + ", Анвар";
+    $("today").textContent = new Intl.DateTimeFormat("ru-RU", { timeZone: TZ, weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(new Date());
+  }
+  tick(); setInterval(tick, 1000);
+
+  /* ---------- weather (Open-Meteo, Buenos Aires) ---------- */
+  const WMO = {
+    0: ["☀️", "Ясно"], 1: ["🌤️", "Преимущественно ясно"], 2: ["⛅", "Переменная облачность"], 3: ["☁️", "Пасмурно"],
+    45: ["🌫️", "Туман"], 48: ["🌫️", "Изморозь"], 51: ["🌦️", "Лёгкая морось"], 53: ["🌦️", "Морось"], 55: ["🌧️", "Сильная морось"],
+    61: ["🌦️", "Небольшой дождь"], 63: ["🌧️", "Дождь"], 65: ["🌧️", "Сильный дождь"], 66: ["🌧️", "Ледяной дождь"], 67: ["🌧️", "Ледяной дождь"],
+    71: ["🌨️", "Небольшой снег"], 73: ["🌨️", "Снег"], 75: ["❄️", "Сильный снег"], 80: ["🌦️", "Ливень"], 81: ["🌧️", "Ливни"], 82: ["⛈️", "Сильные ливни"],
+    95: ["⛈️", "Гроза"], 96: ["⛈️", "Гроза с градом"], 99: ["⛈️", "Гроза с градом"]
+  };
+  const wmo = (c) => WMO[c] || ["·", "—"];
+  async function loadWeather() {
+    try {
+      const u = "https://api.open-meteo.com/v1/forecast?latitude=-34.6037&longitude=-58.3816" +
+        "&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code" +
+        "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max" +
+        "&timezone=America%2FArgentina%2FBuenos_Aires&forecast_days=4&wind_speed_unit=kmh";
+      const d = await getJSON(u);
+      const c = d.current;
+      const [ic, desc] = wmo(c.weather_code);
+      $("w-icon").textContent = ic;
+      $("w-temp").textContent = Math.round(c.temperature_2m) + "°";
+      $("w-desc").textContent = desc;
+      $("w-feels").textContent = Math.round(c.apparent_temperature) + "°";
+      $("w-hum").textContent = Math.round(c.relative_humidity_2m) + "%";
+      $("w-wind").textContent = Math.round(c.wind_speed_10m) + " км/ч";
+      const days = d.daily;
+      let html = "";
+      for (let i = 1; i <= 3 && i < days.time.length; i++) {
+        const dt = new Date(days.time[i] + "T12:00:00");
+        const name = new Intl.DateTimeFormat("ru-RU", { weekday: "short", day: "numeric" }).format(dt);
+        const rain = days.precipitation_probability_max ? days.precipitation_probability_max[i] : null;
+        html += `<div class="wday"><div class="d">${esc(name)}</div><div class="i">${wmo(days.weather_code[i])[0]}</div>` +
+          `<div class="r">${Math.round(days.temperature_2m_max[i])}° / ${Math.round(days.temperature_2m_min[i])}°</div>` +
+          (rain != null ? `<div class="d">💧 ${rain}%</div>` : "") + `</div>`;
+      }
+      $("w-days").innerHTML = html;
+      $("w-upd").textContent = hhmm();
+    } catch (e) {
+      $("w-desc").textContent = "не удалось загрузить";
+    }
+  }
+
+  /* ---------- rates ---------- */
+  const fmt = (n, dig = 2) => Number(n).toLocaleString("ru-RU", { minimumFractionDigits: dig, maximumFractionDigits: dig });
+  async function loadARS() {
+    try {
+      const list = await getJSON("https://dolarapi.com/v1/dolares");
+      const by = Object.fromEntries(list.map((x) => [x.casa, x]));
+      if (by.blue) $("r-blue").innerHTML = fmt(by.blue.venta, 0) + `<span class="s">покупка ${fmt(by.blue.compra, 0)}</span>`;
+      if (by.oficial) $("r-ofi").innerHTML = fmt(by.oficial.venta, 0) + `<span class="s">покупка ${fmt(by.oficial.compra, 0)}</span>`;
+    } catch (e) { $("r-blue").textContent = "н/д"; $("r-ofi").textContent = "н/д"; }
+  }
+  async function loadFiat() {
+    let rub = null, cny = null;
+    try {
+      const d = await getJSON("https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.min.json");
+      rub = d.usd.rub; cny = d.usd.cny;
+    } catch (e) {
+      try { const d = await getJSON("https://open.er-api.com/v6/latest/USD"); rub = d.rates.RUB; cny = d.rates.CNY; } catch (e2) { /* ignore */ }
+    }
+    $("r-rub").textContent = rub ? fmt(rub) : "н/д";
+    $("r-cny").textContent = cny ? fmt(cny, 3) : "н/д";
+  }
+  async function loadBTC() {
+    try {
+      const d = await getJSON("https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT");
+      const ch = Number(d.priceChangePercent);
+      $("r-btc").innerHTML = fmt(d.lastPrice, 0) +
+        `<span class="s ${ch >= 0 ? "up" : "down"}">${ch >= 0 ? "+" : ""}${fmt(ch, 1)}%</span>`;
+    } catch (e) {
+      try {
+        const d = await getJSON("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true");
+        const ch = d.bitcoin.usd_24h_change;
+        $("r-btc").innerHTML = fmt(d.bitcoin.usd, 0) + `<span class="s ${ch >= 0 ? "up" : "down"}">${ch >= 0 ? "+" : ""}${fmt(ch, 1)}%</span>`;
+      } catch (e2) { $("r-btc").textContent = "н/д"; }
+    }
+  }
+  async function loadRates() {
+    await Promise.allSettled([loadARS(), loadFiat(), loadBTC()]);
+    $("r-upd").textContent = hhmm();
+  }
+
+  /* ---------- tasks (localStorage) ---------- */
+  const LISTS = { today: "Сегодня", inbox: "Inbox", later: "Потом", done: "Готово" };
+  let tasks = store.get("anvar-os-tasks", []);
+  let tab = store.get("anvar-os-tab", "today");
+  const save = () => store.set("anvar-os-tasks", tasks);
+  function renderTasks() {
+    $("t-tabs").innerHTML = Object.entries(LISTS).map(([k, v]) => {
+      const n = tasks.filter((t) => (k === "done" ? t.done : !t.done && t.list === k)).length;
+      return `<button class="tab ${k === tab ? "on" : ""}" data-tab="${k}">${v}<span class="cnt">${n}</span></button>`;
+    }).join("");
+    const items = tasks.filter((t) => (tab === "done" ? t.done : !t.done && t.list === tab));
+    if (!items.length) { $("t-ul").innerHTML = `<li class="empty">${tab === "done" ? "Пока ничего не закрыто" : "Пусто"}</li>`; return; }
+    $("t-ul").innerHTML = items.map((t) => {
+      const moves = Object.keys(LISTS).filter((k) => k !== "done" && k !== t.list && !t.done)
+        .map((k) => `<button class="mini" data-move="${k}" data-id="${t.id}" title="Перенести">→ ${LISTS[k]}</button>`).join("");
+      return `<li class="${t.done ? "done" : ""}"><input type="checkbox" data-id="${t.id}" ${t.done ? "checked" : ""}>` +
+        `<span class="txt">${esc(t.text)}</span>${moves}<button class="mini" data-del="${t.id}" title="Удалить">✕</button></li>`;
+    }).join("");
+  }
+  $("t-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const text = $("t-input").value.trim();
+    if (!text) return;
+    tasks.unshift({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), text, list: $("t-list").value, done: false, ts: Date.now() });
+    $("t-input").value = "";
+    tab = $("t-list").value; store.set("anvar-os-tab", tab);
+    save(); renderTasks();
+  });
+  $("t-tabs").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-tab]"); if (!b) return;
+    tab = b.dataset.tab; store.set("anvar-os-tab", tab); renderTasks();
+  });
+  $("t-ul").addEventListener("click", (e) => {
+    const t = e.target;
+    if (t.matches("input[type=checkbox]")) {
+      const x = tasks.find((k) => k.id === t.dataset.id); if (x) { x.done = t.checked; x.doneTs = Date.now(); }
+    } else if (t.dataset.move) {
+      const x = tasks.find((k) => k.id === t.dataset.id); if (x) x.list = t.dataset.move;
+    } else if (t.dataset.del) {
+      tasks = tasks.filter((k) => k.id !== t.dataset.del);
+    } else return;
+    // keep closed tasks for 14 days
+    const cutoff = Date.now() - 14 * 864e5;
+    tasks = tasks.filter((k) => !k.done || (k.doneTs || k.ts) > cutoff);
+    save(); renderTasks();
+  });
+  renderTasks();
+
+  /* ---------- news (news.json from GitHub Action) ---------- */
+  let news = null, ntab = store.get("anvar-os-ntab", "all");
+  function ago(iso) {
+    const m = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+    if (!isFinite(m)) return "";
+    if (m < 60) return m + " мин назад";
+    if (m < 1440) return Math.round(m / 60) + " ч назад";
+    return Math.round(m / 1440) + " д назад";
+  }
+  function renderNews() {
+    if (!news) return;
+    const topics = news.topics || [];
+    $("n-tabs").innerHTML = [`<button class="tab ${ntab === "all" ? "on" : ""}" data-n="all">Все</button>`]
+      .concat(topics.map((t) => `<button class="tab ${ntab === t.id ? "on" : ""}" data-n="${esc(t.id)}">${esc(t.name)}</button>`)).join("");
+    let items = (news.items || []).filter((i) => ntab === "all" || i.topic === ntab);
+    if (ntab === "all") items = items.slice(0, 15);
+    const tname = Object.fromEntries(topics.map((t) => [t.id, t.name]));
+    $("n-list").innerHTML = items.length ? items.map((i) =>
+      `<a class="item" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer"><div class="t">${esc(i.title)}</div>` +
+      `<div class="m">${esc(i.source || "")} · ${esc(ago(i.date))}${ntab === "all" ? " · " + esc(tname[i.topic] || "") : ""}</div></a>`
+    ).join("") : `<div class="empty">Новостей пока нет. Они появятся после первого запуска GitHub Action.</div>`;
+  }
+  $("n-tabs").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-n]"); if (!b) return;
+    ntab = b.dataset.n; store.set("anvar-os-ntab", ntab); renderNews();
+  });
+  async function loadNews() {
+    try {
+      news = await getJSON("news.json?t=" + Date.now());
+      if (news.updated) $("n-upd").textContent = "обновлено " + ago(news.updated);
+      renderNews();
+    } catch (e) { $("n-list").innerHTML = `<div class="empty">news.json пока нет</div>`; }
+  }
+
+  /* ---------- boot ---------- */
+  loadWeather(); loadRates(); loadNews();
+  setInterval(loadRates, 5 * 60 * 1000);
+  setInterval(loadWeather, 20 * 60 * 1000);
+  setInterval(loadNews, 30 * 60 * 1000);
+})();
+</script>
+</body>
+</html>

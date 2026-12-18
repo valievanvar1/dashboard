@@ -1,0 +1,10 @@
+{
+  "updated": null,
+  "topics": [
+    { "id": "ml", "name": "Mercado Libre" },
+    { "id": "ar", "name": "Аргентина: деньги" },
+    { "id": "china", "name": "Импорт из Китая" },
+    { "id": "ai", "name": "AI-агенты" }
+  ],
+  "items": []
+}
