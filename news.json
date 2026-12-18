@@ -1,10 +1,191 @@
 {
-  "updated": null,
+  "updated": "2026-12-18T19:52:45.918406+00:00",
   "topics": [
-    { "id": "ml", "name": "Mercado Libre" },
-    { "id": "ar", "name": "Аргентина: деньги" },
-    { "id": "china", "name": "Импорт из Китая" },
-    { "id": "ai", "name": "AI-агенты" }
+    {
+      "id": "ml",
+      "name": "Mercado Libre"
+    },
+    {
+      "id": "ar",
+      "name": "Аргентина: деньги"
+    },
+    {
+      "id": "china",
+      "name": "Импорт из Китая"
+    },
+    {
+      "id": "ai",
+      "name": "AI-агенты"
+    }
   ],
-  "items": []
+  "items": [
+    {
+      "topic": "ai",
+      "title": "Anthropic нашла критическую уязвимость в Chrome",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOYTVhbDlvb1Z6LTJfQVlmY2lIZUNlR21kVVRKWlpvNmlqVG1kdWNQc3ZQVkdHN281TGtnREltSTdzMHVaTXpGQ0NmbzhUZmF2?oc=5",
+      "source": "Код.ру",
+      "date": "2026-12-18T19:16:29+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar hoy, dólar blue hoy: a cuánto cerró este viernes 18 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeVpjU2dkVFg0N0NKMzRrOHkzRDFqNTZFa0ZCcnd4OW9QTnVtaTBNSjdaOUZjVXV0bERiQWU3dWRHWTBvTHBoY2NPTzdJR1Jud1dsVGNTYVl0ckhYQU5jeE02UHNXWFZJVHowcWJMTVJraVhVTmVoOFRkZlJGdVF0eS0wd0dmOWMxQ0ZVWWQ1S08xVFFLRTF4bXZZcG9vRE1uQWV6THFXTnhzWWk5Zm41X0l4Vmd5UHE1aWktZ0VSa1J0QlRLa1HSAcsBQVVfeXFMTk1TT3ZYUHVablp5MjhGbjF3aDFFMC1Gb0hSR2Rjek9Hd3F2aVZUa2dJRE9McmNNbXlZZklFM0o5eDAzZEZnQkdBNnNhTVR2endUazhEQ1UtaXozYUtXNXJKQzR1NTFDdEMwUlh0bXE4dFBVWlRiSFNWcDlnUWRES2t2VVpjeTdUR0YtdmZqRnYtZVNIbUJiYkYwSDdMTjFqMmM3djg3aHBfVTRmYk9qY1BJQmVrcVZRUkRUVERLOXRSME92VGhNeW9mcU0?oc=5",
+      "source": "Cadena 3 Argentina",
+      "date": "2026-12-18T19:03:17+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Claude quick write, диктовка в любом приложении бесплатно",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMENqMWJFQjVGNnFFYmhnLWRYOUFvU1VYZWZFcXdSNllYY2xLVzg3TUpjYWstRlh2a3ZPN1d4MkdqcVpmMGM4N2FjSWxfZWZZV2Q0ZktHbWxHWEJPSVdIX25YV1hrcDhRcHdBbUlSbEx4bHVkUTU1S0xfdVV1QkItcVJ2b2dWTXNNOXh6TkhYc0xSSGM?oc=5",
+      "source": "Meteora Web",
+      "date": "2026-12-18T18:56:27+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Financial Times назвала основателей Anthropic Людьми года",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1nSnJxTDlHSUhOUVZObEtucDc5SjhTMGxUSUN3LWZCbXdJZXhYdjUxdHF3ajExaUNDdEhSeFhlY1RicDQ?oc=5",
+      "source": "Runet.news",
+      "date": "2026-12-18T18:50:08+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "ИИ сделал «десятки тысяч потенциальных научных открытий» — Anthropic раздаст учёным $100 млн на их проверку",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1OLWh0V1h6ZlFNZXhsb2MwbTVBZmpHaFlyZW1fWmhvME5qaWJFWXkwSl9YZ25QQkVDc0J5eVhB0gHTAUFVX3lxTE9yT3Fjc0E3TGd6MEt2UVV5b2JJcUZ0UXg2enVWUUtSQWpPc2hlZy00OEpRakpNVzEzU0VtblZYLUdIOXdXVmUyc2hBZU9NTDltRjI4bzI4X0V6LXE1M0xVMENQN2JvaFF0ZThUTkdDZWtKUFBBcGg3VzZYbEpxME5UMXphYy1DYkJieFVhYUJFcURMMm9NZFBMYWZVQ0RzOWNERG91VUplY2ZsSDQ0SVBpanVQcnc4blk2bzJMbi0wSGlDYlM5UDk0WWRFbWduNk1VOWc?oc=5",
+      "source": "3DNews",
+      "date": "2026-12-18T18:33:00+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Компания Anthropic получила почти половину доходов мирового рынка ИИ",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNVp3T25CdzJSRGE0WkhIQmNzSEdSZ0loYUhwWjM5ZGVHcHZNQjQ5LTltQnA0TE5UWktZN044NXdRYi11dEl5MWVUSGhyYy1RTklPaEI5akQzNG5DZTBOVWlXazduVElCTURWZVYzdUk1VU9pOFBuMWV6N1dXd1VkRThqbW1rYTFFd2lzTDg2TjhHVmdfekIzTGlyczFYZ2x4MjhGdG9EMFpjY1E?oc=5",
+      "source": "Mobile-review.com",
+      "date": "2026-12-18T18:01:34+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Anthropic выпустила Rattle, язык с проверкой до байтов x86",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbmFXV196SGxCeTVpTENTdEpCOTkxa1JQaE1HMGN4WWo2Nm9rTUNfT0w3Um01aGhNLXpPWURqdzFibzFDTUtpZ1RJQ1gtRmVNMFAwS000QUxtdUptdEg4TWNZMkloYTc1cFVDM3QwS0tiSmNMbTJZRWNyejFJelBkRzNVMFpFZw?oc=5",
+      "source": "Pasquale Pillitteri",
+      "date": "2026-12-18T17:58:11+00:00"
+    },
+    {
+      "topic": "ml",
+      "title": "Mercado Libre lanzó ofertas especiales por Navidad: descuentos de hasta el 65%, cupones y 18 cuotas sin interés",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPaVlnbjExSk9CSGpIUFZhcUoycWYyWWRodlhhY3BKbENQZjZ4V2NVZzZMMF9KcjY0UlpTOWZxZXY4OUFVTVpMZkt6QUcxRGRzZ0oyMlMxeG9RYTNTdEdrVXQ0a05Cd2RFYVBDSTN3WFc4VUI0c1lGaVZJWXJ2UDdWWXFMbi1fRjJ3UzNNRFJ3NDNGQnFkN2JWT2MyeWRUazRlOU5kczNTaDV2WWtzMDl2YTRVTDBjRXJia3ZtUWVCbDVxbDQ1UDNfWDFBLUttY3VralFwNzE2ZklZbzZfNml2R3lqUGlCMmQtQVRfVEkwMlRCWU52X0tWWWh0QldHVmpMZG9UbFhRNmM?oc=5",
+      "source": "Es Nota",
+      "date": "2026-12-18T17:44:30+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Gemini Helium: уровень Claude Opus 5.5 почти втрое дешевле",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSSWxoRDZ6eGs5OFpVeWhMX1QwbENEcW1vZWp0UndmM2RsN0V3T1NSUzRwelFfdWc1YV9sMjFnbkpSZDZsS1BqZlNXUQ?oc=5",
+      "source": "Код.ру",
+      "date": "2026-12-18T17:31:24+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Google выпустила Gemini Helium — более доступную альтернативу GPT-6.2 и Claude Opus 5.5",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYnN0Uk15RldmaVNzenVKOEdZMC15bE5RLUpiVW92SDJtYVFybFNmX0tHVGdfOVJlNUhhZWM2UHdIeHRaSVRvdDR0NGZsN0ZiVTV3aHpqNWpZWmoya3lKdkFIVEtFOTZEV2NnaDNaZkhtWVd3YUctTDc0Vmx5d05kVGhjVWFPNWlsN0RYbE93eVBLSjdMaVlKOF9XdFFDcURkekxqUWhtRE5RSU1ZNS14TmlzcDMyZnFPNDVn?oc=5",
+      "source": "Компьютерра",
+      "date": "2026-12-18T16:48:33+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 18 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmJseXBITlFXMEhxZk1PbmNRWGpqQWdKVUdSREM2eEFoemtWa2xYRF9Ja2tWcGdSTmRlWDc3T2c5QXU2b25oMExIOUtfbzlndnFVRnd2blRPNWQzZl84RnlEY3RKUFpJWGJpUnVkNVFueVNWb2hzajI5TXJ2b0U3R282aEk5ODEyWUdBc2lIVUVpeXl5Y1HSAZsBQVVfeXFMTVBoMHk0WnhHOTJLVU1Ud1h4eS05cUIwQVdrRnplS25CLWkyUjNaWmthb2N5eUp2Mm1xdUx4RnI1ODFhSkNfTUpuLUs1bldWelBWbEdxVTRhaEg3OWdwckQtb2ZwMFdiSmZDOTBJR3hhNThkSWxOcDUwQkRBdTU4bXpqZlp5Y3o2NUxXc3huVWMxZ0lBZ2JFdW8tOTQ?oc=5",
+      "source": "C5N",
+      "date": "2026-12-18T16:02:00+00:00"
+    },
+    {
+      "topic": "ml",
+      "title": "Mercado Pago y la democratización financiera en México | El Cronista",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcGwtZjlUOGNiZ2NqMUd6YWRfbGFUX3J0bGZzYmluenF3ZnBqX2dIdV9xanF4V2dscTBKUExyNlpyWHVDQVRFc1BSNWVBS0pkLXNPWXNxRFNJQjBYUWhtZTM0OEQ1UmdEcjUyR0RZOENLbUJxbDl1V3V4Q1NCb3JBVWdieE93VnhSV1B6WmZoN2VkVlVoc1JlUVBiZmZ0d0F2eFpwYWtXNkhqWFVxUnMwMWs1S2NhcDZHSWp1RHJTMXpEbk52Z1Rma2hiVEpzN2Z6ZGVmWnp6STXSAfMBQVVfeXFMUDhNT19rYVpYQjJ0S1l6LUo2VDVmeE04VVpVejdUR1lIekplZmxjMElZTEpsWmVhNFlyazJheVhla2VSWktaRmhJV0hFeDNYU1I1WTJPTS0wVDN2NWVwYzNtNnk2ajhJVzZ0d2R3Yzl6bTFIczF5cnFhMWEyTUZQTkMxOGVaYUhQeE1fRzA3SmNmc3ZoTXg2cFMzdDZZWDNBUXFkODE4TW9TUmxBX2wwcUtBRVM3VTNIdUZQX05ZcDBobk0yX19pa3RFczBKUnlCb2tGa3k3OFBlc0d3cUZfWk9MQjgyemg0X2hZMC04MW1wV3Nv?oc=5",
+      "source": "El Cronista",
+      "date": "2026-12-18T16:01:33+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Navidad y Año Nuevo: cuánto cuestan los fuegos artificiales y la pirotecnia",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2UxbENUVDgxNkRhU3E1WFJEbVdjbmo0NV9JZnk3TGdkc0V6UW1UZGFYWXdWZ0dmODBtZjVVUDJQRjRmREpmYlhiTkhkbkJzejlRWi1aQjNaenFGTUJSN1BkWmhSRm12RWk5Z1pJWjFUZWFDUHE4a1pybC0td2RJNjJYRDlWSVJ1VkNDQ3BvcjJhX0lxOGd1dHpxWXNIVnZ0V2dsN29fR0dMZVpYdlNNSDVCN3E?oc=5",
+      "source": "Página|12",
+      "date": "2026-12-18T15:38:57+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar hoy: a cuánto cotiza el oficial y los distintos tipos de cambio este viernes 18 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUVlGWXF2MlQ4Y2o3NENMSDZuRzVaTW5MQnpiUzFIaGlWX2c2R3p1YUhBeWtvRGRsQVpWU3A3aFpHSG9aRkRmR0dEcm5NcUgtNFo4QVJYclBmNjVVTUJBaktMZkFRdXhMNEFkbDhuUml0SEZORGI2VXJCZ2dVUnZGRkNUN0lIRDdLaVFiRkc4VEY4Qy1IWk5oUm90WlgxY3JoR3d4RFVBTW1KN3p5Nl9ILXhKdDRhdUt2NG1Ic1A5UEF2RExwdXR3cHZ3bHlXQlFHNGZXYWpfWnVBRmhwdWtJN29WbXZVYkJZNXfSAe8BQVVfeXFMTlhUMUQ2blEtOU9mTzhTUFJFcm00NUtmYzh4YWNqZjhQWDhtRGMyUExha0ZIOW9YOXlxT3hYb2Z0RkhpU3poRDZFbGxIYTdoQ21lVWRDWlZsX3RlbzNVcTg4V24xdFdfMmxoaUd5eFFsdTE0eTNXRDJORk1mUnVyNmgzbTBVLVFzLVRSV3NvVzZMQ2RRMHJZemlUUm45UzU4d3V1R3hleDlDSDNSMzJqdDJzWTZqUGtOaVZVaDJfckFObHBMbDdfMGlvVDY1dEhFUW52U05oNUpiMDZNdkxhNWF3em8yZVAtNjhyN3dMc0E?oc=5",
+      "source": "Voces Criticas - Salta",
+      "date": "2026-12-18T14:40:05+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Cómo cierran la semana el dólar oficial, el blue y los financieros",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRnNlbl92anFORFpVeGpTMHUwcVpDc1dUTUJ1WlB4V0FpQXFJdlExekdrZWp5c3MxNG1udmJ6RlF4Yzl4eGxnQjd3ankyYXZxbzk0UWt6X1ZrSjlKOWtWVG5yeHBmbWJLdE5QUi0yajVzZ0RjcFQzbkQxdEtFajZxdTU1OEhaMEtCa292M3Nub0xqWmF3R2JDM3lzVTl6a2NHVWNmSTd3RktETHFFdllxRW9jSQ?oc=5",
+      "source": "Punto Biz",
+      "date": "2026-12-18T14:39:22+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Euro BLUE HOY: precio y cotización de este 18 diciembre 2026",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUWNNNzZzUFZ4V3lSQ0N1bGd4RzNwNDhpbU9ZYnlnUkJRamN3d1JTOXd0UXBDb1kzOWpJYlJ0a2VJcWhGQk5pOTB0dkJKTzJsMWtjV21wNlJXWC1jLXpBVDBMT1FWZkpSQVFmSGF4cFVQVm9nUkdnSFJPdXdXRkMzck96N0Q3UQ?oc=5",
+      "source": "Infocampo",
+      "date": "2026-12-18T14:35:07+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar hoy, dólar blue hoy: a cuánto cotizan este viernes 18 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbU1sUThsYjhUb1ZYYnVfWUhySFFQQ25ZLUlWLTNMWF9KRUs3VTgtUWJpak9DVnNIbjRZdzZiV01KeGxRNEdaV0NEOG8zM1lBb3EtbFp3emxfS1E1TFZhczdfbjAtUk9Fay1XNDdkZVRXYTRfUnBJdmUtcjQ4T2UzRUU2UFduUkFZcFRRX3pkc0p2clcxQUpLU1picDJ4NUZqRjlMTnZpTmlidmE4dkpN0gG0AUFVX3lxTE90UnJMS2laT1VnT0R1R0xrdjJSVUNKcmszanZUdDNESVNreUx2UUNpSlFKUFBCbExkOU1XeE5mWkY3V0tJOWNyblN1cGY0VHVrU2wzTm5mc0ZQUDllc2Y5amlKelFBVlIzR2JOdnRjdU93OU5ZeXZwWUpjR2hLQ3VoWFMyVHFEbU5lMXczY1pITzNzWndvSTBhTl9EeENfSHZ1OVVNb0h5WWx2OWF5QUV2SlE0Rg?oc=5",
+      "source": "Diario Mendoza",
+      "date": "2026-12-18T13:52:00+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Cotización dólar blue EN VIVO | Dólar oficial, CCL, MEP y Riesgo país hoy viernes 18 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZXBNR3JCNE9Ia0ZmYjliYjZrakUwVVpPUllUS0k1NlBJMW9zbTV6dnI1dlZTRzdDWHNjbkRWWDE1TkgzS29LaXMwbTI4ZVh6a09DU211VWdENTRtcUZZTl8yTzRfa2h5ZUFka3k0RWxKd1BQYi1yYWhwTklBRHVSVktRUWpleDRKWTBKbkxYVDltU2Nzdk1zajMyM0hJRWxDZ2QwbV9scmVrMzBRTEpSbHFfb29uZkw1cnE3T3BpYlZfMk5xTnc0bkt6WTE2bTlGSUZmdzBzWFZScm000gHiAUFVX3lxTE56THJ4RlVLYTNaVkNKdlk3c3lubEpFb01iZ1ZZQ25KVnNmMmhLUktHRnRoTFNxdDVRaW1fQmFUcWZfS0haTjQ3S2gwSUVlZVdoMnp3ZDJxYjJxRUpjZVVUZk1nRGFObWJDSS0tbTZjWkp4OVVLNkVFaDVsMUpRY2lWc19KVHhORERRTVpaam9HcTFyODB1cWEwOENabVRhLXlVMmloejBZczM1TnZxUl84NVE5OWZ6ZmV2Z195RXNNWDFkV1pXSHRVUmdBU1pjV3ZuZW1ZcWFlOUlMcHh1QlJicmc?oc=5",
+      "source": "El Observador Argentina",
+      "date": "2026-12-18T13:22:18+00:00"
+    },
+    {
+      "topic": "ml",
+      "title": "Misiones y Mercado Libre impulsan juntos el comercio electrónico",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNVA4bTRLM2lYZUtVNTFtMEprbHI4cnVneG5qWUVnakxFRVZvRjJ1Wkw5OVB3amNHWWhEQkE5MjNTemVmRGtiT3RqdTJrRlBjT1N5TDVDNUFZc3l0S3RHV2VtSk9EYUhVR2pMWlhaeWxXd1JteUY4eHF2RUJsUGxlQ0hZX0R3WVRvTUFhaElrOXgxcGhHUUlWRVhGeHRNblNWRVl4UFAtaE1SZlpBbGJwRg?oc=5",
+      "source": "Agroempresario",
+      "date": "2026-12-18T12:58:37+00:00"
+    },
+    {
+      "topic": "ml",
+      "title": "Alerta por ciberestafas con envíos de compras online",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbUV0VlFVZ3RzYWRkYk8xNmJqOXNKcWtLOG4yV0pwaVYzRF9VRVdvQlpzTnpXZHl4R3VkUGthSWdwWlNjaWxhOGo0LW9DdDVpa2FUQXoxeHdxZURGS1lQczk1S3c1MHVHdEdETFcwc2VQX0YxV0pzeGpvck1OTHlEWDM3QQ?oc=5",
+      "source": "LU20 - Radio Chubut",
+      "date": "2026-12-17T22:31:03+00:00"
+    },
+    {
+      "topic": "ml",
+      "title": "¿Aún no tienes regalo de Navidad? 5 opciones de Mercado Libre que pueden llegar a tiempo",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZnNrZjh2WDc4a3psblFnUGpWRWtvMmJ0RFY4YTRhS3NzS0NCM1JfVVRCaHdsNVphbGI4OXJRVzZUZFdNaEZfcXlfZ1h4c0ctb3Mzal81dmtpMGt5N0NOaGMxMVFJdUtkU2YtYXRSckg1QUVuNnlUaGsyaGhGb3FUX1drbEprbWx3d3BFaDlSX203MG42QWE4M0tpVUpmTHhsMFBTbkpmaktZVklwaFNDTWU5RHRhM0FNd3VvYmFTT3c3alBuTkZpcHBn0gHeAUFVX3lxTE1najBRektfTnNMa3lzdXRvOHdEdnkxd3pzMmFMWEVaM0hkQ2V0QnpWbHNhU2c1bVliSS00Z0VvVUQxcW9ja2UxRmo5bEJIaE5MNFNsbzlFazNZUEdQVjNuai1DOHdMcjhudzIydFdzMzNiRElEMDNFTXBzSkRmZzZfZzdnNTR2UlhXajBaM2NKelNpTDNjM0Q2cUUxUzBvbU54UERkaXdXcFFrVF9GZGJjWGdyQmF6bk9pRDgzbXlvaUYzVi10SDZRYVpVbDNVVTU4aTdVbWNtY3pvbXRqUQ?oc=5",
+      "source": "EL GRÁFICO",
+      "date": "2026-12-17T20:00:00+00:00"
+    },
+    {
+      "topic": "ml",
+      "title": "Mercado Libre suma 725 marcas en 2026 y supera las 1.900 tiendas oficiales en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWUhOdEp0RW15Qml6c3IyR2hxX3JpV1l1ajJoY2U2N0VtQWREOHg4NFRaa3pvZ0RKa0ZqcTZ6V09rVEZVM2VROGpGZlFwUDNLTWhHUDRqX2FabTV3d1dnQVRCRW9mTFZEMTlGeW95V1dZbThOSGFaWlhfdm1xRUFrNWF6VFFQVVVKMF9hSDdZWDdTTi0xVkV0YzNHS0RCTUlQMFR6UzVpXzNFR2NYMVBoUVpsZldkdVlrTk1DdXF1S001MEU?oc=5",
+      "source": "Forbes Colombia",
+      "date": "2026-12-17T16:03:07+00:00"
+    },
+    {
+      "topic": "ml",
+      "title": "Revolut Tarjeta: $100 de Cashback en Diciembre 2026",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNendfNWJFT2JvMHNXR3k2YnlPc2JJQVdlUmt2RnByS1JHSWYwRlM1UnhsWVViX0tVRU9fTGpwZGMtdnowanFjZ2Z3WXNDMEowSW52WkFYejdGdWM1aHV6QjNUZmxIYU5UNnc2Z1RlTzFhQUd5d3hxcld1LXNITzNjUGhqTUJEQQ?oc=5",
+      "source": "El Universal",
+      "date": "2026-12-16T20:56:02+00:00"
+    },
+    {
+      "topic": "ml",
+      "title": "Misiones y Mercado Libre articulan políticas para potenciar ventas online",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcExPZ09tZ1lFZHc4LXBQWjlOQndHd2xEU3JEZGMtUXpDN0xlR3NScEw5WVh3eXVQMXI3ZnRpdEJPeTh5b0hESWlXSlU2eFY1cUp2ZXFXNjlQb2trZ2JnMS0wZnBxdThFQk9QV19IS2ZZS3Z4X2l3NEVlQ0hLWXBZdktRTV84NHpnMlBHczk5UV9pQThreXY5QnpiUnM1YlJmZ0ZueW1qNFJmU3JicWN2VXVDMG5sbktIMEUwT05vUQ?oc=5",
+      "source": "La Voz de Misiones",
+      "date": "2026-12-16T15:40:55+00:00"
+    }
+  ]
 }
