@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:14:11.776525+00:00",
+  "updated": "2026-12-19T16:43:23.743257+00:00",
   "topics": [
     {
       "id": "ml",
@@ -21,59 +21,94 @@
   "items": [
     {
       "topic": "ai",
-      "title": "Раньше писал код, теперь взялся за эволюцию. Клод раскопал десятки тысяч подсказок на древе жизни",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BSlJTbDI1dWR0OGZXOF9XTkJRMW91TFRUQlpvLW40NE9PVzYtTHBVc3NwZ3VDZTVsdGFPMUw2a2xJeUhxLVIyWDlmcTl6NDdlVW1Ddg?oc=5",
-      "source": "SecurityLab.ru",
-      "date": "2026-12-19T09:04:05+00:00"
+      "title": "«Самые мощные системы должны создаваться в демократиях». Аnthropic объявил, что отключит в продаваемом ИИ функции для улучшения сторонних моделей",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb0JEXzl6ck4xY1d2ejlJS2ZNUno0LVAyUXlqSVBPeV96Wjk4cjZrdEdIWWpqMHVCQzQ0QkdPQkFOTEpVdU5vM3pKQUl0WDdIdDUyckEwazFyRGw5cXVtTlR0VXYwRHlwOG8teXF4LVZTTlFHRElnU0JHdjllUC16SUNYempsMW5JSjlsSS14N0xWZDc3Z2NCZl9UVm1pRnNlRGFSMm1BcXNTSnVpZVQ3TGg1U2RfWVFKT1JLU3lNNzd0UEE?oc=5",
+      "source": "Русская служба The Moscow Times",
+      "date": "2026-12-19T16:26:10+00:00"
     },
     {
       "topic": "ai",
-      "title": "Claude сделал три сотни «открытий» в области генетики, теперь учёным предстоит их проверить",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLXViX0YwTEROX0J6VlJZUllaQ0NzaExqMFlERTZHZ0pSWEt5alJkN2UwanQ3aUNIQ0dvbksyZDF4NUhodWJOUW5XWGQ2c0JYUmc5UmdHSE1fWHJCSzBQWVc5MDZ6VWZnQlNUZHQ2a3dwY3RWTmVBWUZYMm5jVTJUY3ZKcVo4dzBRY2JZRkE0Y1FFal8xTVlTeE5lZjNFOE01UGwwWXBZOFlPb1E?oc=5",
-      "source": "Wylsacom",
-      "date": "2026-12-19T09:00:34+00:00"
+      "title": "У офиса Anthropic почти месяц голодает активист",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94Znd6YU0tcGU5Vm9ycHhodnI1U2cwRk5DakVDbC10eVlEMFJuUDlfd2w1RldFMDlzUFZnMTh4bjRvYnVzb0QxT1FuVVpwYkhScjd6aFFB?oc=5",
+      "source": "Код.ру",
+      "date": "2026-12-19T15:56:15+00:00"
     },
     {
       "topic": "ai",
-      "title": "Anthropic представила свой язык программирования Rattle",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4cDFsZ1h5WEJFZkJ2dkRLV2dqUEthSTRCNTk0TkNqb2JJOENtVmpmSlZkRnpGQzJnQmN2STlSal84U1V2UVl4QXVTU0R5YWlLZnFKWEhpVVFQVk5zeTEtakRTUGnSAVhBVV95cUxOMi1jNk9lMzA3bjZiTlpTeGZ3U2xCaWdad3FHQVlHem1uMzdQZEFwNW15RjA1eDVpbFNLTmxwOXZyaEZvUW9oY0p4LVZnZnNMNllZcnVXV0lx?oc=5",
-      "source": "Хабр",
-      "date": "2026-12-19T08:30:58+00:00"
+      "title": "Экс-сотрудники OpenAI и Anthropic заявили, что безопасность уступала гонке",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZzhTbUd6QkZmYVExY1RjbmRkUnNoUnlUaTlKel9ST3RVY0RFN2hHXzdHbVVQVkpLMWVkTHJ0ckwtcFhFbHdITzlqN2gzQWo2Nk1zbDVMN2s3akhhcnFRa3lIaWctT0VuU0l2ckpHQVBJTTBKV1ZnNUhFTE1VZmpzaHRLRHVuNk9QaG5LS0xPM2Zmdw?oc=5",
+      "source": "Tproger",
+      "date": "2026-12-19T15:42:52+00:00"
     },
     {
       "topic": "ai",
-      "title": "Капитализация Anthropic впервые превысила 2,07 триллиона долларов всего за месяц после выхода на биржу",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSml1Y0ZhYktEX0xPX3RVSGt2VTl3ZmVGZ2lsUVl5ZlN2SUx2N2VzYk5hZWR2bDIxU2VpeThUOVFEeTRoRHhHVFVmZlJzNzAzeG4yYmFsVVRzSG1yTFgwRERWNS1sRlFnbkVFdHVnR180TGdfWHdsNW0wQWtYaDNyRUVKZ3BBVERZNngxcGhFMHI5UHl6QUdmLUN6QVpNMTFFRXlKeVBiLU82MEZKd2piQVF6WTZNMnhjX0w5UW5pNEtaeHRKa0szdG5HYw?oc=5",
-      "source": "GoHa.Ru",
-      "date": "2026-12-19T08:30:58+00:00"
+      "title": "Anthropic подорожала до $2 трлн за месяц на бирже – что вызвало такой рост",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcmRQejI5QnQyNFVKdVpBcUlUMWUzcUowU1pkLUVhZ2dUbFNxNjAyZUk0TmVzWGZfSXVuRHhXR0FZNERZZVJkUUU4aHBHSXhEd3FJUkFoQ3V4NEZkZEt6NUlmbkI2VWFCLWU5c3BTenppX1dZUVJKNFhrTHNoR1h1LTBqaDEyQUQ5bXRZeUJVOF9OQVk0UGJ4OUNnc0xFUE5SNlVpYjNzY0FWT1lyQUFYUHgxcTM?oc=5",
+      "source": "Tochka.by",
+      "date": "2026-12-19T15:41:06+00:00"
     },
     {
       "topic": "ai",
-      "title": "Соосновательница Anthropic Даниэла Амодей стала самой богатой женщиной США",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE44X0ExYkhEcFl6SHlYdmh3MlZHLWMzbzlDQk9iM193ZFB4X0tZLUJ0b2prQU9HMzNyalMySFlTY3dVN0E?oc=5",
-      "source": "Runet.news",
-      "date": "2026-12-19T08:20:45+00:00"
+      "title": "Под жалобами на Codex и Claude Code на GitHub раздают вирус",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tS2ZrQ01rSl85ajNEVmp1cnNJeDRvRmh2dFotbXY1ZGJ0R3c1R3p0aFdqbHdnanpvUEtJX2laTEttZXAwZWNfSHJUM0FUejZKLW9JYUU0VTdXTkZBUkM2MUZfemt6QQ?oc=5",
+      "source": "recomixtech.com",
+      "date": "2026-12-19T15:40:38+00:00"
     },
     {
       "topic": "ai",
-      "title": "Как установить и создать моды для Claude Code, пошаговое руководство",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObzZGNmRlYl9pV2tmdEwteVAxNGhqdnNrVk1RWlJhTkRyWDhpQno1UGt4N3FfNE40QjIzd3JVeFpKcVM5VVNqNFNZcXVLR3dIS1hTc0d5VGtpQTlTVDViWUJuWTlmSndBZlhIUEpVWnc2QzRnS3B1SE92LXQyTkRfZUg1ZGE1TTliYlE2b3E2aVZOS2hZbHc?oc=5",
-      "source": "Pasquale Pillitteri",
-      "date": "2026-12-19T08:16:24+00:00"
+      "title": "Илон Маск раскритиковал новые ограничения Claude от Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3d0ZUhBbUNDaENHalJhbHc4ZEdDV0huS2J0TGRNVXRUbmF2bnI4NVJiemhlOWdaWFg5dVBjUjZOVVJjZXJpRWh1aHVEUWRtVzNndXdzeWR6T1BCdlJyZHJoTXdfYmJtSFVJeWVKQWQtX2pQVVEzX2tkQXFJVy1yZjNHc0VFQmgwRjl2Yjh4bw?oc=5",
+      "source": "airpress.kz",
+      "date": "2026-12-19T14:52:17+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Euro BLUE HOY: precio y cotización de este 19 diciembre 2026",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVDRobkFqNmJxVEI0OHExb040aW9JdnFBVlNYY0pEMTFBM283LUdBYXBlZ01KUUtYTUxQdjF5UDFraFdGcFVWcFdBU3EwNW1wbjk1QzlQRkxhdWVwVll3TGtyeHZUTkQyblMzQVNLU29ldVQzeFVIaUthbGFKXzluenBRbVU5dw?oc=5",
+      "source": "Infocampo",
+      "date": "2026-12-19T14:35:07+00:00"
     },
     {
       "topic": "ai",
-      "title": "Anthropic блокирует исследования по предобучению LLM, вероятно с Opus 5.6",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR1FlMEs5Y2FxdHlBX1E5aThOalpVajBkcVFUdkY5ZjlyV09CNnF1TWxEaU9NdlFvNWk3NTNJZXhJRTZ5ZTJBVFhZTm9WejhYNV9qV0xseUVUVzFVSHBCM3BlVkI1RGdoMTFySWp5ZmUtcWFjbkZ1YnFIZnRQMzM3NnA1VDBWU2RaVmQ0UnBDQkkwd1k5TXNFLVhYWU5DTkk?oc=5",
-      "source": "Pasquale Pillitteri",
-      "date": "2026-12-19T08:08:43+00:00"
+      "title": "Рыночная капитализация Anthropic впервые превысила $2 трлн",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vX0RmdExIQkJPYWNuZmlVQ09tVEhyOUhrR3AtTlVWdEhSRWoyMzdBVzZHalFKMVJ3eXJVQjF6LUdfbGYyQ2d4c2NfUktfSms?oc=5",
+      "source": "Виртуальный Брест",
+      "date": "2026-12-19T14:26:35+00:00"
     },
     {
       "topic": "ai",
-      "title": "Газета Financial Times назвала человека года",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVVjdUxFT251Rkh4cFVBc3ZBNHpUNjZZZGVWU3JWUGZkUUN5MlBZUmtZQldOTVlxVmhPVkpxTlU0SEJnY2NZWVVqS0xhVUFtT1NUcXVtcGR6dHpxbmI5S3VVNUFZQmoteWNTenBnYmVUX3NuSlNvSGRoYXlibTQ4bTZBcUpHX3VKbGZpNQ?oc=5",
-      "source": "ВФокусе Mail",
-      "date": "2026-12-19T07:54:16+00:00"
+      "title": "Anthropic создала язык программирования Rattle, чтобы заставить ИИ доказывать корректность своего кода",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNanB6VXpGa0MtSmowMGswMTJQRnlMdzItcngxRzZRZHVFdWVWYWJ5aXJkNEdLOE14NFNKX3Y4TmRQbmlFZFFDUmVOQWJNQWF3Y25mT1pBeU1NLVV4UjRnbkRYempZNHkycWd5UFNOdG5iZE5oSkNvblRBT3RSb1RJeVpPQVNNQ0tQOEdYWVI1dEFYeW1kMV81QWxTTlhaSk1yTm5QQmFtZVhIc290Y2VBQUNtUWFfblJYSEQtSGtzN2RJaXhJQ0HSAcsBQVVfeXFMTmpZdUJYZzZlOHh4bWtIRlZPR3g5N1AxSV80dHVqT2V0d0JNSF9aTUNkY3dDeUdkam9pVnhwMzFLZUFTR1JkdVFwN0ZsblczZXhBM2pnWXNHWDVTSTROM2czaWNzMXBnb2ZURDNqSm9uQjhfdHljNUV4cXIzUUpuTmwwcmR6WENfdEh5RDhXak9SUjk5TGJjOUJMT0pRdTJoTkdmenhBMm15aFRFMXdjS1dJS19vekhRa1V3SW9QNTROS20xZ1VtelR1cVk?oc=5",
+      "source": "3DNews",
+      "date": "2026-12-19T14:25:00+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar blue: a cuánto cotizan hoy en Córdoba 19 diciembre 2026",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWUpxVVNmcDNua2lHMFFZbC0wNlo0UGMtdHh0Rm1LaGVRWk8wTmxCaVlqRjJZdEF5eW5jQ1ozNjgzclZQc0lFSzZjbDFZdk9qQVV1Sm9vaTM5OG03S3BXNy1YaGFlTlJKalA0aTA4aEtCeUdCNXphNFRsRzdwckQzaU5CbkxCb1VDRkwtUUxlc0RYcVk?oc=5",
+      "source": "Infocampo",
+      "date": "2026-12-19T13:10:07+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 19 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3ZLMTVRdnpqUHBvWVMwbHg1T3V6WDBGRThKV3dlXzJfMVJrQ1c4WHkzbWNNU2hRQ1VDRjYtamcwbHVGa084eWd1Q3N3Y0tXWGRwRG50dURBZzhkQkU2VGl0U3BPSVRaSXpEMFpoSEJINmJ5UWRRY3BRY3R5M2pEWVVKMTlWNkVEQ0wtVHJKelNpcGhMUlHSAZsBQVVfeXFMUERxbjQ5WE5nazQyS1F3Q0dFbm15aWFrRmdzcGVWalVQNzFFU3dpU1U0WU9vbEFLajZLSFV4dmFLME1NM3htQlFJU3ZMNmlQWk11VGxIUlllbFdzU1VPOC15cXV2eHBmbjN2bjRHaE10ODdPQUMtSGI0NG8tZGtfdGE0X3RwaUVYUFZLLWJ5NENVRlNXcUFVMEtZNTA?oc=5",
+      "source": "C5N",
+      "date": "2026-12-19T12:42:00+00:00"
+    },
+    {
+      "topic": "ml",
+      "title": "Ya venden la nueva antena de Starlink en Argentina ¿es mejor?",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEpiMHZ1RzhUVjJlWVZRem5TekpzYVl2aWN4S3RDODJPWFFPVF8wR2lqOFl0RzI3M3BRbTNSZ3pEdnctNFpPdU1OZ3IxQk1fUVQ0cVVOZVA2d1hET3JFYzVJSVBMSjlmWVhvM2YxblpNMEZ5Rnk4VWY4em5pTVhpeEo2ZnVYbVhFS251Z09vR0pxLTY2MVRqekVQWERuN0Zz?oc=5",
+      "source": "Sir Chandler",
+      "date": "2026-12-19T12:29:45+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "El dólar cerró a $1.650 y el mayorista logró su primera baja semanal del mes",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbUtWOW1RX2pKZmJjLVZhWmUzQjhTak5yOE5qV0dpUEg3YURCV3g1UWtWdEd0WGNvQkF5Y0FJU0hmQ25tdEFET0lTYWtvYkhhckt1RXV3Zi1tczJ3aERwaHlIbk81d3hhVzBNd1BmdWkxN1FLN29OWmJLRThySTY2c09sVzJ3Y2U1YWRnU2NnVjdkYVZmUlF0b3VudHZveFFWWGdWemQ3T21WYllNd3dFZ3Z3U05RaEUwdHlPSWNHalU?oc=5",
+      "source": "El Argentino Diario",
+      "date": "2026-12-19T04:23:51+00:00"
     },
     {
       "topic": "ar",
@@ -118,13 +153,6 @@
       "date": "2026-12-18T17:44:30+00:00"
     },
     {
-      "topic": "ar",
-      "title": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 18 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmJseXBITlFXMEhxZk1PbmNRWGpqQWdKVUdSREM2eEFoemtWa2xYRF9Ja2tWcGdSTmRlWDc3T2c5QXU2b25oMExIOUtfbzlndnFVRnd2blRPNWQzZl84RnlEY3RKUFpJWGJpUnVkNVFueVNWb2hzajI5TXJ2b0U3R282aEk5ODEyWUdBc2lIVUVpeXl5Y1HSAZsBQVVfeXFMTVBoMHk0WnhHOTJLVU1Ud1h4eS05cUIwQVdrRnplS25CLWkyUjNaWmthb2N5eUp2Mm1xdUx4RnI1ODFhSkNfTUpuLUs1bldWelBWbEdxVTRhaEg3OWdwckQtb2ZwMFdiSmZDOTBJR3hhNThkSWxOcDUwQkRBdTU4bXpqZlp5Y3o2NUxXc3huVWMxZ0lBZ2JFdW8tOTQ?oc=5",
-      "source": "C5N",
-      "date": "2026-12-18T16:02:00+00:00"
-    },
-    {
       "topic": "ml",
       "title": "Mercado Pago y la democratización financiera en México | El Cronista",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcGwtZjlUOGNiZ2NqMUd6YWRfbGFUX3J0bGZzYmluenF3ZnBqX2dIdV9xanF4V2dscTBKUExyNlpyWHVDQVRFc1BSNWVBS0pkLXNPWXNxRFNJQjBYUWhtZTM0OEQ1UmdEcjUyR0RZOENLbUJxbDl1V3V4Q1NCb3JBVWdieE93VnhSV1B6WmZoN2VkVlVoc1JlUVBiZmZ0d0F2eFpwYWtXNkhqWFVxUnMwMWs1S2NhcDZHSWp1RHJTMXpEbk52Z1Rma2hiVEpzN2Z6ZGVmWnp6STXSAfMBQVVfeXFMUDhNT19rYVpYQjJ0S1l6LUo2VDVmeE04VVpVejdUR1lIekplZmxjMElZTEpsWmVhNFlyazJheVhla2VSWktaRmhJV0hFeDNYU1I1WTJPTS0wVDN2NWVwYzNtNnk2ajhJVzZ0d2R3Yzl6bTFIczF5cnFhMWEyTUZQTkMxOGVaYUhQeE1fRzA3SmNmc3ZoTXg2cFMzdDZZWDNBUXFkODE4TW9TUmxBX2wwcUtBRVM3VTNIdUZQX05ZcDBobk0yX19pa3RFczBKUnlCb2tGa3k3OFBlc0d3cUZfWk9MQjgyemg0X2hZMC04MW1wV3Nv?oc=5",
@@ -132,32 +160,18 @@
       "date": "2026-12-18T16:01:33+00:00"
     },
     {
-      "topic": "ar",
-      "title": "Dólar hoy: a cuánto cotiza el oficial y los distintos tipos de cambio este viernes 18 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUVlGWXF2MlQ4Y2o3NENMSDZuRzVaTW5MQnpiUzFIaGlWX2c2R3p1YUhBeWtvRGRsQVpWU3A3aFpHSG9aRkRmR0dEcm5NcUgtNFo4QVJYclBmNjVVTUJBaktMZkFRdXhMNEFkbDhuUml0SEZORGI2VXJCZ2dVUnZGRkNUN0lIRDdLaVFiRkc4VEY4Qy1IWk5oUm90WlgxY3JoR3d4RFVBTW1KN3p5Nl9ILXhKdDRhdUt2NG1Ic1A5UEF2RExwdXR3cHZ3bHlXQlFHNGZXYWpfWnVBRmhwdWtJN29WbXZVYkJZNXfSAe8BQVVfeXFMTlhUMUQ2blEtOU9mTzhTUFJFcm00NUtmYzh4YWNqZjhQWDhtRGMyUExha0ZIOW9YOXlxT3hYb2Z0RkhpU3poRDZFbGxIYTdoQ21lVWRDWlZsX3RlbzNVcTg4V24xdFdfMmxoaUd5eFFsdTE0eTNXRDJORk1mUnVyNmgzbTBVLVFzLVRSV3NvVzZMQ2RRMHJZemlUUm45UzU4d3V1R3hleDlDSDNSMzJqdDJzWTZqUGtOaVZVaDJfckFObHBMbDdfMGlvVDY1dEhFUW52U05oNUpiMDZNdkxhNWF3em8yZVAtNjhyN3dMc0E?oc=5",
-      "source": "Voces Criticas - Salta",
-      "date": "2026-12-18T14:40:05+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Cómo cierran la semana el dólar oficial, el blue y los financieros",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRnNlbl92anFORFpVeGpTMHUwcVpDc1dUTUJ1WlB4V0FpQXFJdlExekdrZWp5c3MxNG1udmJ6RlF4Yzl4eGxnQjd3ankyYXZxbzk0UWt6X1ZrSjlKOWtWVG5yeHBmbWJLdE5QUi0yajVzZ0RjcFQzbkQxdEtFajZxdTU1OEhaMEtCa292M3Nub0xqWmF3R2JDM3lzVTl6a2NHVWNmSTd3RktETHFFdllxRW9jSQ?oc=5",
-      "source": "Punto Biz",
-      "date": "2026-12-18T14:39:22+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Euro BLUE HOY: precio y cotización de este 18 diciembre 2026",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUWNNNzZzUFZ4V3lSQ0N1bGd4RzNwNDhpbU9ZYnlnUkJRamN3d1JTOXd0UXBDb1kzOWpJYlJ0a2VJcWhGQk5pOTB0dkJKTzJsMWtjV21wNlJXWC1jLXpBVDBMT1FWZkpSQVFmSGF4cFVQVm9nUkdnSFJPdXdXRkMzck96N0Q3UQ?oc=5",
-      "source": "Infocampo",
-      "date": "2026-12-18T14:35:07+00:00"
-    },
-    {
       "topic": "ml",
       "title": "Misiones y Mercado Libre impulsan juntos el comercio electrónico",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNVA4bTRLM2lYZUtVNTFtMEprbHI4cnVneG5qWUVnakxFRVZvRjJ1Wkw5OVB3amNHWWhEQkE5MjNTemVmRGtiT3RqdTJrRlBjT1N5TDVDNUFZc3l0S3RHV2VtSk9EYUhVR2pMWlhaeWxXd1JteUY4eHF2RUJsUGxlQ0hZX0R3WVRvTUFhaElrOXgxcGhHUUlWRVhGeHRNblNWRVl4UFAtaE1SZlpBbGJwRg?oc=5",
       "source": "Agroempresario",
       "date": "2026-12-18T12:58:37+00:00"
+    },
+    {
+      "topic": "ml",
+      "title": "Coahuila se integra a Polos de Desarrollo de Mercado Libre",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVFQ1R2JQM3p2MnhZSUp4NlIxZWk5OEZrVnY5cm9qeHZHcnUtU0FmUURIbjdvZy1seld6dG5HdjVJSTZyUUliZVQ4UGh4M0xyenYzRnVsdndnTlR4UGNHVW11LVJrMTkzRW43VzJxb1pGNTMxVGdSMlI0Q3V3ZW9vN2RhSTRJYWxnSmZxcDRCYVBlU3plclE1aV9iVEFHWkZhTUtfUVZpYw?oc=5",
+      "source": "La Prensa de Coahuila",
+      "date": "2026-12-18T04:19:44+00:00"
     },
     {
       "topic": "ml",
@@ -172,20 +186,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZnBsb2F6YldJeWROSXR2Tk9NUFpkNU1QZW90bEM1SThpaWp0RDdNTnhXYlg4aWx1d0JJeXJqYkJzOWtaSTZlZkFTN1VtMUw4UlN3YzZ2d3pWTW1ZaEhfWHo5a0pBVVBLSWRyZ2tRNGpKcHV4U3dlc3lka2dnQlprVzNBdVJRdlR5SjZHaGFhdVJ0UThPX1d3aWR5Mm5YZ0lmRXkwQ2hheFJiRmxQeUZEcDhGYU1fWWdpbTNkd08zSmRrdw?oc=5",
       "source": "Perú Retail",
       "date": "2026-12-17T22:24:08+00:00"
-    },
-    {
-      "topic": "ml",
-      "title": "¿Aún no tienes regalo de Navidad? 5 opciones de Mercado Libre que pueden llegar a tiempo",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZnNrZjh2WDc4a3psblFnUGpWRWtvMmJ0RFY4YTRhS3NzS0NCM1JfVVRCaHdsNVphbGI4OXJRVzZUZFdNaEZfcXlfZ1h4c0ctb3Mzal81dmtpMGt5N0NOaGMxMVFJdUtkU2YtYXRSckg1QUVuNnlUaGsyaGhGb3FUX1drbEprbWx3d3BFaDlSX203MG42QWE4M0tpVUpmTHhsMFBTbkpmaktZVklwaFNDTWU5RHRhM0FNd3VvYmFTT3c3alBuTkZpcHBn0gHeAUFVX3lxTE1najBRektfTnNMa3lzdXRvOHdEdnkxd3pzMmFMWEVaM0hkQ2V0QnpWbHNhU2c1bVliSS00Z0VvVUQxcW9ja2UxRmo5bEJIaE5MNFNsbzlFazNZUEdQVjNuai1DOHdMcjhudzIydFdzMzNiRElEMDNFTXBzSkRmZzZfZzdnNTR2UlhXajBaM2NKelNpTDNjM0Q2cUUxUzBvbU54UERkaXdXcFFrVF9GZGJjWGdyQmF6bk9pRDgzbXlvaUYzVi10SDZRYVpVbDNVVTU4aTdVbWNtY3pvbXRqUQ?oc=5",
-      "source": "EL GRÁFICO",
-      "date": "2026-12-17T20:00:00+00:00"
-    },
-    {
-      "topic": "ml",
-      "title": "Mercado Libre suma 725 marcas en 2026 y supera las 1.900 tiendas oficiales en Colombia",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWUhOdEp0RW15Qml6c3IyR2hxX3JpV1l1ajJoY2U2N0VtQWREOHg4NFRaa3pvZ0RKa0ZqcTZ6V09rVEZVM2VROGpGZlFwUDNLTWhHUDRqX2FabTV3d1dnQVRCRW9mTFZEMTlGeW95V1dZbThOSGFaWlhfdm1xRUFrNWF6VFFQVVVKMF9hSDdZWDdTTi0xVkV0YzNHS0RCTUlQMFR6UzVpXzNFR2NYMVBoUVpsZldkdVlrTk1DdXF1S001MEU?oc=5",
-      "source": "Forbes Colombia",
-      "date": "2026-12-17T16:03:07+00:00"
     }
   ]
 }
