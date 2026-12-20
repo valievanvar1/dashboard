@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:43:23.743257+00:00",
+  "updated": "2026-12-20T09:14:36.936179+00:00",
   "topics": [
     {
       "id": "ml",
@@ -21,45 +21,59 @@
   "items": [
     {
       "topic": "ai",
-      "title": "«Самые мощные системы должны создаваться в демократиях». Аnthropic объявил, что отключит в продаваемом ИИ функции для улучшения сторонних моделей",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb0JEXzl6ck4xY1d2ejlJS2ZNUno0LVAyUXlqSVBPeV96Wjk4cjZrdEdIWWpqMHVCQzQ0QkdPQkFOTEpVdU5vM3pKQUl0WDdIdDUyckEwazFyRGw5cXVtTlR0VXYwRHlwOG8teXF4LVZTTlFHRElnU0JHdjllUC16SUNYempsMW5JSjlsSS14N0xWZDc3Z2NCZl9UVm1pRnNlRGFSMm1BcXNTSnVpZVQ3TGg1U2RfWVFKT1JLU3lNNzd0UEE?oc=5",
-      "source": "Русская служба The Moscow Times",
-      "date": "2026-12-19T16:26:10+00:00"
+      "title": "Anthropic анонсировала Agents Forum в Нью-Йорке 9 февраля",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVFRejZGSGRSYXc4T2QwSkxITnhpVkhwWkU4aDVrd2Y1VTV1bUpaV0RMQ0dHN1hxYk95RDdzM0xPQS1zU3Q1LXowX090TjI5a2J6dW1JMjMwM18zMDVSU29hREE1X0NxbUlfSDdYYkltQXdndHltcEdMblFjQnU2MjNQak4?oc=5",
+      "source": "Pasquale Pillitteri",
+      "date": "2026-12-20T09:14:02+00:00"
     },
     {
       "topic": "ai",
-      "title": "У офиса Anthropic почти месяц голодает активист",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94Znd6YU0tcGU5Vm9ycHhodnI1U2cwRk5DakVDbC10eVlEMFJuUDlfd2w1RldFMDlzUFZnMTh4bjRvYnVzb0QxT1FuVVpwYkhScjd6aFFB?oc=5",
-      "source": "Код.ру",
-      "date": "2026-12-19T15:56:15+00:00"
+      "title": "Anthropic запретила Claude помогать в обучении новых моделей. Для себя компания сделала исключение",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZHd0VlB4SzY3OWtyUjFYWkJOZ1BwMzgxQW9JdG9OaThIeERGeTRsV0U2UVdNX1VHTEgwVlZ3MGROczZTRGgtNE56c21mRVJEZlhWTXptSkhTcWRNeWE3OW9yYXJMajdYNnQxZG55bE1ZTzlBdVVBR1RxX2VfUTBISDRub0QwZUtrcHkzbTFrU0Jxb1hhTklKQnBHNnRIamJlR2hmWlZES2tMR29YYnRxVWRkQzJzRG13U0ZRdk1PR1k?oc=5",
+      "source": "dev.by",
+      "date": "2026-12-20T09:02:00+00:00"
     },
     {
       "topic": "ai",
-      "title": "Экс-сотрудники OpenAI и Anthropic заявили, что безопасность уступала гонке",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZzhTbUd6QkZmYVExY1RjbmRkUnNoUnlUaTlKel9ST3RVY0RFN2hHXzdHbVVQVkpLMWVkTHJ0ckwtcFhFbHdITzlqN2gzQWo2Nk1zbDVMN2s3akhhcnFRa3lIaWctT0VuU0l2ckpHQVBJTTBKV1ZnNUhFTE1VZmpzaHRLRHVuNk9QaG5LS0xPM2Zmdw?oc=5",
-      "source": "Tproger",
-      "date": "2026-12-19T15:42:52+00:00"
+      "title": "Claude Code и Codex теперь в одном приложении. Raycast выпустила бесплатный менеджер ИИ-агентов для Mac",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeWZwSDRXempiWm93d2w5eWRtdWRXZFRxMjhKTl96VzdSSkZnbnlHN055ejY3YUlha01oLVl3RGl4cDZhakNFWkhvc08xOGJmdUlGbVR6eGVXa2w5Q1BIYlpxSlVtWlRKbGdzbThLdXlRQTZOOEx4bFlmUlhYS1pQTEhQcE1peENRTGZjTTk0Y1ZCRkJFWEhYR05WSFNrcC1KUGUxYktvT2huVXlaaGlPQURuVXkyXzZ2X0hPRWhRc0RuRUtyc1NXUG1fN2hMc3M?oc=5",
+      "source": "iPhones.ru",
+      "date": "2026-12-20T09:01:58+00:00"
     },
     {
       "topic": "ai",
-      "title": "Anthropic подорожала до $2 трлн за месяц на бирже – что вызвало такой рост",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcmRQejI5QnQyNFVKdVpBcUlUMWUzcUowU1pkLUVhZ2dUbFNxNjAyZUk0TmVzWGZfSXVuRHhXR0FZNERZZVJkUUU4aHBHSXhEd3FJUkFoQ3V4NEZkZEt6NUlmbkI2VWFCLWU5c3BTenppX1dZUVJKNFhrTHNoR1h1LTBqaDEyQUQ5bXRZeUJVOF9OQVk0UGJ4OUNnc0xFUE5SNlVpYjNzY0FWT1lyQUFYUHgxcTM?oc=5",
-      "source": "Tochka.by",
-      "date": "2026-12-19T15:41:06+00:00"
+      "title": "Главные решения аналитиков по ИИ: Anthropic — топ-выбор",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yNkhKd3BiTmh4VjBJOXg1N3hKRkZHZ1Q1V3FfbXR4dDdXRUROekR5ZEFFWk8zWEk3NDB1Sm50bGpLck83eE9yMmFtR25sRjdXc2xtalRERTRUdHktTi1vQ2R3MjdQVjJLX2U2aEVGOWs?oc=5",
+      "source": "Investing.com",
+      "date": "2026-12-20T09:00:00+00:00"
     },
     {
       "topic": "ai",
-      "title": "Под жалобами на Codex и Claude Code на GitHub раздают вирус",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tS2ZrQ01rSl85ajNEVmp1cnNJeDRvRmh2dFotbXY1ZGJ0R3c1R3p0aFdqbHdnanpvUEtJX2laTEttZXAwZWNfSHJUM0FUejZKLW9JYUU0VTdXTkZBUkM2MUZfemt6QQ?oc=5",
-      "source": "recomixtech.com",
-      "date": "2026-12-19T15:40:38+00:00"
+      "title": "Папа римский отлучил от церкви всех разработчиков Claude и ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuV3dmWlFNOHFCUk9mT2lTbTNLcmtodDQ5RlVGdU4wX1VaeWhtckxPSnc2b1ctZ0poYVFTallFQmctYzZCQ3BESHBxQUc2TjdjanV6SkM5VkR0enZtaWZET0pnajhtOWc?oc=5",
+      "source": "ИА Панорама",
+      "date": "2026-12-20T09:00:00+00:00"
     },
     {
       "topic": "ai",
-      "title": "Илон Маск раскритиковал новые ограничения Claude от Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3d0ZUhBbUNDaENHalJhbHc4ZEdDV0huS2J0TGRNVXRUbmF2bnI4NVJiemhlOWdaWFg5dVBjUjZOVVJjZXJpRWh1aHVEUWRtVzNndXdzeWR6T1BCdlJyZHJoTXdfYmJtSFVJeWVKQWQtX2pQVVEzX2tkQXFJVy1yZjNHc0VFQmgwRjl2Yjh4bw?oc=5",
-      "source": "airpress.kz",
-      "date": "2026-12-19T14:52:17+00:00"
+      "title": "«Газлайтинг» и «отравление»: почему Anthropic умалчивала о бунте Claude Mythos",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOczFRVXh1SGpaS09oY28yM3JGcVhBTTl3bXk3VjFhM2g5ZlJqYUcySEVSLU15U2JUOVJIUDVXU2cydjJkbXBLUGRwb0RjUGVEZHNYT2ZJTl9CV2dVVWMtaFB4ckdwSU1YOE91QkxjTWRzSC1TNkpkQUhfZTVfZm1qTmMxdC13SDVYYTNLeUFlcmJpaTI0RHBXZEh1Qm3SAaIBQVVfeXFMUF9XTVAwc0gyRXM2WFh5TjBoNDdRZy1mQS1WSUpCTE1rQ2tLc0t1dkJ0MUhqMFd3dHpMMWtOa0hQN2VzRWVOVTdqOHVZUEttbkVKSEctSFZKVFhraW1UcEdCM2I3QkdVT1IwYXZJUFdKVndvV3FjakJlRzljQ0hlczI1emkyX3NyeXI0V2FGV2VmVjF6bTg2UnhfLXo1cGRlS0FR?oc=5",
+      "source": "ITC.ua",
+      "date": "2026-12-20T07:40:46+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Как Claude за три вечера портировал FreeBSD на промышленный одноплатник NAPI2",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1helhCU19EdmRwVDVnTURWaEhKa2NVUXlvNGtGT0J0NmRwTExxRm41UXpoa0t1VDlxaEU4YkN6cGlyb2xQVENDTzdfSzBMODVxaW0wTWMyb3E2X2pzVm1mTDZlN1c0N0FKUDhNUdIBWEFVX3lxTE1NdUZsWng0T3ZLbXpnNXRESjI2a29COFZtVTdYLXBlRmh0azNEaUI5MXlHOXROLVNJa29kQVQ5Nzk3Rk9BZVRzbHVPWTFQX0xqeHR4eHktTmE?oc=5",
+      "source": "Хабр",
+      "date": "2026-12-20T07:18:24+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Anthropic заблокировала предобучение LLM — сообщество ответило запретной лицензией",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS1NzTEJoVXRqNmI0VndmOGxDMlk1ay10ODIxcTNNdWFVYndYQzhsTGJHVF95QUFHcGFiaDdkX1ppRUVCVzJsY2NiNkJsWGpzcmczQkZSNWRLNV9Cc0s0MDU1WktUbDVIeXQxaEtFZ2dON0d0SFBLYkFwbzdud0x1eUFINktDUmlXLVJzUGhWQS01WFZOYlRfUXU0WQ?oc=5",
+      "source": "Techora.ru",
+      "date": "2026-12-20T07:17:29+00:00"
     },
     {
       "topic": "ar",
@@ -67,20 +81,6 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVDRobkFqNmJxVEI0OHExb040aW9JdnFBVlNYY0pEMTFBM283LUdBYXBlZ01KUUtYTUxQdjF5UDFraFdGcFVWcFdBU3EwNW1wbjk1QzlQRkxhdWVwVll3TGtyeHZUTkQyblMzQVNLU29ldVQzeFVIaUthbGFKXzluenBRbVU5dw?oc=5",
       "source": "Infocampo",
       "date": "2026-12-19T14:35:07+00:00"
-    },
-    {
-      "topic": "ai",
-      "title": "Рыночная капитализация Anthropic впервые превысила $2 трлн",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vX0RmdExIQkJPYWNuZmlVQ09tVEhyOUhrR3AtTlVWdEhSRWoyMzdBVzZHalFKMVJ3eXJVQjF6LUdfbGYyQ2d4c2NfUktfSms?oc=5",
-      "source": "Виртуальный Брест",
-      "date": "2026-12-19T14:26:35+00:00"
-    },
-    {
-      "topic": "ai",
-      "title": "Anthropic создала язык программирования Rattle, чтобы заставить ИИ доказывать корректность своего кода",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNanB6VXpGa0MtSmowMGswMTJQRnlMdzItcngxRzZRZHVFdWVWYWJ5aXJkNEdLOE14NFNKX3Y4TmRQbmlFZFFDUmVOQWJNQWF3Y25mT1pBeU1NLVV4UjRnbkRYempZNHkycWd5UFNOdG5iZE5oSkNvblRBT3RSb1RJeVpPQVNNQ0tQOEdYWVI1dEFYeW1kMV81QWxTTlhaSk1yTm5QQmFtZVhIc290Y2VBQUNtUWFfblJYSEQtSGtzN2RJaXhJQ0HSAcsBQVVfeXFMTmpZdUJYZzZlOHh4bWtIRlZPR3g5N1AxSV80dHVqT2V0d0JNSF9aTUNkY3dDeUdkam9pVnhwMzFLZUFTR1JkdVFwN0ZsblczZXhBM2pnWXNHWDVTSTROM2czaWNzMXBnb2ZURDNqSm9uQjhfdHljNUV4cXIzUUpuTmwwcmR6WENfdEh5RDhXak9SUjk5TGJjOUJMT0pRdTJoTkdmenhBMm15aFRFMXdjS1dJS19vekhRa1V3SW9QNTROS20xZ1VtelR1cVk?oc=5",
-      "source": "3DNews",
-      "date": "2026-12-19T14:25:00+00:00"
     },
     {
       "topic": "ar",
@@ -105,10 +105,17 @@
     },
     {
       "topic": "ar",
-      "title": "El dólar cerró a $1.650 y el mayorista logró su primera baja semanal del mes",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbUtWOW1RX2pKZmJjLVZhWmUzQjhTak5yOE5qV0dpUEg3YURCV3g1UWtWdEd0WGNvQkF5Y0FJU0hmQ25tdEFET0lTYWtvYkhhckt1RXV3Zi1tczJ3aERwaHlIbk81d3hhVzBNd1BmdWkxN1FLN29OWmJLRThySTY2c09sVzJ3Y2U1YWRnU2NnVjdkYVZmUlF0b3VudHZveFFWWGdWemQ3T21WYllNd3dFZ3Z3U05RaEUwdHlPSWNHalU?oc=5",
-      "source": "El Argentino Diario",
-      "date": "2026-12-19T04:23:51+00:00"
+      "title": "Dólar BLUE HOY: a cuánto cotiza el 19 diciembre 2026",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSTVYQ2FqVV9WdWZRREV1Z2hOTjFNSnNaSW1VZE45NjFBRWFnSDdtRi0yMEtZZmNVc05SSmJJQmg0SmhWQ3FsMzA4ZWFaYldsOFhSTVJIMGVGWjBhZXVpYktnZ2lxS1dXNGVBRU5GQUZuVmRlM182TS1CNXN6UWh4aU5YUHE1dWoy?oc=5",
+      "source": "Infocampo",
+      "date": "2026-12-19T10:09:57+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar blue hoy: a cuánto cotiza este sábado 19 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbmJHSGlwcXJmTWtIV1E2b0sxSzRMUzRESS05U0xHbEVJbnlPNE1XMU50cTV4WU5yMU80X3hMWFFHYXc2WDJqQTl6bGZGYmNKZXNlRWVpVDJUQXltblJReHNocVFpWUZjelJTcE9xdWtNYlhpSTQ4NERzV0hmNXE1akFPWERjWjBad0pZTHE2STlWYmlNb3fSAZsBQVVfeXFMT0NFbGhnY2lWOHRFR2JMRkVqckkzbmZnOW9rNmlSREVMQnM3NWRkN0JNZjJPQllrc0k3cGZ5SUdFNWpVendXVDZxY01ZZTZ2S0xQMGpuQnZXWlBLQUdTSVNFbU1UQWpKTUllbl9hZVhhQ0ZiR2NTdzFvMmJPRGNON2V3aFZ1WkpfTmI2VmRBSkNLV3pEYWFPSmZtWkk?oc=5",
+      "source": "Clarín",
+      "date": "2026-12-19T07:00:07+00:00"
     },
     {
       "topic": "ar",
@@ -126,24 +133,17 @@
     },
     {
       "topic": "ar",
+      "title": "Dólar hoy: el oficial sorprendió y anotó su primera baja semanal en más de dos meses",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbV9qT1BaSkxrdWUtSVpDWDkzMjhJdmdtUVFNREtpZkdNRWJHcjRiUzZZUFktdTBiR0VCNHZidktUMlBJSldhbHg1VXBIQTNiX2w0LXpFb1FnSFdFeGoyTWV4aDlKM0VJb282ZjNUZ0prWV9NNmVBVC1MV2IwV0k2b3dyVE04aUg1eXBoYlpCVXZ6bUw2Z3NzUW5jN3dQLU5hektadzlrSzFfeVBUekxBTmYtbVBDbHVmbG9KUmd3cFI5d9IBxwFBVV95cUxNR21ucWJQTUNBOGxVVHM1NWlQMzk5ZTFMYU5DbHhBZDlRN1B4VGZTY2huRl9QWjZZRnV2S25kVlcyWjBKb3l0Z0RoTDAyQXRxNHdMTHd3RU5TcWNIMEtIWXN3YzdxcVB2LWd5bkhLNDlmN2xwajVxbXEzVFoxdVlNU0xBVmFzdGNZaWdTaXpSR1Q4TlEwbEFKcXdXU295VnBlZENackYyblBpeUUwN0RmRjlzQjlXSnpOR3VxaUZ6cDRpMUF5Qms0?oc=5",
+      "source": "La Gaceta",
+      "date": "2026-12-18T21:55:24+00:00"
+    },
+    {
+      "topic": "ar",
       "title": "Dólar hoy en Argentina: cotización del blue y el oficial este 18 de diciembre",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeGJfU0VHVXczWGE1aXU4eXI0Nk94d1hJdnpMV0FYLTRoNDZNRWRzSTcydXpDc3ZsODRHajk2MTItVkFUbDZNX24taUZ4b0xjNkJvN1dGWFZwQzJYQWRzSElKN2JydkVpR1FxV05rajZzSlV5clc1bzBaV0ZXSG1RYkZtdE1mVE1Na2VYVmRZcnpvMmFHNW9CQnA0dzdZMGs?oc=5",
       "source": "Ecos Diarios Necochea",
       "date": "2026-12-18T20:10:57+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Dólar oficial hoy: a cuánto opera este viernes 18 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOME1DQ1UxNlhnZWpkM0Z2QkxxTlpHMThxMzEzVmJSMEVvRWNGOUNlZkl1M2tLMDVaTEhnRXlBNUdHYkNqTjNQcHlNN2ZnZ2hjYzdESmNTY19wRW45TFJPNVhMZUxVVl9jVEdYZTFveG9na0J2ZFh4aUYtT3dJTGtHa3BObmQ0WEJXZUVQZ1cwM3Zka1Y5dXJ4UFV6bzBTUmw0MHduR21B0gGrAUFVX3lxTFBNdTF5LWtYNFVxcjJxOWNHcDJpcDdZNEhhc19ncFhRalVqa0lWNXJUU09LUzI4X3YzZ3huTE5UZVY0UW4yOXFrQ0F3YnFxTmlLXzBHSDFucTdfNUdPdkNHZFlyYkRlVTJ6RGlLUUxKdmQwWU1NbkJ1RHdzYkdmQzdpb29pT3dmYTJvTGFiNHVCWV94U0ZJVW5hbGotYmNUNm5IYXRyQ0dacXNZZw?oc=5",
-      "source": "Pilar a Diario",
-      "date": "2026-12-18T19:18:00+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Dólar hoy, dólar blue hoy: a cuánto cerró este viernes 18 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeVpjU2dkVFg0N0NKMzRrOHkzRDFqNTZFa0ZCcnd4OW9QTnVtaTBNSjdaOUZjVXV0bERiQWU3dWRHWTBvTHBoY2NPTzdJR1Jud1dsVGNTYVl0ckhYQU5jeE02UHNXWFZJVHowcWJMTVJraVhVTmVoOFRkZlJGdVF0eS0wd0dmOWMxQ0ZVWWQ1S08xVFFLRTF4bXZZcG9vRE1uQWV6THFXTnhzWWk5Zm41X0l4Vmd5UHE1aWktZ0VSa1J0QlRLa1HSAcsBQVVfeXFMTk1TT3ZYUHVablp5MjhGbjF3aDFFMC1Gb0hSR2Rjek9Hd3F2aVZUa2dJRE9McmNNbXlZZklFM0o5eDAzZEZnQkdBNnNhTVR2endUazhEQ1UtaXozYUtXNXJKQzR1NTFDdEMwUlh0bXE4dFBVWlRiSFNWcDlnUWRES2t2VVpjeTdUR0YtdmZqRnYtZVNIbUJiYkYwSDdMTjFqMmM3djg3aHBfVTRmYk9qY1BJQmVrcVZRUkRUVERLOXRSME92VGhNeW9mcU0?oc=5",
-      "source": "Cadena 3 Argentina",
-      "date": "2026-12-18T19:04:51+00:00"
     },
     {
       "topic": "ml",
@@ -168,10 +168,10 @@
     },
     {
       "topic": "ml",
-      "title": "Coahuila se integra a Polos de Desarrollo de Mercado Libre",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVFQ1R2JQM3p2MnhZSUp4NlIxZWk5OEZrVnY5cm9qeHZHcnUtU0FmUURIbjdvZy1seld6dG5HdjVJSTZyUUliZVQ4UGh4M0xyenYzRnVsdndnTlR4UGNHVW11LVJrMTkzRW43VzJxb1pGNTMxVGdSMlI0Q3V3ZW9vN2RhSTRJYWxnSmZxcDRCYVBlU3plclE1aV9iVEFHWkZhTUtfUVZpYw?oc=5",
-      "source": "La Prensa de Coahuila",
-      "date": "2026-12-18T04:19:44+00:00"
+      "title": "Claves para evitar el hackeo del celular y no ser víctima de estafas, que aumentan a fin de año",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV0tlUENGUW9XY1hNUFY3UFpGclNkN0dlcnVULUV4UGE2T3ljUFZYNTFFTXZzcUxSRG5lNzM1ZTJzWjBmOUJmYVJKTHd4YjA2YlMzZmdKZFlTaEQ1dmlLLVdGcVlXQ09RY09HZUd2UWRKX1FrM2dhcHVFX2E2TDNaZWRIWHcxYUh5ck1FUmdyUEpyTVFPQWN0cm1vZDRmejlMdEtFSDMwVGRUVXVyTExRQ0pTZHh3TVhvOXQ3Z1FhZ05zWDMyNTQtVTI2czZmSU5CUmNhcWx4WTRpaXc?oc=5",
+      "source": "Contexto Tucumán",
+      "date": "2026-12-18T10:28:00+00:00"
     },
     {
       "topic": "ml",
@@ -182,10 +182,10 @@
     },
     {
       "topic": "ml",
-      "title": "Shalom lanza su marketplace y amplía su negocio más allá de la logística: ¿qué ofrece?",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZnBsb2F6YldJeWROSXR2Tk9NUFpkNU1QZW90bEM1SThpaWp0RDdNTnhXYlg4aWx1d0JJeXJqYkJzOWtaSTZlZkFTN1VtMUw4UlN3YzZ2d3pWTW1ZaEhfWHo5a0pBVVBLSWRyZ2tRNGpKcHV4U3dlc3lka2dnQlprVzNBdVJRdlR5SjZHaGFhdVJ0UThPX1d3aWR5Mm5YZ0lmRXkwQ2hheFJiRmxQeUZEcDhGYU1fWWdpbTNkd08zSmRrdw?oc=5",
-      "source": "Perú Retail",
-      "date": "2026-12-17T22:24:08+00:00"
+      "title": "Guerra de gigantes! Mercado Libre denunció a Temu por “publicidad engañosa” y el Gobierno ordenó frenar sus anuncios",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVkR1Qy1WOThxY09vWjFGeUo5ZWZEdXp1YWFEVFptLTVkVmdZR2NWWG1jUWtrUVNxNExidHppVGJUZjNZV0FRdDVldVpTdG44WXR6emRzNVl2MTdwSWpQb01mYzR0YnZScEVvZEg1NUluekw5cWNOTXE2YjFlQURCUS03Yzl1T1I0ZlFabGFtX2FrTlpBMkk4Vm1TMjRZbDlENjczSW1sTFN6MzE0N2pwYTJKTUtta0NPOV8tdzNKNU5RSzdfOThCMW00YUpwM09oZlByUmtpZUJWaVdJUVHSAeYBQVVfeXFMUEFFbUt1cTVnMU13NHI2OG1Ea3Ewbmh3NjNOdlAxT19XZEFqdDFlWHgwQXRNeXJVUnJDSDBzczEta051ak92SFBScklGMGdFdnBWX3RpTGpPTmtabVNFd0ZxUGZsbEluVzVxUkhNVVFaYkFwYlFDSjhyWmpRWHhuUGxSMXE0NVVKelVwZXdRcFlJUVBTR2g3M09uVU5TOUZVQ1VsQm5nbUdnLUdlQ0JqakowMWQ2NlFOckpUdF9QVlk2RFpfOXNlcDlKRlFvVVZUOFlYUkVhbWFYRkVBaVV6NXRWUC02d0E?oc=5",
+      "source": "revistaenterate.com.ar",
+      "date": "2026-12-17T20:31:33+00:00"
     }
   ]
 }
