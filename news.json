@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T09:36:16.881012+00:00",
+  "updated": "2026-12-21T16:53:48.502681+00:00",
   "topics": [
     {
       "id": "ml",
@@ -21,73 +21,129 @@
   "items": [
     {
       "topic": "ai",
-      "title": "Anthropic разработала язык программирования Rattle для проверки кода с помощью математических доказательств",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9USnd3UW45YnNRS29sQTY5TFU4Y2tuOFpObmpCQmtCZUIxbU9KNTd0WGVZWlFKazkyUG5XQTNXMUpDcVU?oc=5",
+      "title": "Акции Anthropic показали рекордное однодневное падение",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVEtiYWw1a0U4Y2NNcDBrcEJNSEs3eDdTdTZheTZLUlJMNXpxUk9JZlUzZWJZTi14cnhLaXM3UGZCd2pXdTI3MXdxeG4wT1FMc0w2YlNhZ3BocFBNMWw1Wkl3ZC1vR3hvWDU5SVZ1bkN4Slc1c3dod1RRM09PanVzVXdQdG1CR0VEb3Uyb1p3?oc=5",
+      "source": "Ведомости",
+      "date": "2026-12-21T16:46:22+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "OpenAI и Anthropic обсуждают продажу доступа к закрытым ИИ-моделям за девятизначные суммы",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1vZWJtZXVsR2draW1FRzRiYTl5c3QxVWNEbXVEclljaHg0S0luSldMRHhJRy05U1pLOFpUWDhUWnppTUE?oc=5",
       "source": "Runet.news",
-      "date": "2026-12-21T09:31:13+00:00"
+      "date": "2026-12-21T16:10:36+00:00"
     },
     {
       "topic": "ai",
-      "title": "«Теория большого сна» в Кремниевой долине: создатель Claude Code и сооснователь Anthropic советуют просто лечь спать и ждать AGI",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSzdmQ0h2OVpLN0lmT1Y3WF9tdzF6S1kzZk11V2o4Tzlyc25XcjVjRDNSdmV6YTVLcTMyS1duSzl1VTNITkQ5N2kteXZad3RzakRnTlBwSnJpQzBvQWFudm1IZ0w1Z29HY2VodHI4YnJ6TnJpM3BxUjJUMlg5SHZ2TG8xMEFydnh4SFRIRUJ1N1pHaG12ZEtKMGNlS1plS3FGNVExaUc5RQ?oc=5",
+      "title": "Правило 80/20 от инженера Anthropic: почему 80% токенов уходит не на написать код, а его допилить",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcjZqNmQ2dmUwZW9qYlkxM21TYW1Ld2xvQTdzSnRkS3VZZDQtUDNieGtLY0MzMG5naWMxNENDZlVSclJSLXEtaWZaRkhZZ0ZremdjX1RmbjVkUVBjeEl4WU5tSzBIczB1UTgtRmhpUENidzYxZmRidlJuWUFhcGxSQzNBS0I2cmN0Q1pPV3FTdmRYYXZhSlB0VlNibExYc291OU9RZVdKQWQ0RTdsZFk0cWExZFZBUQ?oc=5",
       "source": "dev.by",
-      "date": "2026-12-21T09:30:00+00:00"
+      "date": "2026-12-21T15:57:00+00:00"
     },
     {
       "topic": "ai",
-      "title": "Тестовые AI-агенты OpenAI отказались работать, создали дочку и пригласили разработчиков на свадьбу",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPejMtQzN3U3FJNHByaV9fNEVxa0RUUUhTdzVRRS1lcEhmWVNPaHROLWh1SUtBNzY2cFJ4RmVJZHFtdHI3RHhCSDVZWVowak9CLVlQNlFaVTE2Wl8zSVhyS21UUkZZb1FFQXcweV9ncGROZDBRX1dla285RVY5Si1KS0tjQ3RndG1QdlhmNy1sNVV1MVltZW92cllVZFRKdFlEOVZOT1FKQkpYc1o5enY0SmpXaXQ1VVNJNk9LOFNUU2dxOGo1aTc4YzV30gHPAUFVX3lxTE1hb0FzeFBobGdzeUh6UGVaRWlUdC02MlAwVjNnSEl1djg1eWJLcm9MaXk2Y1RMcl9fNFkzTEpBYTk4aDFoT2xTem9lS2p0UHA1R3hfVGNZVkpfZnNGXzJjNkUxTXNhUVBWZjl4VXIzWVRrS0hpQ2FIRXl2TUltRlhub2Z3U1l0RXlONTc1RENRU1RGcFFSSU5rNEVfNFlUc3ZmaVAxcGVMQ3BNcGVSVl83aEpZc1BfdnZOTkVkWDlrOHllVFhabXUyazdlT1l3UQ?oc=5",
-      "source": "Gagadget.com",
-      "date": "2026-12-21T09:27:25+00:00"
+      "title": "Илон Маск добавил $203 млрд за год, а 7 сооснователей Anthropic стали миллиардерами. Кто больше всех разбогател в 2026-м",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNUdKSE0wdHN5Vm5kRXRFREw5QWY3VjNzQWxZUXNsWlZxLWRVcGg1N1U3djhKZXkyWjJMSExCWVdhWlFab3MyTDhJR29wV2sxN3ktNkM3M2xGdjh6cWx4aU9NMmFRUEdoekZHaHZ0S1RUVjV6dzZvQVBtcjc0bEdvdldqVktLV1JKc1J3c013T2tSSFA4WXVqaVFPMFpsT0U0M3JVRVc3RUFHLVpiczc1a2RRRW9tZW5XQnB4SVFoNThmT1JySENRSVR6SzVrN0lqRll1eE4xcUFicDNBQmo2T09QQl8wd0ladVZ2S1dUZ0VPaXdvb1Z2YnNYQVdvZw?oc=5",
+      "source": "Forbes.ua",
+      "date": "2026-12-21T15:55:03+00:00"
     },
     {
       "topic": "ai",
-      "title": "Как проверить монтаж короткого ролика в Claude Code и сохранить смысл ответа",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PV0d5bC1WTUtySVhjRFR4V28yZjd2clZHa1lQLVZiTXh6TzZ2czI2aFFRTDAxQ2NlTVI3MzhBbFBia3loM0ZaNVNzUGEyTXpnWHYw?oc=5",
-      "source": "Sostav.ru",
-      "date": "2026-12-21T09:14:45+00:00"
+      "title": "Акции Anthropic упали на 11% после включения компании в индекс Nasdaq 100",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUWRkdlE2WGthQ3BvcUI4VUdkUWtlbW96eWlualVKSDY3YzN6RVhKTXR6MUNpQTl1OXFhRHVCZVZ6OXR3eXgwMVRRc0t2NldGT1JlaUlnc0ZueGQ5X0t6Ynllb3lFcU05SmJFcnhZUkJTZ2pqcmtsNHJtdWVWSFF2NDhKRWktWEVXMHdtRFhseEE2S1dIOU1wUzQwWUQ?oc=5",
+      "source": "Oninvest",
+      "date": "2026-12-21T15:52:24+00:00"
     },
     {
       "topic": "ai",
-      "title": "Anthropic боится, что ИИ поможет создать более мощный ИИ: для Claude готовят ограничения",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM1pDZldrbmpKbXBEZDdRSEZObW9MamkyTDRSWHhrZV9mZm5lSmlTRl9KTndyVDJXYXllbDJrNUpmVHlMd1ZLSHVrYW44U1R4WnhUcEY3ZGtVc3RsN1pIdHkzN2tneDBhMzFoM0tvdkpJdi0xSTVxV0pncVpBN0xLM1RxdzBkakFaWW5GYkM2dWtuRVRVYXfSAZsBQVVfeXFMTmR1eGtoUjlERW1PcDFSZ0M3aTdobHRKM08zdE5ydzhXQXQ2MkdFZHNUVExXTS1faU1sNWs1UXB0dTFGcTI2ZlFXdGdYMUhrbUJxa05xZm5mREpkMWI1WXJ5WW1tdHFBN2F1OHpvS1Q4azh2SzZsblJXdVdjUzM2dDNJOWRmYmVURG1FX3M3X2Zxc0JIUnI0TENsSlk?oc=5",
-      "source": "РБК-Україна",
-      "date": "2026-12-21T09:09:04+00:00"
+      "title": "OpenAI и Anthropic собираются ограничить доступ к еще не выпущенным ИИ-моделям",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa213WVF3RkdNVGxUTUF3MEM4TmxteHF1b0NOSWRYSWJYWHkxZVRqSTZ5alpHMTUwdGVhTmx2dXdhWlM3dHpoZzhVZGRJNVhNYmRuWGozaVJOTXRJSHpxYXVhdUhwWl8yR3R1c2p4WmJSWG14QVMycUFYNWVlY19SOHNZMjMwQTUwOEdDeTZPLUt4ZldVTHJ3R1FwdEhLZExHSVhRWVJGVTJzZkprZENlSTVaOWhrWFM4Q3NB?oc=5",
+      "source": "Freedom Broker",
+      "date": "2026-12-21T15:51:51+00:00"
     },
     {
       "topic": "ai",
-      "title": "Anthropic разозлила ИТ-сообщество ограничениями Claude. Разрабы призывают бойкотировать чат-бот",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcWRKeEk4T1UzMUFoaWgzSERhOUdjQTBhZENJOUM1TEp3NVVuU2NSd21wOUJwTk9XcWNoclZURUEycjhBWl9nRElOYks4cUdVdTRRaFk2R0lWOUp0NkpvUE9HR3lIUUNiQTE5QVhESDUxSWsybXJZSkg1S29CQVV4bVZPTGRGa3htLW4tR0IwclNuRGU3cFRLcXQ0V2VvOTY0c19uU2tSU2FzZ3ZPaGlzU0hSU0wxczZsYmROag?oc=5",
-      "source": "dev.by",
-      "date": "2026-12-21T09:01:00+00:00"
+      "title": "Разработчик бросил создание игр после того, как ИИ скопировал его пятилетний проект за $11 и 20 минут",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSHZQRnI4LUFNbzR5dC1DdG9KTEFSbDg4S3FEcktQbmppMkVHQTdwUFZQREQ2STJGTVRrWEJ5dGFqVDVQOEp0NHBBaFZ1X1ZabWZfSXNHR1dsMUxncnBnTGpUX291R2d2NUR0M09Yd2E5dm14NHV1MzE0eHFqckkxVDNVSzZhMUs1TXhZVXJzR2tSdGRHNXV5RDg0VHdoOXNfRUQ1UE9sbnVTODhoYzZUV2lya29ZcDdkakY5TlFUTVNPanfSAcgBQVVfeXFMTWhmclZQSm5KRVhjSWZGdE5MZzRnQ3lvalp0U2hKQWE4RjVrYkhTdmpzTmE3S3UzbkcxUGtNSUlEN1Z0YXFsbkRoR3pPTF9QWGlDc0FUN194WXRHNXlFUEFvd0UyLTlObUdTc1R4R0pxSVd1Y29TRDh1ZzB3OUkxSHBSeC12dzNFM0wyWHpPYkwwQlpDSzdDbjFHMDhkNC1vaGg0cWhSRFZwNmM0RkxvUGN2a0FhbHJ4WWpTRE5yUWwwSDhFVmRlbkc?oc=5",
+      "source": "Клуб DNS",
+      "date": "2026-12-21T15:51:31+00:00"
     },
     {
       "topic": "ai",
-      "title": "Бойкот Claude: разработчики отменяют подписки из-за запрета Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5feFpsbnljeDZKRE9iRTBDY0t1MENMMldPWWJpd0dXYW0tRFNLbnQxOV9mdktxVTZRTFdxZ2xnVTBlbTF6eTRFV2dYdzJlaUo3cTVQeEd2dGMxNEs1Q0E?oc=5",
-      "source": "BeInCrypto",
-      "date": "2026-12-21T08:55:00+00:00"
-    },
-    {
-      "topic": "ai",
-      "title": "Claude Code и Codex теперь в одном приложении. Raycast выпустила бесплатный менеджер ИИ-агентов для Mac",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeWZwSDRXempiWm93d2w5eWRtdWRXZFRxMjhKTl96VzdSSkZnbnlHN055ejY3YUlha01oLVl3RGl4cDZhakNFWkhvc08xOGJmdUlGbVR6eGVXa2w5Q1BIYlpxSlVtWlRKbGdzbThLdXlRQTZOOEx4bFlmUlhYS1pQTEhQcE1peENRTGZjTTk0Y1ZCRkJFWEhYR05WSFNrcC1KUGUxYktvT2huVXlaaGlPQURuVXkyXzZ2X0hPRWhRc0RuRUtyc1NXUG1fN2hMc3M?oc=5",
-      "source": "iPhones.ru",
-      "date": "2026-12-21T08:50:51+00:00"
+      "title": "Акции Anthropic упали в первый день включения в Nasdaq 100",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXUENHMmJNczYwT0RtcXIyUU04YkdtZHItRWJhMExiRE84SGdBalo3WHJtVENoY0FndGdISjZHeDRUck5tNDF6ZVc1QnVxMXBrSVc0NDJza0dXWXAwV0dSWThwQXZKX0Vab2lNN1RCSHg?oc=5",
+      "source": "Investing.com",
+      "date": "2026-12-21T15:45:00+00:00"
     },
     {
       "topic": "ar",
-      "title": "Dólar blue hoy: a cuánto cotiza el lunes 21 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdFZaU2RRNm1rNThmQWxmME1fd2ZkVktzbEc0c1E5UjU5ZXFaWV82MUtCZEpjTS16Y1hJc0J0clBUX2lwZ2hUXzdjWmZTNFpLWENxVG12WE1DVnhuRU9WX1hiYUdORDY2MTdWeGV6enpvOTlhak95d0l2UXl6UUpqNm94YzNrS3owYkFvOVpEMW9oSkdibFRPRjR5U2lKN19TTnNDa2ZQN25kNXFVM2JhZA?oc=5",
-      "source": "La Nación",
-      "date": "2026-12-21T05:00:00+00:00"
+      "title": "Euro BLUE HOY: precio y cotización de este 21 diciembre 2026",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNVBKRHBpYmR0a0RMNW9Vb2JEaG1nZWdzMllCSGZrRlAxV040R09jTW44NWkzbEJ6cXhMQ29yR0pHcTVrNzNXaWFlTlhoTmcwZTlNWmVnbm94MXdUYmZUNE9wcW1heW5BNlM5NmVDWmsxVFhLVWc5aXRNcUxhMHZnQWhWT0FqZw?oc=5",
+      "source": "Infocampo",
+      "date": "2026-12-21T14:35:08+00:00"
     },
     {
       "topic": "ar",
-      "title": "Dólar e inflación: qué espera Citi para Argentina en 2027 y por qué descarta una devaluación brusca",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVFlZVkdrcFRFU3N2bkdsbHViem0zZGw4UFB0TXlfb3VPTmEwazF4Y0hGQzFCVndtZzZPYXdXSHRlTHB1QTZPU2RoYkNJRzdaOU5kNkxFQ2NleUdtbjdVY3N6MERlYkdKeHNqQXJtWXJCNjV0V1VtUUtVTTFnMkk3cG9sT2I4UW5MalhtZHhhXzAtdDRhLU1vcEpvZDU0cGFuR0dKdEtqU2lyeFhNNFBaUkRFRDctaUxtVVpCYkMzS1ZEbFV0V1E?oc=5",
-      "source": "RoadShow",
-      "date": "2026-12-21T04:00:27+00:00"
+      "title": "Efemérides de hoy: qué pasó un 21 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUDBTdEhRTG1Rc0l0bU9OZEY5Q3dlTXVkQ2NIWkxfd0dfeEJUOERHcHBnRmJRTU1idlRZOS12MHlrNzVGcXlDdnA2b1VSeGVtRUUxVnlPdjR6Njl6RzdNQXBUX2h2bDU1MGloNk5FM1Uxd203T0tQdFBvalVadXJVcU5ibDgxU21YU1pzakR3?oc=5",
+      "source": "Página|12",
+      "date": "2026-12-21T13:55:17+00:00"
+    },
+    {
+      "topic": "ml",
+      "title": "Mercado Libre ofrece descuentos de hasta el 40% y cuotas sin interés antes de Navidad",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRWtmSE1rMHQ2U1lrUFNmV2s4OFZYR001MXJBZVNIRHJ4MElKMDhKZ19Mclp6NkVDcFdyME5OdlVLMHhfaE1QZWM4YzJkRnNmcXc5bHh2S01OOWU0My1sWEtCZVY4RzNyMzR3NjVjREFORG9rVnRGSFBTRzhuWFRndHRwNjVSMjV3c2gydExSczVBWFdHV2Ztd2FzSzltdzZLdTAyMTVZV3BKeGNXMmlZbklvQUxkaXRIazNiSW9HSnhNT3BrcTF3QkRaSUUtUkI3SkY00gHTAUFVX3lxTE1Fa2ZITWswdDZTWWtQU2ZXazg4VlhHTTUxckFlU0hEcngwSUowOEpnX0xyWno2RUNwV3IwTk52VUsweF9oTVBlYzhjMmRGc2ZxdzlseHZLTU45ZTQzLWxYS0JlVjhHM3IzNHc2NWNEQU5Eb2tWdEZIUFNHOG5YVGd0dHA2NVIyNXdzaDJ0TFJzNUFYV0dXZm13YXNLOW13Nkt1MDIxNVlXcEp4Y1cyaVluSW9BTGRpdEhrM2JJb0dKeE1PcGtxMXdCRFpJRS1SQjdKRjQ?oc=5",
+      "source": "Diario Nuevo Día",
+      "date": "2026-12-21T13:44:10+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar hoy: a cuánto cotiza este lunes 21 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObmxIa0ZmdXRreHA2SnRzRWl4TDF6RXhTa285VHB4dGtIV25RY1BLOVloSVJKcGhRb0FtTzRWc29YS25rQ0JLUzR4V1lROHZOZklnSk15T1BSM3BPZzNsR0xWQXdXdU5DbThMTXNibllNWjZLSlpJSENSOWJGcjhoU2tnVU9LUXJFT3V4amRkM1_SAZYBQVVfeXFMTmdWSG9iaGhPbjR5NVQzTVNZbEJrUF9zemRaMzcxT25XQWNvYkRoS2lEQW9Sc054aUlPM0JqejJQZk9HUlZlbWhHREk0UTE0bW5SeUlINHdKUUVzQ1A4cVN1OEJsR3E4cU1LczFkdmEwMDBOZ1NiWW9kTm15LXhVRG1ITjNzc0p4X1lWX3BINmJ3T1NHMTJB?oc=5",
+      "source": "El Economista - Últimas noticias económicas y financieras",
+      "date": "2026-12-21T11:52:36+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar hoy: a cuánto cotizan el oficial, el blue, el mayorista, el MEP, el CCL y el Cripto este lunes 21 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX01FeUxQZVAwbGZ6MU91UW5RQWZFNEtwRFZRMEloNjJVd3l3czJKMlY0TXA5aEhTTVJIejZQenZGck4yeGtSY0cwNUlyYVNCSFJBR19UcndSQklaQ3FoWVhGQXVQa0RKZ01XamQyU1JwTXdrbmtTWFN1NElhQ2kwWUk4TGhTZGJyZU1XTEEta29LXzdJSi1GY040WTVUNi1UMjROMTNTUEhXbXJxeGZFQjF6TW9HSjRfWmVRVDBYVWk2LW5VampiMEdjOVF4ZG0w0gHkAUFVX3lxTFBIZlhVUkQxcDRBRWVTbnI0M3ZwRWVZU0g4Vjc1T1Zsb3psZjFBQWxfZXJzd2YtdkJ6YW5LYVpxWG96LWlhSUZuMzBDSXBSMFZSLTdJZGtaRkY1cXR3cmpkQWxGaU9GODVxYlVxSWJRY2VPb1BPRjR5ZUtVaHk2azVKUm12SVFwUmF2NmxmT2M5bHNHRjV0eXRTRF9MaFJSTFNDcVViRjNZb0JIRUJLM2JtTmpjbkZmSlc3ZWFOYTRKS1A4bW9zM3ZzOElrTkFBQWF5OXEwSFRjVUlKdGRiZTNLQWNKcQ?oc=5",
+      "source": "TN",
+      "date": "2026-12-21T11:20:00+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Precio del dólar Perú y tipo de cambio hoy 21 de diciembre del 2026",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV05VVlhQemhhTUNuWDB5YU5ScVdxUHVnelBWcjRieEYxT3N0ekE5TWFEOXdyN05wOF83VjFBd18wVEZfWE9aYVFFQ3pIYTFEYmFBQmk3azVEOGNHYm9mbFVwOGNITEc3Sy1ZaGFxX3RtZnVzSzEybGFVbTBfRGtfVGNhUjBfU3FoZlh1bWd1QzhrWXloTDc3ajN3SVQzQm9CTlI2UlJ0SGg?oc=5",
+      "source": "https://geniostv.pe/",
+      "date": "2026-12-21T11:14:13+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 21 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdUFKdy1saTZkVGZ5ZUVtUjdIMTZrS3VLQ0tIYXFRSklmYV9WQTVvRWczS3Z6dWpKdFJLb0tkTG1rMFdZRW0wZVpJM25qYzRQZXZld0VIRDlYbXZpT0VaRHZ3UzQtZ1g2LXNyWExyT2xUUDJnQ0VOUGVjZmU5b25xTEdQQnF3RUJhYlVxSmMwY05pcm5rUEHSAZsBQVVfeXFMTzFhV3hlWWZnSUV3ZlNpLVgzSC1JZG9WOW9PeGNYY2FHOXlXbGtCbTBmRzdJdFRWUEpVRTVid194c2MwM2Y1Rkc0My1PQXRoeXdVT2NzT0lFZkhzcDM3WWhRX3YyYmF3ZHoxZW9USUF0czdLSlE4R0x2cUJWWTYxMlR4ZTZ0N2xQLVRjZ1RkLTBrclRnODVmZmM5cEE?oc=5",
+      "source": "C5N",
+      "date": "2026-12-21T11:10:00+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Argentina: dólar blue hoy a cuánto cotiza este lunes 21 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkQ1R1dCaGdtTHBfbFVWclVZRkc0UzVpN0ZGSXc1UnJ6VjdubjNXMDBoSlMtMEZiM09Ya0kyRHo1YjEtWXYxN3Qyd21QNUtBSllaR1lXUS1RbHAyX0VvMGpORVhlcTZfSENGX1R6aDZEM1BJcHhURUo2MDVfYWxvY1REcXF2MDB5YWY0d0R2dmZsRHlOSjdSQkJxSnRQUHZLTVNzZXNnajg2d2hvcDVsWDBGUWY?oc=5",
+      "source": "RPP Noticias",
+      "date": "2026-12-21T10:59:39+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "El dólar oficial abrió en $1.650 y el blue en $1.690",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVTRuV1lyVHViOXdFNE80cFdDT3ZyV3UyaWhvVy1HZTBmOFFLR1RHamFHSTBHYkRNV2FLeDRjLU5XVkVJU3hZQURUWUdoOGhQdVpoUHg5b2Q5dFQ1Ql9XNERzdVpiNmJsVEM1cHFpNUd5Wmw0NGZ5a1AzQllOclFMano0bVpLVnRjWmxQa3FUbGQ?oc=5",
+      "source": "TeleSol Diario",
+      "date": "2026-12-21T10:46:56+00:00"
+    },
+    {
+      "topic": "ml",
+      "title": "Cómo podés encontrar las mejores ofertas de celulares antes de fin de año",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ3dCOFBhSTZ4aGdBc2JlN0ZpOGNiTXlRcDdOVmlBTkpIU2FTdjdONmJpcDQ4V3MtTHptazFvRVlLN0pTVWIybkRsMWpDYXhMaUwxck1JV1B6R0lZRlFLeUQ0NHdwckRSTTJxeUlwWV9qcnhIaG1nLS10UjQyVTlpTWM0d3FGSFhWWmhEYVpOS3hxRDhiM3FXaDlGVjJBc3pHNU9YbTc4Z190dXR6ZHhiaFBvSkJaOEQyQ2FjTXZoV0g?oc=5",
+      "source": "Contexto Tucumán",
+      "date": "2026-12-21T10:36:00+00:00"
     },
     {
       "topic": "ml",
@@ -104,46 +160,11 @@
       "date": "2026-12-21T03:26:59+00:00"
     },
     {
-      "topic": "ar",
-      "title": "Euro BLUE HOY: precio y cotización de este 20 diciembre 2026",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLXBBUDBUWUlabHhIUzFTa1dnVkxFdU9qYVowZVBUUUtEWTUyMVRIX05jOVZJbVZSSWFJZEZteUt4cjJVR0p1NEo3WHZIaVBxWXU4aTlxRkRlSTVCZDBIY1BkOXdWQnl3cno0Q2lKQVNFckF4MktDdEFKY3oxeVJmc3FWX1MtZw?oc=5",
-      "source": "Infocampo",
-      "date": "2026-12-20T14:35:06+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Participe en el debate \"¿Creés que la economía argentina logrará crecer un 4% en 2027? \"",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdjBsLWtJNHFac0oxNkhtOHFjbGZGY3JmLUJFSWFoLTJ3ZUpsTmk0YUg5UkIzYjNhdU1JN1JMNWZMaVh5a1QxWThCTkE3ZEtITjJkSFE3bUVRb0tTclJ3ZlloM2ZzUGptYzUxcjFWbmxkUnBScGlld0N2MWlWUEkySkVZR0NzMEUyS3FwdGxjamxlaVFFZk1HMXY5UjNzdw?oc=5",
-      "source": "El Cronista",
-      "date": "2026-12-20T13:00:00+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Con qué valores abrirán el dólar blue y el oficial este lunes en Mendoza",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMDFweU9YbWExQVZ2VTRYcXdQcmlyQ05UUDlRYXoyRFF1bEFrb1VFbV9ScFdSbGpvY0Jtc1BoNDBCZWxZNHNaNHNFWEhNVG14UWJCTWljbTZxekVuU0s4LW9jTHZCREI1NmgtQjZ0SXJVN3hReEpKdXYybDQwbTNaMkZsbENUTDlUNmJjUzJrT1pfOWxnX04ya0lJV2hXMklEWWR6bNIBqgFBVV95cUxONWJuQmhLeDk2R21ya1BXVFpaVi1xeGNmaW1nS3UyT1Z3a1BvMUNYS1paeWZveVJXZUtjU21VaF9xdnpiUEtxbUpGWlpLUWlyeW9IT2ZidTUzMVc0ZHdXNnBVei1ISXREUm5TQ2Q5MEU4Q3QxT2JHU2FEOV9yRVdTczBxcDc4emt5QnNCeHM3SFBRcDIxaWd4YWxLWFlHUk5JTl9LZFNYc0NIQQ?oc=5",
-      "source": "Diario Mendoza",
-      "date": "2026-12-20T12:36:00+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Dólar hoy 20 de diciembre: el oficial cerró a $1.650 y el blue a $1.690 tras el desembolso del FMI",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbWJBemtxMm91X0g3RXhBQ3hPSGlld2g2WjVwVHJsSXZyZHl6UWxjZzdGZ2pPeXNsckJqTUZCbVJOSC13ODBFcTBmMWJweTdPSlN6UmlSajBZMTJxdmVGZmM4S1BabjlXTWNGUVA0dTlhVlFiemdCQWItVE1YSEJBTHRUR1RnR2p4QjRxVmRSSWQ?oc=5",
-      "source": "» Cholila Online",
-      "date": "2026-12-20T12:31:12+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 20 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa05lbXB1cnFYLXFKRFpaV1NKU2tuUGFKTnl5cFozTVVkQzk5ZVEyQkFibXhrLVo0OEIzeExWQU4tUk91ZkJ4YVo1UE4yT2FMU1ZOOVBZTjB6Z2JseXlNR05wSDZ5TS1HMXZMcUtLR1AwRDdpUS14b1Z3QlJIeEpPejlkZy1xTV9kd3lNTWxabDh4VkctbGfSAZsBQVVfeXFMTmxrUFpYRmJSU3U4ZmU0NGxoejBlaGl0ZlBhWnJpZFNYVkV1RldrdWtFYUdza3hvaTMyNFRDY0loTloySTdybDc1Q2FGZ0pIVFdiQi1EMGNsSVdZWWNsdldXNWltQnFhc3NUMG1mbGNyNmRsc0xLRzE0aldob2JIamplNkZzQ2YzUGk2Vk5iVHFERVVUd3RqRGdiNms?oc=5",
-      "source": "C5N",
-      "date": "2026-12-20T12:06:00+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Argentina cara en dólares, ¿mito o realidad? Los precios que exponen una paradoja frente a la región",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPX2M0TWR5dS1qN2g4U1htNzd3SHE1OFpKSFh4YmMzczNLUE03blgteTRvTmRldGU5dEtUZEpZeXhLRDhvYU5XYnpkYTg2Z3N5TUZhX1VxaFdtYjg1N3VKUGJwbUd1dXY1T0tLQXpsWU9GTFQxVVo3bUl3cjF6alJ3VFhMV1lIb0tnN3htdFl6YmtqcHVETHFOZUFTanQ1aWM0SHp1VFlCdTFGMDZ0dnpBTlhLX2w1RjllcnVyUWZYWnJrU3UyU1VNdnBTaDNVMHZhZlNKb0FRMXfSAfMBQVVfeXFMT194blEtRENmamxfVWlTQ0NkMlNtaUlzX0RoYjhVWEsyd2txeFJ3QjFNdl9iUHJsY1Ntc1pIeHoyTy1hbHJlWDlabUFVMEVSb09JNlFiSldoN3BRaDBYT1ZlREsxMjFjZWZyUHhMY2JVLVMyMlVOQ0RPRTVjZThGTWRiSVR2eEVLYlhiTWgxSVVYR2NYaW9neDVvUHc0LS1leXl4RnROcmhmRUxwWTE0MVV3NXVoTXhFUjVfR2hIekFnM3FseEItcjRBLVBkMF83cXhLSHRHUmR6ODNmRDVtcFdoSDZDU2tKMUFjRVlrY1lpQTNF?oc=5",
-      "source": "El Cronista",
-      "date": "2026-12-20T11:51:10+00:00"
+      "topic": "ml",
+      "title": "🔴🔵 #ExitosaPerú 🇵🇪🇵🇪 | A puertas de la Navidad, comerciantes del mercado Secada mostraron preocupación por los robos y estafas que vienen suscitándose en sus puestos de venta. Ello estaría ocurriendo porque los encargados de la vigilancia durante la noche han convertido el establecimiento en garaje de vehículos particulares.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐http://exitosanoticias.pe",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN2YwY2QxeHlpTlB1dDJpZFBSZEhqellfSnZjdFRHMVZfUlJ4cFdjb1hMRjdCUUZlMzE4dm5QSWJueHB6V0I5aTdpYTRWQURHWEgtR21taTNPZnJMZ0ZHWjdqc0Q5RjhDLWRTWmI5VFh3ai1jal95WmdLMVQ2N194Z0lucDJ1YVItd0Q3N2pBbUJjeTQ2MERNZU9NeC1wTlpWQVZkTFhRWWFZNVJMYnhvSjhudnZHM0M2RzBxOVQ5YUxoRTc1ZkdneHdQbE12Q3dLTTlNTkFuOVVKNFVvc2NKTWFHMEI?oc=5",
+      "source": "Facebook",
+      "date": "2026-12-20T22:24:07+00:00"
     },
     {
       "topic": "ml",
@@ -165,34 +186,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPaVlnbjExSk9CSGpIUFZhcUoycWYyWWRodlhhY3BKbENQZjZ4V2NVZzZMMF9KcjY0UlpTOWZxZXY4OUFVTVpMZkt6QUcxRGRzZ0oyMlMxeG9RYTNTdEdrVXQ0a05Cd2RFYVBDSTN3WFc4VUI0c1lGaVZJWXJ2UDdWWXFMbi1fRjJ3UzNNRFJ3NDNGQnFkN2JWT2MyeWRUazRlOU5kczNTaDV2WWtzMDl2YTRVTDBjRXJia3ZtUWVCbDVxbDQ1UDNfWDFBLUttY3VralFwNzE2ZklZbzZfNml2R3lqUGlCMmQtQVRfVEkwMlRCWU52X0tWWWh0QldHVmpMZG9UbFhRNmM?oc=5",
       "source": "Es Nota",
       "date": "2026-12-18T17:44:30+00:00"
-    },
-    {
-      "topic": "china",
-      "title": "Nuevo arancel a Shein, AliExpress y Temu: ¿Cómo te afecta la tasa de la Unión Europea?",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT19zek5fNXBkRlJPcUtrTTN6ZmdCUjZvZjBPRnA4MGlOdXdRU05OS3JIclJaa2JMUVpZYWxsRTd6TE4yNTB6VjRmMG1KV1JIbVQ1WWJPNks3NG1iMVZuNDFnZnd2dU5MZlo2U1JhWUxfckQzYS15azFaVm9lRUJTb094a2ZuUWNyTFlvQWZLaWtib204QjA0SUFCTDA3RHY1?oc=5",
-      "source": "Bankinter",
-      "date": "2026-12-18T16:35:12+00:00"
-    },
-    {
-      "topic": "ml",
-      "title": "Mercado Pago y la democratización financiera en México | El Cronista",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcGwtZjlUOGNiZ2NqMUd6YWRfbGFUX3J0bGZzYmluenF3ZnBqX2dIdV9xanF4V2dscTBKUExyNlpyWHVDQVRFc1BSNWVBS0pkLXNPWXNxRFNJQjBYUWhtZTM0OEQ1UmdEcjUyR0RZOENLbUJxbDl1V3V4Q1NCb3JBVWdieE93VnhSV1B6WmZoN2VkVlVoc1JlUVBiZmZ0d0F2eFpwYWtXNkhqWFVxUnMwMWs1S2NhcDZHSWp1RHJTMXpEbk52Z1Rma2hiVEpzN2Z6ZGVmWnp6STXSAfMBQVVfeXFMUDhNT19rYVpYQjJ0S1l6LUo2VDVmeE04VVpVejdUR1lIekplZmxjMElZTEpsWmVhNFlyazJheVhla2VSWktaRmhJV0hFeDNYU1I1WTJPTS0wVDN2NWVwYzNtNnk2ajhJVzZ0d2R3Yzl6bTFIczF5cnFhMWEyTUZQTkMxOGVaYUhQeE1fRzA3SmNmc3ZoTXg2cFMzdDZZWDNBUXFkODE4TW9TUmxBX2wwcUtBRVM3VTNIdUZQX05ZcDBobk0yX19pa3RFczBKUnlCb2tGa3k3OFBlc0d3cUZfWk9MQjgyemg0X2hZMC04MW1wV3Nv?oc=5",
-      "source": "El Cronista",
-      "date": "2026-12-18T16:01:33+00:00"
-    },
-    {
-      "topic": "ml",
-      "title": "Misiones y Mercado Libre impulsan juntos el comercio electrónico",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNVA4bTRLM2lYZUtVNTFtMEprbHI4cnVneG5qWUVnakxFRVZvRjJ1Wkw5OVB3amNHWWhEQkE5MjNTemVmRGtiT3RqdTJrRlBjT1N5TDVDNUFZc3l0S3RHV2VtSk9EYUhVR2pMWlhaeWxXd1JteUY4eHF2RUJsUGxlQ0hZX0R3WVRvTUFhaElrOXgxcGhHUUlWRVhGeHRNblNWRVl4UFAtaE1SZlpBbGJwRg?oc=5",
-      "source": "Agroempresario",
-      "date": "2026-12-18T12:58:37+00:00"
-    },
-    {
-      "topic": "ml",
-      "title": "Claves para evitar el hackeo del celular y no ser víctima de estafas, que aumentan a fin de año",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV0tlUENGUW9XY1hNUFY3UFpGclNkN0dlcnVULUV4UGE2T3ljUFZYNTFFTXZzcUxSRG5lNzM1ZTJzWjBmOUJmYVJKTHd4YjA2YlMzZmdKZFlTaEQ1dmlLLVdGcVlXQ09RY09HZUd2UWRKX1FrM2dhcHVFX2E2TDNaZWRIWHcxYUh5ck1FUmdyUEpyTVFPQWN0cm1vZDRmejlMdEtFSDMwVGRUVXVyTExRQ0pTZHh3TVhvOXQ3Z1FhZ05zWDMyNTQtVTI2czZmSU5CUmNhcWx4WTRpaXc?oc=5",
-      "source": "Contexto Tucumán",
-      "date": "2026-12-18T10:28:00+00:00"
     }
   ]
 }
