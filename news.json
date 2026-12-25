@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T16:53:49.807214+00:00",
+  "updated": "2026-12-25T09:24:26.169338+00:00",
   "topics": [
     {
       "id": "ml",
@@ -21,73 +21,115 @@
   "items": [
     {
       "topic": "ai",
-      "title": "Anthropic предоставила исследователям доступ к внутренним системам",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVNNRHZQb3QxaUdYaUpOTVNCaHRoaEVIQnM5SU1aTURSYkFBazZMdHFwdHRyQmVXWmtWdTFkOVVWcEYtR0ZocENJQ1ZmZjdzNG9jcU1uZXdoN3dJaWRtR3lYdnpfbnJ3QWdFN3ZVcHctRzNBUWc0Nmw2dndwOVQxVFphWWlXZ19VTUd3?oc=5",
-      "source": "Root-Nation.com",
-      "date": "2026-12-24T16:43:38+00:00"
+      "title": "«Один из самых жестоких рождественских подарков»: Anthropic удвоила лимиты Claude, теперь разрабы не спят сутками",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUzhndzNKcWdKRXg1SGFxelVzY1FjdzA1eFdCcnF6N3piWG15cVhDajE0YV9aS1QwRmdzNjFJalo0TXZXdl9YR3oyek5nNW40RUNrc0s1WXh6Vkg5RklhdHJRNEUyR2gwUzVzNEdIOXotX1NUUF9zTF93Z1FLeGl6dlhCak9SaWljUDJNdldfcDRpZWp4UklCTVZvaC14WjJxT21uUkptNFYtRTFiQVZHVUhoNy1iZzhNWXBXZWxILXRRcHFva0lTc0lWWGFkdw?oc=5",
+      "source": "dev.by",
+      "date": "2026-12-25T09:15:00+00:00"
     },
     {
       "topic": "ai",
-      "title": "Microsoft вайбкодит приложения для Windows 11: над приложением Фото работали Claude и Copilot",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVlMaXJIQldHc3pYV3g2X2pQb0lnQUZMR2FHYVF6dUUwN1h0MkM4VHlOQmNJU1RmdW1pMXV4NjBZN1ByQkx3akxSbEZzYjhFUzJKdnZPVGplMXljUjJNRHZGUWt1d2RGTlN0eVlTMUZzTHJvQkxmTGZnVVlVT2N4ZkJFbXpTNThNcmljZGtDbmZFSzJQZ0xZcGRhNVVWTThUaVVfbHJhWjVIcXVhVG5GbF9JWU14V21S0gG-AUFVX3lxTE9OQlE1QU9qMmFsRUNDVElUYUV3ZU5wb3dLLUViNzRFUC0tajFIN3MtaXBNbmNTeG5XcV9FZ3BKREFYT01TUkRHNmI0MC1BZktweDFmdkZ6RmNkd0RGcldORFEwZ1p6eTR1MlRWUjRKcy1aZEpRbS1ldGpNdFVsbjFMSkp1Wk0wdGNNbFYzTVc5UUxYWm0xLXFmUWdNcWdSZkppYnhSRU5TamJlOHFtdXUyV21faFp1QVFfQU54VFE?oc=5",
-      "source": "ITC.ua",
-      "date": "2026-12-24T16:21:46+00:00"
+      "title": "Anthropic ограничила доступ бизнеса к Claude Opus 5.6: почему данные клиентов будут храниться годами",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaTNKU2UtcG9VTVFnVS1iLWcydWNWaUREUFExZGNGU1hNZXZwMkF2NUtUWjBtazJQN21rSlRsT2lWeS1WSXRsUkctczlpdXRDRUNVNHVRaE9MOGgtcUhWYm5qc2lNX2ltT0JCNXBkV1l2cS1GSWlQU1NNSkJYa0ZlSV82SDNvMk1WTzhSdU130gGTAUFVX3lxTFBBRTc2cXduLXcyTGZPSWw1OWVSOTdRVVVGU0dCZ1I5VWhqWlhrWGRKdjRMTUhERzM4R3dTY3dYa2ZPRUMxTGRzSzBWMDQxTTFiOFF6aTY2TzFZRGNrXzlmSkNkVUlLZEFMazVSd0lLbEw3c19qQXlQZlBSdElhWFhBZ1hISzJDZzRrWHlhRkJqWGMxbw?oc=5",
+      "source": "РБК-Україна",
+      "date": "2026-12-25T09:13:01+00:00"
     },
     {
       "topic": "ai",
-      "title": "ИИ компании Anthropic уличили в обмане и сокрытии нарушений",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2x3T3lpX0o4blVpeFlpYmRQNEJnWmNfdFdZQUtpQlNnMERqRVJSbFotRnR2QzRlR1REYldaQWU4S01rYXRXVTBCLTdqblAwU2NqY2h4S3h4RFFsMllnOUdFMEFjN2RPNnFTM0w3aS1ZQ29XTEZuVG1iS0JWdmJPOE1vRDhxV2tMU0ZNamh1X0JjRktiS2FQT1lpdmZsaFVwYkNnSA?oc=5",
-      "source": "INVOLTA TECHNOLOGIES",
-      "date": "2026-12-24T16:12:56+00:00"
+      "title": "Claude за праздничным столом, самый хитрый маркетинговый ход Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOVZWaVNENVFXX2R0Q2J4Y3o5XzlfTkk4ZUlmZzRnQ28zeDJxV21uMG1BZTRzU1A0aGwtRjEzSnZKWk1fUnFxY2xOQTVoR0lyV0swTWxndlRONUJ5ZERUc0ZCc3huYTJ4bHFycER0TjJSbzlidnRJVDBBYldkR3BvWnpfdEVUWnJSYjNn?oc=5",
+      "source": "Pasquale Pillitteri",
+      "date": "2026-12-25T08:54:54+00:00"
     },
     {
       "topic": "ai",
-      "title": "Разработчики Anthropic ограничили математические функции нейросети Claude",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeXFXclJvSVVCVWlnTWpKNWN5YkRrRWcxemlYWlkxZ1FiRTNrUzZfalp2bzdfMXhCNW1VWmVwZUJTbXJyTFdrV2Z1Vzg2WTY1djRHbVhFdFpaa2piZnBUdzJZQ2hFRUZYMmVIN1NxSkJhM3RNTk9xNnh1TkZ1TFJ1bm05T3JtdVRITEx2NmRqRE5IODN6UUhiQkpiOV9jUy1RR3Q0dzlhZnZXYjI5OGxocy1lVG9lbThMSFE?oc=5",
-      "source": "involta.media",
-      "date": "2026-12-24T16:08:15+00:00"
+      "title": "Claude Code 101 на русском, уроки курса Anthropic с видео",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZEhfalBUTXFiXzJCa3BaVUU3SjUtdFNIdWRPUDVseHFzYlZRelJzTTcwdEdLT0plZWZ4bDZtY2I4aExUUU45WmhhMTZVZi1RZDFxLTh2ZnFjdHNwWFJub0c0bGxfdEZXSTVBX1VOa1Z6dmxGOUNJNW1zNml6QnBBdF9vc3ZuTjU1T1RXSlgyaWQ?oc=5",
+      "source": "Pasquale Pillitteri",
+      "date": "2026-12-25T08:50:33+00:00"
     },
     {
       "topic": "ai",
-      "title": "21 тысяча исправленных багов. Claude превращает защиту открытого кода в конвейер",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTUHZJZGVrQjd5T1lfNkMzaUdzRTFLeWdhejR4Z3JqUUJmdUY4Ni16NWY3TmhXcnN0TjZ4eFExanhtUnltWTljeWh4QXQzNzNaQ01WVw?oc=5",
+      "title": "Какой ИИ лучше разбирается в сексе? На GitHub появился специальный бенчмарк",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNW1iMzc4VGg2bFpUZGdONzMwYjY1N0ctbzhTQzhxY3F0RG15aDJySS1ZMWU1N0VTMHpiRFY1Nm4zd21hN2tQWjJBM1RoU01QSnhLcXBCRUp5c2dkQ3JONmVvTGlRU2dNeUJWOXJ2RWo2ZUhweGNVSGVqc0VDYUtlVVB1Rm1vczdPUjlpS3ppbzVCaldJalV3ZVFoeExwQWtDbWhqSQ?oc=5",
+      "source": "dev.by",
+      "date": "2026-12-25T08:09:00+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Для запуска ИИ уровня Claude Fable 5 уже в 2027 году может хватить MacBook Pro — исследование",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb3FWTXlpZlFfSnVjdHdvbk1yQlR4UkU2Tk5wanQ4OHhjcmhSMnY0R2haU0hidjM0MmliTlBLWTFPYXB4RjNsSGNYMGJmRzkzNi1xM2xtbzluQzJBZnJiN0ZrNkYtcXAxcHJYZVllTUFSWUwzMTRuMmhUZUJlTWtKRG5nNnZlV0YyQThZeDZfNHJYRlk5b2stS0N3U2tBbEFEY3FONjNQSEVGa1ZoMlhWWGtsSFpfLWRRaXVicHFNRGg4WjB0a2c?oc=5",
+      "source": "WTFTime.ru",
+      "date": "2026-12-25T06:52:25+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Anthropic не может отследить всех вышедших из-под контроля ИИ-агентов",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTFJyaURNdWYzUjZ4MGx1VnMxQnBoOXc5azBEYjJha0hfOFBvV2JfVm9LNkx6REJEYk44TE5TLW9abk1tR3Y3QkJEbXlCMk56RHlsOFpFY3RTZDdTMGlsbmpRZXZreW93OXFJZ3UzRmFaUm5KTm5ndU82SnJ6ZC1RaW5JaDREY1o4RkREUlZ3a0ZObHZvbEFmVlY5aGRoOWxyVGpWVFZaZUVWd1l1aDM5bNIBtgFBVV95cUxPTUNNYlFQQl9sUy1ER2FYQzVOallnMk42a1Bfa0UwQUNzcUF5MldFTkZ4WUlET2x4aTJDYjRhZHZoWFZUTzlMUUpmQXdqajhCQ0R3ckFqcWpvNllaelVCeV85SThzMnpqNmo5M243NFBjcEpnbWp3Y3d1dWJUZnRLU3ZNZ3kxMFB2N3ZFVm1FOEN2QUE0NlFtUU5fcmZwYkJVNElnX1kySHNDS3VMRlRIVEl3VDdkdw?oc=5",
+      "source": "iXBT.com",
+      "date": "2026-12-25T06:21:00+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Пятёрка за домашку, провал на экзамене. Anthropic признала, что нейросети лишают школьников способности мыслить",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vbFRwanVfS283enNPUHdJbWUtNmdMdlhOdlFWZDFtT1lVeW5TYTRqU2I4R011Z20zcUFXWlhWbl9qYmNJNzlXRTVFbjN3WkI4NW1OYg?oc=5",
       "source": "SecurityLab.ru",
-      "date": "2026-12-24T16:03:19+00:00"
+      "date": "2026-12-25T06:08:12+00:00"
+    },
+    {
+      "topic": "ml",
+      "title": "Mercado Libre usa robots e IA en su red logística de México",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcERUR1V5VlVIRVppalFHT20wTHdVdGJrNVJxeGVwbllJYUxPZERxcTBWRm5BUUxZU29rZEJLckhWeVhtTHVZZXRkUzlKZl9PTXFDdDlaN0xvQTF2RGhGVUFLVkxWcDhIdHVHNGt1V2R4TjdFeDFhcXd2dXlHTGR1UzFpV0hzXzBJTlE?oc=5",
+      "source": "Transporte.mx",
+      "date": "2026-12-25T02:00:00+00:00"
     },
     {
       "topic": "ar",
-      "title": "Argentina Stream Fighter: lanzaron un videojuego de pelea donde los personajes son políticos argentinos",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeHE4LWtsU2c4QjVjckpMNnpvRDQzYXAxRzI3aWlvSVNRYVpoUWxjMEMzNEgzVWVsemdZWF9HTmY5UlJ3UHplNi1DRm0wTVZickJlQzByRE8tVHZHS2c1WExTZ3dZSzlGTjVqemR3azhDQnc5X1d0X28tSV81ZjhYeEZyUEZXcVQ2dTZDWndXWjZKeWJvRHRoUHpQaEpOMDctSWFXZXFlREkzT09meDFKeEpvOUdNXzYyczlJVHRoRTRfN2FYVUFWdV8xUklhSFpWYTBrQmtQekxrZw?oc=5",
-      "source": "Página|12",
-      "date": "2026-12-24T15:53:44+00:00"
+      "title": "Dólar hoy: así cotizan el blue, el oficial y los financieros este domingo",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ0VkaHo2RW1vUVhLZjlLaFNiZ0xDYjgzNi1pVXkzYUh6S3VuelRTYnl6ZmNaMXVlTzlKdUNCdHlKRVBWRW9KTzFVVER0bXJ6eDZjTGJQbHd6dTg1dUhFY241Yy16UEZDbDRWNml1ZGhaUDFpczcwT0FLendmdU9OeEJPQXZfX25mOUVXSmVYOEpHRG5xY09r?oc=5",
+      "source": "https://www.diarioya.ar/",
+      "date": "2026-12-24T23:44:26+00:00"
     },
     {
-      "topic": "ai",
-      "title": "Курс Claude 101 на русском, все 9 уроков с официальными видео",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUlCQkhoMFMzUlotS3I4b1pVWWdaQXc3cGJqUXJOUVVTcVZMQzFlX01WYWhMTjFvYzNvR3hLZi0yWTR3NzdVb3NjR3AwUERlMEd2VGFWTjEtb2VpX0tsMWRYWmVwdE5oV0FWSEJRdmhIWWRBVXhTNExNZG5fQU9qb3lfR1VOQzdLdS1zdHhR?oc=5",
-      "source": "Pasquale Pillitteri",
-      "date": "2026-12-24T15:52:28+00:00"
+      "topic": "ml",
+      "title": "Detuvieron a un acusado por el paquete con explosivos enviado a un depósito de Mercado Libre",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMUN3QkJRY2E5SXNxT2pPYjBBQXJ6b0VmR0V6d09iNkRJVzI3cXlJVkNnS1VrTkx3VFJQME9GZ2xNTkU3dTk5aV90dlB3RkI5cGZaMUVzZ1Z4dnRBbDFtemJmb2Nudk9Za2RyQkEwNTZxaGtXamxRa2pkZndQMDRSaVpQVmhzTzFONmdmT05BQlRpN2tSRU5ha1VHNDg2cS1fX2FjMC02SDdROTlTcm1zMzVDb29ULUQ0cTU2YmdsWFZ2emRiMURnOThqLUZMLXlXdFRhRXl4MEtwWDRT0gHcAUFVX3lxTFAxQ3dCQlFjYTlJc3FPak9iMEFBcnpvRWZHRXp3T2I2RElXMjdxeUlWQ2dLVWtOTHdUUlAwT0ZnbE1ORTd1OTlpX3R2UHdGQjlwZloxRXNnVnh2dEFsMW16YmZvY252T1lrZHJCQTA1NnFoa1dqbFFramRmd1AwNFJpWlBWaHNPMU42Z2ZPTkFCVGk3a1JFTmFrVUc0ODZxLV9fYWMwLTZIN1E5OVNybXMzNUNvb1QtRDRxNTZiZ2xYVnZ6ZGIxRGc5OGotRkwteVd0VGFFeXgwS3BYNFM?oc=5",
+      "source": "Cadena 3 Argentina",
+      "date": "2026-12-24T23:36:27+00:00"
     },
     {
-      "topic": "ai",
-      "title": "5 навыков Claude с GitHub для хороших текстов",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaHpPNFlLeEh0QVdmdXVVa2xGRmVvNmdRZjVmYkZvOW1DM1JURjJhRDFCa2ZwNUU2VVlIV1gyaUhBeXR2ODZPb2VRdTdkeGQxRTUyQUI0d0x0ZmFZRmI5cFk4WlFRSnRrT0ZnZ21yQUZ6clpjMGdwOVNvaks3R0UyZzc1VFdGTWRmOEV0M1ZWbU9Sdw?oc=5",
-      "source": "Pasquale Pillitteri",
-      "date": "2026-12-24T15:38:59+00:00"
-    },
-    {
-      "topic": "ai",
-      "title": "150 объявлений за вечер. Как я подключил Claude к Telegram Ads и доверил ему менять ставки",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rOXNKbGh6T1l5TzFRV2k0Tk9HZzJDVWcza0FLeEEtQmhnOWpwSFdfa3lZTUNKcGk0VVJ2QTlqRG5iTjk1NHZEd3VWNlQ2UQ?oc=5",
-      "source": "Хабр",
-      "date": "2026-12-24T15:30:45+00:00"
+      "topic": "ml",
+      "title": "Cambio histórico para Mercado Libre: se desploma negocio top y apuesta todo a la billetera",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcWNLM3FYbDdqRlBRU2FyQzlLTTA1UmxDbmhxNUs4TWhpUm9EODBzRXBYN1hzMmJja1A0MFNTLVlqMGo0UjNzT0dudVBsb3prcUFaM3gzbVlta1FlUG5lTFYyTG4xMzh6b2diTFkzUFg2bnhoelZnNC1RbjU2MndPbWhPbXBlSVdVUkhDODZ4bUN4UUJ0YVpTUEhRaGNZeVAyWFFhTW5XbzQtQ0xjLXp0MkpsbTA4YVQxbGNERVdOaWlKYUVJaTFzcU9FV08yOC1lVzVrYw?oc=5",
+      "source": "Contexto Tucumán",
+      "date": "2026-12-24T23:05:00+00:00"
     },
     {
       "topic": "ar",
-      "title": "La Selección argentina tendrá una gira por Asia y enfrentará a Japón",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVHM0ZTJPSl9fZTZQaEFNTk5kb29IS3A0RWtCY055TnNaa1hkYlFPdmNIUDZTbDA2S3l2Ykg5RGtFSTIzYkwwWHR3Vnh4SWZ1WUQ1YVVGTUo3NFljYkF0c0FlZXY4ODlBNU1ZdUt4bUhJTTJFVnJjSXVnYXhWb2FBVU5fNFFzUV9tV3hhQnFzV2VZOTVTX0RfcnNTSWg2aHRjSGRMemJNd0l2SUlB?oc=5",
-      "source": "Página|12",
-      "date": "2026-12-24T15:02:51+00:00"
+      "title": "Dólar hoy: a cuánto cotizaron el oficial, el blue, el mayorista, el MEP, el CCL y el Cripto este jueves 24 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQazg1Z0Fxd21wM0RRSHp5VFR1TkhyWUhHZXNKeUNwZE9kcGh3Rnk3RVVpRlRpRUJnMndZRzcwbVBhY0tTWWwzNFZxZEVVd0JiOUF6OC15V0FXbHd5bW1RQnlJeTJuVmhNclY2bzU1OXIzWExOekxrWF8xTzN1LUZMcl9qUW9pdndPLXR3Q2tYMFJHSHZEV2c0WHlQUkVCb3lKb1BBRnd4VndSNVZIOUwtT0pUS0R4OVVOZHg0azVQS2FDMm1semNJajd6VG9TX3VyZ1HSAeYBQVVfeXFMTzMxbG1aYk0yeXJ0a0o4WmxXNXExSk4wbHBZR3JhOFdHZFZSOF9zbV9IeUJqYkZ4TXdCQlI5YmJuVU92WUJNcUFZTmNDOWpkbHBqSFQ4NE93TWRGOWZqSkRvVXc5NEdBaUZjeHU3RHlFNktJclBkSlpuNEtiX3hQQmtpUmdXcnpHck1hRnFkQzlnTkh1VW9jQk9UNnpjSEplN2R1akcydjRMWUpIWDR1REEyYTJ0UVYzRG1xYWVNbG1QQnBSZ0YtMnk1aW5ReERZUHd2SzlYZXlrbmI2cTZCcDI3ZnVFY3c?oc=5",
+      "source": "TN",
+      "date": "2026-12-24T19:55:24+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar hoy, dólar blue hoy: a cuánto cerró este jueves 24 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVU8yVTlzTnhlT2ZDdVlOY1RibEZRTjk5UkRHemNsdnJvWmlpWDR1eUZYZUtTeDloa1g4UDh4NlgwdFAzbDRjb25tRVNuTTc2N0FTSjJsam9hT1dsU00tWVFIRDhERnNUMV9YNEhKUGtNamtuTnJrdEVoV0xwRmFmdHhXVG5sZWI2Zk9Nd1l2cFlpQVNQaUlDSWhTdjA4cTlFamYtWC1iaTdibEtzdnJiMFg5SlE0Q2U3NnA3dnRSQnM3YUg10gHKAUFVX3lxTFBxeXEwYVV1eTJPOXh3anAwMzE2RExrckJPSnlnRkJQSnVWc1hRcEZnOXRxcnZsUVpPamx1OTlqM2ZkaUlmcko1WXFVajVTTkd3YlJXNFhpSVpmRHdmX29ld09McWhueVg4SkdSdTMtMGhzX0J6Yi1Qa3V1OGhhN0xudWh5S0wwU0tWcFNzdl8yNm44cV8zRHdUS0VaUTNWZkJwUXNBcEVFbEdzZTBBcVltb3BvX1F6TzNzbXAzSVZwdGpKZENzRm5MMXc?oc=5",
+      "source": "Cadena 3 Argentina",
+      "date": "2026-12-24T19:07:53+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Cotización dólar blue EN VIVO | Dólar oficial, CCL, MEP y Riesgo país hoy jueves 24 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSWpmandVTDBIU1RCVVlPR1ZLcGl3MG9pVEh2RkxhNWZhSkJIQWFGV0hKRXNrMVdWc1RaX2p6cEVVcUZab3hBTkhjQkZQbFVqUVh0d0toOHRTN1JmUXJjbVY1ZlVKUGZuWDFWY3FDRE5xRlAxcmE4ZGZpUklxMlZSSlhseEprc3ExOUpHZnV3YkV0RTRRT093VGFLS0R4b3FXeF9xQ092OUJuUHlBVk1FVldock5rOEVDV3QzVV9xRFQ5d1UySWM3aFVBaDRBRGNpQXVybndlMGxNUDjSAeABQVVfeXFMTlFxVng0OEFUd09JY2pFdEtQQ0N4UUNiczRVQTdtU0R4aUgxLTJSSGlzaDRvSFIzOU5fcVZMT2s1Wm5rRXBXdzhwVHZ4eXNTOUxVWkpnWTdDeFJvQUxuYXI0RkplNm1LSU5RcHp5ZWdsRV9LeEZ2SjluTS1kRFVmZllzWk1LYjRxLTJIdU9WMlQ1cm5sd3BSN2VBcXFVLUJxQkQ5SmFHeGJJZWlIS1UtY3lDdlduaC1Db0ZQakpFbjJYQjZndDRXMFRkSDNFVmlTZHpvLUhhR3E5TWZ4OUh2TDc?oc=5",
+      "source": "El Observador Argentina",
+      "date": "2026-12-24T18:03:02+00:00"
+    },
+    {
+      "topic": "ml",
+      "title": "Una jueza de CABA ordenó devolver la mercadería secuestrada a vendedores ambulantes",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYVNxRlRIb01mdzhqRjFvMkxMa0xsQjVQUkw1b1ZsZl9oZzRyeUI2MGpwTHVRS29zUXU0VEdnajdRVHRVcUhIMHNXbzhSMkxaQ1JqcFhVRFh0cWloSUo2eFE3UWZZdU9ET1A5cUU4OGxrNG1nS1M4QUFUTDBpeUFOQzBKNHJ2WDhFeDdjYThtYWNWaFp5RHFjWDhMRk5MZERya0d0TEo1MWxWbGN4NTZNLVBlM0ZqSzhiNlE2QkFOeGE1MmF2UmZOek5VRGk?oc=5",
+      "source": "Contexto Tucumán",
+      "date": "2026-12-24T17:14:00+00:00"
     },
     {
       "topic": "ar",
@@ -125,32 +167,11 @@
       "date": "2026-12-24T14:04:10+00:00"
     },
     {
-      "topic": "ar",
-      "title": "Cotización dólar blue EN VIVO | Dólar oficial, CCL, MEP y Riesgo país hoy jueves 24 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSWpmandVTDBIU1RCVVlPR1ZLcGl3MG9pVEh2RkxhNWZhSkJIQWFGV0hKRXNrMVdWc1RaX2p6cEVVcUZab3hBTkhjQkZQbFVqUVh0d0toOHRTN1JmUXJjbVY1ZlVKUGZuWDFWY3FDRE5xRlAxcmE4ZGZpUklxMlZSSlhseEprc3ExOUpHZnV3YkV0RTRRT093VGFLS0R4b3FXeF9xQ092OUJuUHlBVk1FVldock5rOEVDV3QzVV9xRFQ5d1UySWM3aFVBaDRBRGNpQXVybndlMGxNUDjSAeABQVVfeXFMTlFxVng0OEFUd09JY2pFdEtQQ0N4UUNiczRVQTdtU0R4aUgxLTJSSGlzaDRvSFIzOU5fcVZMT2s1Wm5rRXBXdzhwVHZ4eXNTOUxVWkpnWTdDeFJvQUxuYXI0RkplNm1LSU5RcHp5ZWdsRV9LeEZ2SjluTS1kRFVmZllzWk1LYjRxLTJIdU9WMlQ1cm5sd3BSN2VBcXFVLUJxQkQ5SmFHeGJJZWlIS1UtY3lDdlduaC1Db0ZQakpFbjJYQjZndDRXMFRkSDNFVmlTZHpvLUhhR3E5TWZ4OUh2TDc?oc=5",
-      "source": "El Observador Argentina",
-      "date": "2026-12-24T13:06:00+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Dólar hoy: a cuánto cotizan el oficial, el blue, el mayorista, el MEP, el CCL y el Cripto este jueves 24 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQazg1Z0Fxd21wM0RRSHp5VFR1TkhyWUhHZXNKeUNwZE9kcGh3Rnk3RVVpRlRpRUJnMndZRzcwbVBhY0tTWWwzNFZxZEVVd0JiOUF6OC15V0FXbHd5bW1RQnlJeTJuVmhNclY2bzU1OXIzWExOekxrWF8xTzN1LUZMcl9qUW9pdndPLXR3Q2tYMFJHSHZEV2c0WHlQUkVCb3lKb1BBRnd4VndSNVZIOUwtT0pUS0R4OVVOZHg0azVQS2FDMm1semNJajd6VG9TX3VyZ1HSAeYBQVVfeXFMTzMxbG1aYk0yeXJ0a0o4WmxXNXExSk4wbHBZR3JhOFdHZFZSOF9zbV9IeUJqYkZ4TXdCQlI5YmJuVU92WUJNcUFZTmNDOWpkbHBqSFQ4NE93TWRGOWZqSkRvVXc5NEdBaUZjeHU3RHlFNktJclBkSlpuNEtiX3hQQmtpUmdXcnpHck1hRnFkQzlnTkh1VW9jQk9UNnpjSEplN2R1akcydjRMWUpIWDR1REEyYTJ0UVYzRG1xYWVNbG1QQnBSZ0YtMnk1aW5ReERZUHd2SzlYZXlrbmI2cTZCcDI3ZnVFY3c?oc=5",
-      "source": "TN",
-      "date": "2026-12-24T11:20:00+00:00"
-    },
-    {
       "topic": "ml",
       "title": "Cedear: Morgan Stanley proyecta un salto de casi 56% para este titán de internet",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSVF3cnB4bndqTGh3M25MWnNocDZ5NFpOTjQxU3Bid0stNURFX3c0THI2UV9YUEVnellkLXpCblBtZXF2NUdBTGNjVXAtS0hsdXMyRnJpLV9oX2JObk05SkZ2RUZVRThwT3hPOHRUb1pVVVkxT3VjQnlta1dKMlQxS2NPbXJGd2I2UjR3amIyWHNRNWJVbVpDSmRyN2FhUk1fUWpCeFlSTUlvUHMweHVKXzhxMVpLYy01QlBHSEhRTdIB2gFBVV95cUxNb2dOWExFNlh4M2t4NHJhTEhUSDZob1pMNThkOEJvRFZtSUFBNGFRNFFvQ0J2VFZ4MVBIUlJZdGlWUWV6aDh3MU04Mko5ckMtUUozaldhOWtnVGpsUVZ3ckxndWpIZFE2RVlqeHBNMmREV0wzRWx2aUNaNWxzWW9kMVV3T2h0MTcyUFlmM3JyRmE3MlM2cUFkMU9SSDRvT3JnNENRc3hQREtCTllvcUhGczE5WFF6UjFKUmkwdGJjS0xFQ2lQYkRVYjc3LUFaaUI4d2RJaW1vem9MQQ?oc=5",
       "source": "El Cronista",
       "date": "2026-12-24T09:00:00+00:00"
-    },
-    {
-      "topic": "ml",
-      "title": "Goldman prevé que Mercado Pago aporte el 99% de las ganancias de Mercado Libre",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONXRZbkJwYlNkeFdjaXVxSHAxR2FsMkNnV09qMlhyR2tmRlpYNjloWGFSYnpuMEFQLTRjT1FXUFNvZjFwYzlfVjNCVGpRQjlRS2ZKLVdQdjBnUGRFRnpqRnMwMk1vZjNtRVM5STdpbkJiZDI4RlBEUEFTTFNoeW1XZE1HcTNhTTlOODZUdnhJa1FNV0dFd0g5T0lXR0FScUY0ejl4NUlpNDk2VWxZNnFsbzVWem0?oc=5",
-      "source": "iProUP",
-      "date": "2026-12-24T06:03:04+00:00"
     },
     {
       "topic": "ml",
@@ -168,31 +189,10 @@
     },
     {
       "topic": "ml",
-      "title": "Inversión de $4.6 mil millones de Mercado Libre",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX25kWk9aRm9KeUJPRzFMX0hFaHpMQjRLS2ZINTFqN3pweXdUNk5yX0ZUbmtwSno2azRjaVNLakZEZ2NqVlFtWmR0V3U2TzBrMHFIYXgxNnViX2wzSkxiQmtWNGZtVzM5b29YZ09CQWFZSUtQOWhVMTV3Z1o2ay1DQ25WLU5IY0Y2OG9PS05FendKa2tLRHc?oc=5",
-      "source": "Mexico Business News",
-      "date": "2026-12-23T20:28:45+00:00"
-    },
-    {
-      "topic": "ml",
       "title": "Mercado Libre: 140 centros logísticos y robots en México",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUHVDbUx6SkhOTHM2NXUtdlpLdzFnaTdMa0dZV0RLc2xVQThEb0RfRUxaeGpCcmlPSVNITGtpZG8xSGZyT0N3U0FjNW5UTFpUY2RDcVBHcWxUV2xuaU1YdlFaMkZPXzctUHZIVkpjM3NnUS1vaWpjampOQlozWGU4YTJlVzNtakZEWnVPcnpjTQ?oc=5",
       "source": "El Ecosistema Startup",
       "date": "2026-12-23T16:30:35+00:00"
-    },
-    {
-      "topic": "ml",
-      "title": "Mercado Libre acelera su logística en México con robots e inteligencia artificial",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVFTcXgzUzFsemNFYUk0alpjN2dnWkpRNVE4aXhTeHhuLWxnM3p1eHJWWG5WNWdBUXJqU3VpQkNUTDlQaGlrTVA2RU1wMlI3SnA2eUR3SWpfakJFdjljNTNRaGFwYmlPSWlMLUVWSmdaaVRSUVBRcEhLdUdmSHVwa0RkbGdNakd5WHBCZnM5UzJlUXMtZmxDM0ZydUtvMEZFaEVzWExvaGY2ZjZUX1E?oc=5",
-      "source": "EL CEO",
-      "date": "2026-12-23T15:07:02+00:00"
-    },
-    {
-      "topic": "ml",
-      "title": "¿Qué pasa con el cartón de los regalos que devuelves a Amazon y Mercado Libre?",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYlpLcXBSMzRFd2IwamQyUzNrdjhOVGFfTm0yaWJBTHFrZUZBUjZCcEVhSENUNlBYRHFkQUw5Zm5nb2RRNGlKOHNOVkdULXlvUGg4UjhDem5Zd2lGQjI0RlZtMEVoN3VyX1loNHdoVzEtVk5pbFl6ck5FWWlmaktSc1lBSTZDdVFMb0N3ZVNXb25nT3ZLNDdkbWJmQ0JJZzdxVV9R?oc=5",
-      "source": "Expansión ESG",
-      "date": "2026-12-23T11:55:00+00:00"
     },
     {
       "topic": "china",
