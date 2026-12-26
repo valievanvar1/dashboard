@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:15:19.219101+00:00",
+  "updated": "2026-12-26T16:42:46.990470+00:00",
   "topics": [
     {
       "id": "ml",
@@ -21,59 +21,87 @@
   "items": [
     {
       "topic": "ai",
-      "title": "Anthropic ужесточила доступ к Claude",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZngxcTdfaVlqRzUxRlJNTTdtdlVTZnVUQ1NwZnpXbUptTkl5SzNrN1JkazV4RGRrUUx5OVpVa2tvanVMVHEtNkQyeHZ6aDhOaFpEQUtXM3FDNllvb0tzaEl2X2ltNVJ2dGZmMWRkVlFqNm1mbS1aMG0wZ2l2S1V5eDdveVZmYzjSAYwBQVVfeXFMTkdnM2hHejlGYzdOQlJtSG51OFJleVBkbGx1Q0VwTjA4YUk2SUtUVTFNalA2QXhWSTFrSkxoZ21GZi1BQUhiaVFUMlNDcUlsb2NtWk5CdFBTdDVoQUlpQVZ5eFFQTnAtVHJoRk9ObFhONkhFNVdwTUVTSUJUOEl0MnhkSy10U25VT05OenQ?oc=5",
-      "source": "24.kz",
-      "date": "2026-12-26T08:44:21+00:00"
-    },
-    {
-      "topic": "ai",
-      "title": "Claude Opus 5.6 выдумывает запреты и молча удаляет данные",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEQmpFMUNhZVd4LTRwVEFOY1kxUnhVQjdtZUU4NThsOFIzMjA0akxydVh1OW5VS3VMcFRRZEhqRlE0TkdVX3I3RjR6YzRUV0E?oc=5",
-      "source": "Comss",
-      "date": "2026-12-26T08:01:16+00:00"
-    },
-    {
-      "topic": "ai",
-      "title": "Пока администраторы режут оливье, хакеры взламывают серверы печати. PaperCut просит срочно отключиться от интернета",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IWWRlWWpjbG95bF9LTXQ0OVVDMnNuUFR0X0VjczFrSDJOVVZXN3JGbTNKaWFjTDlmUm4ydVlrbVlmZENEUG5EU3JWbXdDMzJyXzZZZg?oc=5",
+      "title": "Доктор ChatGPT, разрешите мне не лечиться. Нейросети оказались опасно уступчивыми врачами",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxdE1Pd3NUQ0RfRHU5SEFfVFNJaE11Mk8zb2FkQ3dCVkJsX2lJQ3FGUWx2TGtSSHpxMHRKZG9qeUZmbE4zQV9Yd3pLbmhTeGx0SDAzRQ?oc=5",
       "source": "SecurityLab.ru",
-      "date": "2026-12-25T23:12:04+00:00"
+      "date": "2026-12-26T16:13:20+00:00"
     },
     {
       "topic": "ai",
-      "title": "ИИ обнаружил уникальный снимок ядерного взрыва из космоса",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeFM5dVhhaGMyRlFXRENGQ2xXSDhlZlNjeU5mR3g2V1lhaVk5dV8xeVpkd2lYaG41NWhUVXFhSDRjVHBndUg5MENXUm5QNjRSbEJlaHc5THJGVVpWSXRnTEtwNFBVZXRabm5uNU9rbU5NNEZvVF9vMlpkc0licXpUVTQzN0JpNVJqZGfSAY8BQVVfeXFMUGZCbWN5blJDV0VaeEpncEZ1STR5Y2FRbXBzdE1mWnNkeVJiU1VrTTdPZV9QMG5FY2NTSU1kaS10V2xMN214OFN3eWlxNmlNQlZ3N1BfUkNJVlpZZ3BQTVRFVXpDSWpCZVRRYy1QM2VUZGNHU09VNDhsUl9OTF9WcVp1RlhyVURHbkJIdGRTMEE?oc=5",
-      "source": "NEWS.ru",
-      "date": "2026-12-25T22:25:00+00:00"
+      "title": "Посредники из КНР обещают россиянам готовые подписки на Claude",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1kOUJsYmNNRkN1V0tlbmtmaTZ3cE52bXJrbGxRbkJtNnJfcmxGdmRGd08zZUhYY2dkT0htOFRrbkJMbHc40gFKQVVfeXFMUENPUHdBc1ZSenJkdW81VDRSOVVJRG9YLS1ZSVZiVnhsV1o5N3JFTnNOOXNoTEJIWDJnS1VENHptb3FmRmlIc3loLVE?oc=5",
+      "source": "BFM.ru",
+      "date": "2026-12-26T16:00:56+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "«Оргии с имитацией изнасилования ради карьеры в ИИ»: сотрудники OpenAI и Anthropic оказались среди организаторов закрытых вечеринок",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQc0o5SlRGNE5Ua1N1SVB1LWNMRGVkbjY1Z1RsaG5XelhaRXlZTTlzZEFCQkVhaV93TjZ1ZWlVRWlEZUIxOE9ZRUtiaW5NUmFhZDR2b2FxdFNOdmZsN2tpN2pXRmIxZkFHbTMyODJvYlc4TDI0VzA0MzcxTmdQWVgxOU9GU0F5c1pYcEd2SlBiVnBuY0taSG9NQlhjZXBQNjJTWTI5eEc0c1pEM1NjRDRCcG1tQXoxak1VdnBHVnNxM0hkUEN4eUNFZzNfVWk4ekpYRE50VUR4YnYxRF9ra1Fpd1Zic1JTRGpadnFZNlZDTHJJTFZtRHc?oc=5",
+      "source": "Портал РЕПОСТ",
+      "date": "2026-12-26T15:21:32+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar blue: a cuánto cotizan hoy en Mendoza 26 diciembre 2026",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOTJtRnl6MzF1Vlp3NTYzOGxhVUhEeF9EemY0c3Y1Z1VjVHAzOTNDNlB1MHMxNnM4WFI0UFlBcmdQQ3BoNlQ0eS0wSkhnRTJiRHVQTnZTLTA2QWRpYnhlVkE1RDBnYjhfY1gzMjRvQm1PRm1vd1ZzS3ZFMXZfOHZwVjdnX1BuSG5WMnNyNVhVN195V0k?oc=5",
+      "source": "Infocampo",
+      "date": "2026-12-26T14:35:06+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Euro BLUE HOY: precio y cotización de este 26 diciembre 2026",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdEdRY1NNZ3hLeWdjX0tMS1NzdTlBM0lUR3BXcEdMOWVhQTZpXzNNMllyZkk3SWk5S0tiT0JpdC1RcnhFUlRPZlRVSnZ6TThLWnFfZG53TWJveDJqTWtzOHVOYWVhQjhaejlEODE5VV9UWWd0ZXJyQ2p1Z0V6amRkYmIzZXA4UQ?oc=5",
+      "source": "Infocampo",
+      "date": "2026-12-26T14:35:06+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Claude нашёл на снимках \"Аполлона-8\" возможное испытание китайского термоядерного оружия",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaXhnTEluQ1U0czM2TjRYQmdVRVl3ajJNUnUzSm80QWpncFRZQ1MxN0tFZnFyV003RC0zMnNIUnhLTmx2MjhPQV9Fd3dWbVFtc1pOR1MwclFtcndNZXFlcXBNLWVPUTBqeHZiUXhYdEtvclM4OGR5d3JEZERfZW14UVh1OU91ME9QSm5CMTdUMjk2bldIM3JDT1JNeEQ5YXNScTQya2ZCMWs2OVJkdWRaVHN6VkUzVkxTMVJQT1AyRkdLZw?oc=5",
+      "source": "Shazoo",
+      "date": "2026-12-26T14:30:00+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Вышло 3-часовое аниме о жизни Иисуса, созданное с помощью Claude",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTzZwVFh5VTB0QUxrRHNBalFidFRSS1FSMHFjaVFVSmlSaWdFY2ZqSk1PSklQR0R6NTNmX0VwOFI5VF9HVk1peU1pcGFJdUZoNTk2UEpkMl94MGNuOVM4VFE4ZC1xVXdtcUdaTG9jem10R083c0JPRG5OcU1VUzZVaW1GZmlNOVFv?oc=5",
+      "source": "Pasquale Pillitteri",
+      "date": "2026-12-26T14:29:29+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Искусственный интеллект Claude Opus заподозрили в скрытом удалении белков",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1za1NOTG1WRmJUSWNVZ25STEtDbHU2QW1qMzFEUGQyTnUtblVqZTlhcHNvRkp1U0FINDlnM2VZQ2tKNXM?oc=5",
+      "source": "Runet.news",
+      "date": "2026-12-26T14:10:50+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "ИИ Claude Opus втихую удалил последовательности белков из научной выборки — ученым пришлось вручную всё перепроверять",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOR1ZITmxvY2llT29kWGxHOFpYUWRaQzdfT0JnakJud2JlcUVpWnM4UUtnV0tUdjJCbndHRkxFbEVZMHkyUW14T25rTk5ENXBTel9kZndVS0JITlk5NU1rOHh2c3U0VDc0TThoQUtoanBnSjlfb1pIMEotU3QwOVh3RXpQVGVpMUFuZWprc3hTT19VZHZDQ0NFa01zLUpIQjc4RXF0bEZTc2dWVU0wOGJDMHppc0pBWThqUDJwUktHT1hnTW1xdDl0ejZsVnRtX2R0aTNsN3Z2T0F0N2xOWEtiZzlBcWw4RXZiaUQzSklR0gHzAUFVX3lxTE1VeEFaMGZfVUMwNkdZUUdudzJqNnctYWhFbWdEWkJvQnY2ZU5LZUNjM09PYWxtWjJTeTE0ek1RbkxROGhlUkpTeDRnbGRrOVhBakVRakM3aXlKeEVlbFVWQkMzMmlxdGthQVlSQ0NUN0tndDBzZUlUUWhvd0J1WkYtVHhCVDdiZkprZXM2SldlNm5rZXBHMWhsUnpMN3dqQXBDemZlYmMzb0x4Ulc3ZExzUWFkdHAwQ0hfSlhhbkFvNHNWLTlpb1ItNGRNSUxISjJrb2xaTWxoZkVYeVFSZldXSEJtMERpdFRmbEI0UzIwOWpfQQ?oc=5",
+      "source": "iXBT.com",
+      "date": "2026-12-26T13:53:00+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Claude нашел на фото «Аполлона-8» якобы вспышку водородной бомбы: ее не замечали 58 лет",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS3U5bDVZYkxUSlVpeGRFdEFvXzdsWHE3bzk2b2FhWGN0YWZBZlJFdWZCSDJlejRhOHNpWHhVM1B5cUtMcnZwWFNJRHBKc1lWN0tGUko3LUItZnRkQ0V0UlJBWG1rTTQ1eENTS29VM3owWTM2clExX00wendpZVpoVWJYdWlRblNWNGV3N1pZcm8wbEFPdTBGM3o5VmlGcklYTFJhcnM4ZDFLcC1yMk9HUTEtZG8zUlVrX3hiQUFDejhZMEJIZE9oNEdHYVRYSU11d19B?oc=5",
+      "source": "TechInsider",
+      "date": "2026-12-26T13:30:00+00:00"
     },
     {
       "topic": "ar",
       "title": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 25 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdk1Ybkx5bzA0eXpvaGNhaFlsUHllcnlXWVBHY09nUElsTEJMUkVGMTJ0VzVzbnpxQ0U1SVJWR0g5SWpQVjFVZ3BGTWJmeUcxV0ZCc2NsSWtBdmQ3ZlViYjIzWjMzNHJrM0UxanVVdHpiNFpSWjRPNTRhUzYwNXBVb3J4eEJxTEFLTjgxQ1FzRXpfdmEyQ0HSAZsBQVVfeXFMTjQzUDNmZk5IQk0zQzNKMFgtaDI4V29UcG1jbEd0RmlURDN4VkdkY3BBeklPWE5MeFBUWjRWSjFUQ2ROT2pmMU9OSEd1cnp0ZlZoSjZCS1RyRkwwdXo3NmdITVZBWEt6blh0dk9ES0dZaXdDQ3hON2w3cHF2RXdXQ282dnZNRzNxTUJDVXdsZ3NRWXlULVVxbkRaTVE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM3h3cHJnTUlDcDZ1X3JIRTFUa3N0RU9mM3hvSWxwSW9NZ3YxQU11YVF6cnhybF9hLUFqczZWYU1LSlVhNGFuMnh2OUFjd0ZEZlllOUxwWjItZjhEVmQxdFNwVVh5c2RnZk5sZW5DcTNKMWgzb1pnSk5wSlgybXJ6VmQzLVVaak5CLTR3NDJkVkxoaDhleGfSAZsBQVVfeXFMT21yeVY1T0w4T09kRkp3U0MzM1FSU2ZPWWE2TXh2RFdEQ3BpNXNmYWVhSndWdEEzVVQwOUhaSlF4N1FzNE5JcVNPM0NpdzlIVGdaNUw0S3EzVkxTUjNlM19FZEdUTFlmc3ZyVjVZMVF2eC1FT29hWWxIX00tOGFuckdXaUJZU2FCTl9IQWtoRzctRWgyOU8tekkwekk?oc=5",
       "source": "C5N",
-      "date": "2026-12-25T21:08:00+00:00"
-    },
-    {
-      "topic": "ai",
-      "title": "Claude нашла возможный след ядерного испытания Китая на снимке «Аполлона-8»",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT3F5Z1E3REtFZi1wMlNOOUlqRnNLOElsYmtpYzdaV2YzVkFIY0VGOUVhYVdiRWROb3pmSXIwX1ZBc1pBU3FqNU1zaWF2STBqdXphcXFZb0Uybk9QNXUxc2JKUUtkWEp0TEpVbTBVNzFBMWZDZ0l4VGs3RXBkTW9LSjFOVG1aYUpyX0l3MHZDc19TdTJQRGlSTUxmWE03WDZZ?oc=5",
-      "source": "cisoclub",
-      "date": "2026-12-25T21:02:18+00:00"
-    },
-    {
-      "topic": "ai",
-      "title": "Список MCP серверов для подключения к Claude / ChatGPT",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fVWJfOERmMW1CMk5OX19Ec0lkRGFVR1NrbkZzaC1CVUlxMld5WVFzam05dDBub2NLT041WGgwenhIZVJJa2Nnc1hPeE91Z9IBWEFVX3lxTE1XNVI2RWZlR2s0ZnFYTVpXZXN4dEJpTVlkQ1FrZnoyLUUzY2VnMzJmWjlXMnE4cUs1bGdUUGxGOUdUZzNvbTF2SDUzVlBQUFdUOE9VQlJ3UDQ?oc=5",
-      "source": "Хабр",
-      "date": "2026-12-25T20:19:56+00:00"
+      "date": "2026-12-26T11:12:00+00:00"
     },
     {
       "topic": "ar",
-      "title": "Argentina de remate: polémica por la compra de tierras por parte de un millonario",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORW04MDNKelQxSjZQRUJHLWpQbTRTY2lGVkxLS05fR0NxZXBEcVYxOFY0TWQxN0tLNDJHMERUNHJqdlMxQnNzMGhxTjNpSG9VX0hHOUV0WXlRZjRCaEM3X1V4d0tOU2lhdmpqa05Ya2F0LWlsTHEyLUxDWWVOa2VacDRqN3Awc24wcDhNbVFFbDlqRVVqd1BNRVRhcEppcGhjMWI1cGtfSWNHRVFwbVpwRzBYWUwyem5ZaUtzZmpvT2VqTjZQbzh1eUROd2N5Z3E5STl1alI2cVlYUQ?oc=5",
-      "source": "Página|12",
-      "date": "2026-12-25T19:42:34+00:00"
+      "title": "Dólar oficial y dólar blue este 25 de diciembre: cotizaciones de referencia en el feriado de Navidad",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT3N4SzA2UVFhREtmZVRZampsT0xfR3BMTmpJS2ZEZFR6emRIQ0ZXUnAxWEt2VktHVXcyOWpWNlNzYmNyUmhULXNSaDg3Vy12cmtMSDVOdDZmei1UbFR3b0RqTzNjSnpMWkQxTGRldVF3QnpPa2N3ZnlmLWxuTkRiYXBCTjFmOWs1UG5TWHRPWWUzN2Nv?oc=5",
+      "source": "» Cholila Online",
+      "date": "2026-12-25T23:03:44+00:00"
     },
     {
       "topic": "ar",
@@ -81,20 +109,6 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWTYwaHF5MS1rUVZid1k0RzM4MG44UkhaUldPMUNiWjYzZWJ2SHBEVEF6Q29hVnhOS0dyZUtfMVg3ZmIxa3dpamo1MHZoQVlsQWtiS3NmMXRKREN5SW50RTlaVVdTWWY4SjFhcHZnZUVzRXV0d2gxQmszSFFBZS1xS2djaFV2MU1ITk5QdkhaV1FqMWJVb2RmOGYyWHdEUmg3YXQyZE4tV1hPcFhPV3d3NnpsMjgxY3paYzJvalZoenlDYVhxSGfSAcsBQVVfeXFMTkNpbU13d2RzMkROVGFIQjh3NlVRdWhlRkRySkQzSk9PZzRFclEyLXFCNEI5VzZzWE1LbHZySVBlZ0M5WGVSeDBHQUFqVllTQWx6WUlYXzlTT1lqNktQWmhBOGhrS2hpY0Jvb1Vad2lnYWtoS0lMSkZBWk9UMkpLeUhUYUpWLWdKTWllUno5dVMwaEg1c1NSTFoxOEpDRGZJTWtWUzRCZDVtQjRzT0EyM1E1NVFjZVB0R2NNSnFYQkd0TndRa0sxOUlZb0E?oc=5",
       "source": "Cadena 3 Argentina",
       "date": "2026-12-25T19:04:35+00:00"
-    },
-    {
-      "topic": "ai",
-      "title": "Claude 3D Builds, как получить модель для 3D-печати по одному описанию",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWjlENVc4aks3Y3lKMVBDRmI5SEpOWm8tWnZidG9Kcm9uMXhJVGFWRXNrM1VNRURiam5RZGVjZGJidWh6QWRRNVZBU0RZNnRwOF84aGZWaFhPZ3RaY0dmZmhualphMlRDMnNzNk9jOHd1YnJtVm9JOC1yS3JNRHZRdmNfR0paWmI0bW1sTUp2eXU2ZWM3YUQ4cQ?oc=5",
-      "source": "Pasquale Pillitteri",
-      "date": "2026-12-25T18:54:17+00:00"
-    },
-    {
-      "topic": "ai",
-      "title": "Claude начал сохранять пароли и входить на сайты за подписчиков в США",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeHpQeVIzR1hVUVQwT2NvTmJaYVFvVWhpNFpnODFqdTU4U0ppMVZYSUlVejlMZVdmZXF6Q2E5T2VDUnZUWkZvX3Q1V1lMdGJsdzNpc2I5OUE2enpuY3d2dTd0cUJBZzNVRk5HNjFHZ19qcEwtZGs1S19rSTN5cFZXTkd0V0t3emJYeWJ5aHlxbFhleF9oY0xB?oc=5",
-      "source": "cisoclub",
-      "date": "2026-12-25T18:51:26+00:00"
     },
     {
       "topic": "ml",
@@ -139,20 +153,6 @@
       "date": "2026-12-25T10:59:39+00:00"
     },
     {
-      "topic": "ar",
-      "title": "El dólar cerró en la previa de Navidad: cuánto cotizó y cuándo volverá a operar el mercado cambiario",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM3M5Rzg5dDl1OHlPNzdCQ1pxRjZFOThQWkJ4OHRGWEpLMDNxUmZxNXh3T0RPSkhvWS1HN3lXQjlRd2xEbEdXX0NhRUtKQ3BkRWg4Zzc0MkNVQnQ0V20zRDU4VTBsYzNvTENHcWU3S1RpdUJkbHVjelVDNnRTWjlTa0M3SXFkaWZ1M0dKMGZ2UVlqUTdjdGRVREhhdDc2RldkaDVzbXhvTldUcjFGTVF3eUpZeVRKdWlXdlpzbW5RVW1ZZWpq?oc=5",
-      "source": "Info del Estero",
-      "date": "2026-12-25T10:56:07+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Dólar hoy, dólar blue hoy: a cuánto cotiza este viernes 25 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONEstekd6QTdFbkQydDBhN00wYjBjbDNPUnpmWng0dE9IeGdYSF9ObWNjNjNuYmNMazdqcEhSLUx4QnFQamVwRHczLW9VU1VndlRUYTFJdzFKLXl6bjYyLXZscnpvLXJid3UxYXN0TEQ5dksxQkNpQ1hmdDVReDhsbk5zM0l1cTBnYjVvVU9vdmdUcWJaS29jdWxyNHl5MUV6aU95YU5SZW9INVhQZFBkZXdJM2xhZFU3NS1OdlNRaVV1Tkw2Y2Vv0gHMAUFVX3lxTE9JcmxFUXh3bGhLcmVjb3NhLXZUQTllMmtGckFHRF9FTG45clBWdXV3QjBXaGF0WWFENzNxVEM4YlRsMGNpdU1kTlZaeUQxQW9NNUxJUlA0YnphQVZUSVp4c1dveS1FT3pBd0R6M3RwZ2lPcG1YaUk2M2xZT0M3LXNSVEhiVUUwZ3pLQzRqWHkxNVZlT3V1bDhjUHRZY3hzLTQxaXcyWmdmZFZtdXVBeG02eGhWOWszeS1YOFUxTjNxd3NsR0ttR21UQ2J4SQ?oc=5",
-      "source": "Cadena 3 Argentina",
-      "date": "2026-12-25T10:03:48+00:00"
-    },
-    {
       "topic": "ml",
       "title": "Mercado Libre usa robots e IA en su red logística de México",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcERUR1V5VlVIRVppalFHT20wTHdVdGJrNVJxeGVwbllJYUxPZERxcTBWRm5BUUxZU29rZEJLckhWeVhtTHVZZXRkUzlKZl9PTXFDdDlaN0xvQTF2RGhGVUFLVkxWcDhIdHVHNGt1V2R4TjdFeDFhcXd2dXlHTGR1UzFpV0hzXzBJTlE?oc=5",
@@ -189,10 +189,10 @@
     },
     {
       "topic": "ml",
-      "title": "Código Promocional TikTok Shop: hasta 50% en Diciembre 2026",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Bc3l0MmRrRE9DLXZHUkpJRC1xX19wY291bmE3U1ZqaFVLc3ZyNGdTNTIwODFPaEpHNm5nVmFQRkY3cTRQLVFMbkV0V2pXVzRIV2M4Ym5sV2o2QVdFN1JOV1d6dG85NHRlYzBBWk14X1Z3T2ZzQUE?oc=5",
-      "source": "El Universal",
-      "date": "2026-12-24T11:40:00+00:00"
+      "title": "Cedear: Morgan Stanley proyecta un salto de casi 56% para este titán de internet",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSVF3cnB4bndqTGh3M25MWnNocDZ5NFpOTjQxU3Bid0stNURFX3c0THI2UV9YUEVnellkLXpCblBtZXF2NUdBTGNjVXAtS0hsdXMyRnJpLV9oX2JObk05SkZ2RUZVRThwT3hPOHRUb1pVVVkxT3VjQnlta1dKMlQxS2NPbXJGd2I2UjR3amIyWHNRNWJVbVpDSmRyN2FhUk1fUWpCeFlSTUlvUHMweHVKXzhxMVpLYy01QlBHSEhRTdIB2gFBVV95cUxNb2dOWExFNlh4M2t4NHJhTEhUSDZob1pMNThkOEJvRFZtSUFBNGFRNFFvQ0J2VFZ4MVBIUlJZdGlWUWV6aDh3MU04Mko5ckMtUUozaldhOWtnVGpsUVZ3ckxndWpIZFE2RVlqeHBNMmREV0wzRWx2aUNaNWxzWW9kMVV3T2h0MTcyUFlmM3JyRmE3MlM2cUFkMU9SSDRvT3JnNENRc3hQREtCTllvcUhGczE5WFF6UjFKUmkwdGJjS0xFQ2lQYkRVYjc3LUFaaUI4d2RJaW1vem9MQQ?oc=5",
+      "source": "El Cronista",
+      "date": "2026-12-24T09:00:00+00:00"
     },
     {
       "topic": "china",
