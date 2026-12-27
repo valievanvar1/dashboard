@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T09:15:51.321296+00:00",
+  "updated": "2026-12-27T16:43:12.939704+00:00",
   "topics": [
     {
       "id": "ml",
@@ -21,80 +21,122 @@
   "items": [
     {
       "topic": "ai",
-      "title": "ChatGPT и Claude помогли хакерам из КНДР украсть более $400 млн",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE03eGdSUk9lcWpGR1RRbU5obHktem9xLTVCSHhUQ0V5UUh5bUJDVmJveW1tVVVxdGs5RW1QVWRfVm1HWVk?oc=5",
-      "source": "Runet.news",
-      "date": "2026-12-27T09:03:39+00:00"
+      "title": "Игру в духе Fallout один человек собрал за 4 дня и 9 миллиардов токенов с помощью Claude Opus 5.6",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRDduY1JZSHl6d1ZGTWswZjBqWjVpaXFCYTFXMV9yNzVLRmNTRllVa3BVdkxtUEhueGNpeDk2Q3NwNEVwcFpKQ3RNSGotVEtYV2pxaEJ5VlA2VFQ1R2didWZmbVNUMk9BZl9FTmNVdV9WdjJCczVuLUVBLWpXdWJQLUIyOWk4M2JXVzRXeWM1eTFwRzZXRF84Z1A4UmRvcTZBZ25WbU5Fangxc25oWGpDUEhsM05QcUxBRW5ENUlfUlJXVWtyeVE?oc=5",
+      "source": "GoHa.Ru",
+      "date": "2026-12-27T16:18:24+00:00"
     },
     {
       "topic": "ai",
-      "title": "ИИ-агент захватил компанию Anthropic и продал её северокорейскому правительственному фонду",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TNld6MElGMngzWmUxYXd6akNtbnJLNlNGejJ3dG5PZGNtNUxobXM3NG5rZWNyU2VJOXlxakJXcGJwSVR3MzdOZ0hmYnVmT2h5YUJvVGlJTUw0UVYzNkllbE14cS01ampHblJQWlVidw?oc=5",
-      "source": "ИА Панорама",
-      "date": "2026-12-27T09:00:00+00:00"
+      "title": "Рекорды Anthropic и SpaceX и взлет акций на 460%: чем 2026 год запомнится рынку IPO",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORF92ckF0ZkVpcWZhS3JaOUV2VF9WRDZpZ3k0dmJoWEJ2RlBJZV9CSEctY3M2RzI4TXJNRG1YS3FpLUQ3c3lUdE1fRkRRWWdkRVJxc3RMNllISVhyaWdOckphWDB5VjNrQUx1Sl9oQUdXbEFnSDRkUTBPcEZvREMzaHd6S092Ylp5LWgtRkc2Y2xpZ2xMXzI5TTNGeEtxZmNObTViMzNvbVVyMGRFemtrbENxUVU?oc=5",
+      "source": "Oninvest",
+      "date": "2026-12-27T16:01:00+00:00"
     },
     {
       "topic": "ai",
-      "title": "Claude Opus 5.6 превратила поездку на Ferrari 296 Speciale в реальный Need for Speed",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVVdDWGdxZzFBT1B2YkVPOFlyVVVOZUhYQzNkZVl1NzFkZi1OZS1Md0FoTjVNRW9zVmh6dmwzaVNQMDNkbzVqaG5pYUc2b0VpV2luVEpzMWxfMU5kMVFRVUlEN0REVnhZR0pwZkJsTjZyYVFyOUcxaXhwdmVqSFhZYXFNM3p3X2w2dEtGUzdtbDlqdmtHREhWY2hmYnpRSlB2Wi1rbk51cW9yOEh2ZDRQLWZWdw?oc=5",
-      "source": "GameGPU",
-      "date": "2026-12-27T08:27:39+00:00"
+      "title": "Claude Sonnet 5.6 против GPT-6.2 Sol: та же цена, счёт в 7 раз больше",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80OVU0UTFIcVoyQlM0SnA0QmpfUm9hU2RlYTBtY2VSRjdKOUVWRVQzNGtHT2tlTlpDdmlfdGJXMWU4TVdrTjV6RVN6WEdBN0Y5dUpVSUJHa3BqY093MDJGelZTRHoxbWp2bzBOQUUzS2UxeGU0?oc=5",
+      "source": "OrcaRouter",
+      "date": "2026-12-27T15:47:36+00:00"
     },
     {
       "topic": "ai",
-      "title": "10 лет за один. Что прогнозируют Гейтс, Маск и лидеры в сфере ИИ на 2027 год",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR0RQaGlBdEFZdUJ6ZjRFSjFpbENHV00yRjh5a1V1eEpRa0prVTVKZHdad0Q4X2F2NUJfR3k3a1lLcTFmaWZKeTR6NGpMSnRnOHhXZHllaVZ0TEdIT0syYnoyMUZlRVhya3RpeWMzQ3NvUkxVNE1zWWg5ZmdpbHB0Z3BTbVBTdXIxZDB6bDBGcmg4QjVlQ0RRTHBYXy1rVkxTT2V6UTMxZkZJTkVtWDZDTm5lY0o0WFNZTHhUYXI4OThWdTBYN25mbG9Ya25aTzJzMTNfNktQYXZkeU3SAdMBQVVfeXFMTTg3NHVYQ3AtZXN2X0pnOTNCV0wyTjF4WXhRNXZIc3hnQzE2WE9NLWp2eERQeThiQmt4UndhYzgzYThkdTItbElUb0NwLXBQcUw5UGtJMzh4RC1kakE2T0g1ZlFrUTRnMl9mOV9aQ0Q0SVhHanh4dnM5eDROdVZ4Q0d3NzZKbEhrZmc0a2lHN2FQTnVKZENaRXd1V3JSZlB4amxKWUFMSjZESWI0VDVoRHNWV1QxSVFJY2tNdjg5QlZGeW9rMjNwZW5xSGxiM2lfcUpXVQ?oc=5",
-      "source": "NV Бизнес",
-      "date": "2026-12-27T08:03:00+00:00"
+      "title": "Claude Sonnet 5.6 против Gemini 4 Carbon: цена, 3D, оценка",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9paWNqLTh0OGdiNTR4WUVlTjY2WFpVWExNRnhwRWtjTzd6T2dkcWMzUVJid3VsRk5hVmFDdlV2SmNYMmI2TVJybTVVTXdjcHMxdF84Snd3RXJpblB0emV3amx3a01rZVVsRFE5U2lmY1ZtZThZWHdoT29B?oc=5",
+      "source": "OrcaRouter",
+      "date": "2026-12-27T15:46:16+00:00"
     },
     {
       "topic": "ai",
-      "title": "Разработчик Claude Opus 5.6 признал, что модель страдает чрезмерной \"паранойей\" - NEWSru.co.il",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jR1NlV1FYa2NJdWpJdHdPb0o4NGhxOHpMazc5V2FOcTdVVUY5MDJ4YTFBbHpRQUxZY3MxTzY3MEZEOWtTT2ZLYkVPZmwyTlpVSVllUFBfakx6NnZDNHRMM3FPYTV6dlpURGtGUk8tMkHSAXdBVV95cUxQU3JMN2FKMlc1bkExcjQzRHY3U3FlYUQ0N0JGRC13cUgxcXZ2TDNiZFN2Y0dDN0xSbFBOUWZqd0pzZ3B4S2JEN1JPWExlejVURHFJcUpGY3E5aWlTSWF0WDNQLXpNWnRDaGtyNkJuTXZJVFpOaWxJWQ?oc=5",
-      "source": "NEWSru.co.il",
-      "date": "2026-12-27T07:23:10+00:00"
+      "title": "Claude Sonnet 5.6 занимает 3-е место в рейтинге AA-3D v2 с 1259 Elo",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kNU5Zc29lMWxGMk9jdjU1R0tUSzUzYXpOOVJpREE0YkJONE10SWhjVXEyOGVLbjdxOURiLVRVTVY5cW1Sam50QUVfWVlBN1hzc0c3YkRkNkxzLUd4Y3NPRkxqbXNHY1F4d2FpTw?oc=5",
+      "source": "OrcaRouter",
+      "date": "2026-12-27T15:44:32+00:00"
     },
     {
       "topic": "ai",
-      "title": "GPT-6.3 Astra обошла Claude Opus 5.6 по скорости генерации сцен в Three.js почти в шесть раз",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSFRYNVhMa0Mza0dZRGVaLUZWNEt2YjNqbkRURURvUmhfMFJlek1ZQnJKdEFJSjFONHJydTR1bzl5bjlBaVlIR2d3SE9NdmVpMVZqbDZla3hpUl82XzdxM3o2S0stejJ4Mno1UmRBMGhPRGszTjVfbTVHcnBfMkFOaGFaTm1jbEtDOGFUb1V3N05mU1ByTk14ZEpHNVg0T1d6NHBYWEJpMmtBYVdYZGxZTFhaVVdLckM2cFpnTFVxTE9JRzhk?oc=5",
-      "source": "GameGPU",
-      "date": "2026-12-27T07:09:39+00:00"
+      "title": "Китайские компании ограничили доступ Anthropic к своим данным и технологиям",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNHNGRV9SaGFUejNnbmJSMUlTV0paY1dpdzdZQzhJRWZ0S1Uzd3ZNYm1YZWRJWUNkQTcyazNyNllmVHlvSXVsOHoxZE55eWtfa3FlTFpiUXpzU0xNNzVWX1BJYnZQeExobnpWaUVPbm1RU1dnWDY3WGJvWktjVTdERTAwTU9fQURmX2w0QkJnQ0lXWHUyeEF2R3FjaVdSRjMzazNiUkVkTjZUOGtxODBpNDk5UQ?oc=5",
+      "source": "Mobile-review.com",
+      "date": "2026-12-27T15:16:24+00:00"
     },
     {
       "topic": "ai",
-      "title": "Виртуальная машина Claude Desktop заняла около 19 ГБ на одном Mac",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVm12YlFYcHJZSHhralRIRTBUZVEwMzl4RDUyeWxUbUl2QThOMjRBVS14bG8tME5nbnZVM2ExemIwS2JHbHczWHRNSVpOMk1NWlJELXdTTmdBMTVuRFNkX0ZONi10THpXM2hIYjkwM19KellSNEFxMU43dkNiZVBINFRXZEFZT1RCclpQQldDYjJBUQ?oc=5",
-      "source": "cisoclub",
-      "date": "2026-12-27T06:51:14+00:00"
-    },
-    {
-      "topic": "ai",
-      "title": "Anthropic увеличила сделку со SpaceX до $120,5 млрд до 2029 года",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQkUzVFR3dDc3T1ExT0VqLWRTUFczbHRoOUtSWG1jajJjVzJkQWJOcDVmaHVLcVhDaTY2ckc4Z3NXaXZSaGtTMjZSb1llYkFXSW1fNmM1blB6ZjBOUWp3VnVEYjhpT1hjRXRQUHJFWXJIV3BGcnJkZC1lbzkyWXlQVA?oc=5",
-      "source": "Techora.ru",
-      "date": "2026-12-27T06:42:27+00:00"
+      "title": "Гарвард раскрыл, что ИИ-чат-боты меняют медицинские советы под нажимом",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1lTTERlcHlNR1FVREFqSHRGcXFqd0ZzSnVZb0RoZXNGOU82TzlVdDI4Mm9KYUoyT2RVNXBIVTljdmZacUpjSDJyZ0Y1VnNnc045MUl6Y2o1RWxldmk2eHFwNDUyWGlWZ2R0a3ZacEk4NnpJbE1TaHduRWdRcnF0clRWZEJBZlRRWVE?oc=5",
+      "source": "Pasquale Pillitteri",
+      "date": "2026-12-27T15:05:37+00:00"
     },
     {
       "topic": "ar",
-      "title": "The Guardian cuestionó a Milei por la recesión, la deuda y la dependencia",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSVo3WTJNWXFZNkc2ZVRVVGYybWJacjQzRWxKZmNBMngwS2J5VllyTUVBNEV0NFhnVHNpWWhrbUc1R0JRQjNmRHYzX2hFb3BWa3BUbkN2ckNSYk05VFd2bDY3MVlHYmNhVmxlWDh6dDdhMUZKMm1CNV9GeDZUS1lOUnBJZDRmWTRlTmIyc2NSanRqUWNMOHBrazdzV1RnZw?oc=5",
-      "source": "Economis",
-      "date": "2026-12-27T02:21:52+00:00"
+      "title": "Euro BLUE HOY: precio y cotización de este 27 diciembre 2026",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZXJIRkdOU2R1ZDJLdGhuRXFCNWtqa1BpMl95VWt1Q3QtOVY4WDRPNDc3U2xjRUU5YjNjZzlJeEtnSGozejJJVzZXMHBPTU9ET0J0OGpxS2pDZlF2eVlmNS1NcFQzeFFZZVFMSW1FRk9DeDBhM2hXNU4tUVdWZmhaT3ltLWFaQQ?oc=5",
+      "source": "Infocampo",
+      "date": "2026-12-27T14:35:03+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Китайские компании ограничили доступ Anthropic ClaudeBot к данным",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd0NDVUFWYUhIUmpReEFQSWxnTnE4Um5BLTgyZVZtb05WYmh5dVM3X0xXa1hCVzk2UVZZVEJBTlZjaU93bUNySk1iNjl2a1U3eE8xYi13RTdBbjR6dHFCMUpjeHBVNTNZNl90bWhMTjl1SUNnWFpwMlczbnZrSURHa1dlQUtxd2FzUlhvVA?oc=5",
+      "source": "UPweek",
+      "date": "2026-12-27T14:28:56+00:00"
     },
     {
       "topic": "ar",
-      "title": "Fórmula 1 | Colapinto aprovecha sus vacaciones en Argentina: entrena en bicicleta por Tigre y pasará las fiestas junto a su familia",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMUd3YUg4NmpZMWFqMDJEZGNjY1JuRHpqVW50OG9BcFdXN0k1eUJHTkVEU2VyM0JQV3Q4YkV5dzV5cFI4cE83RjhMeWNkalNrMTlTU0ZtaGFnaHYwWE0tT3dhYnNuM1BlQ2lyV015TTlJNktzVzFPRnZQQ1JMNXpCUXVqVld6NktBMDZVcXRrenI1WE4tZC0ydy1lRWxuUlpFOXQ5MWtnU05XTWkyVFNOTkM2S3NpS0RGN1YtNjIwYlF0TVQtRHFrakhQZXF5WUd5WUwyelBIeDZwM1k3Q2tlUEVXTG9MejdKamhNUU53Wll0Qm1rd2xGbmdzQQ?oc=5",
+      "title": "Participe en el debate \"¿Considerás que el RIGI está generando un cambio estructural en la economía argentina?\"",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcFhqWFIxY3RCR1l2Y1BNNzdvM1Z5TVk1bjQ2ZV9UaHVoaTlrLW9sbFoxOFhNWWZ6TkxpTFRRdGRFRHU0c3hUZjZCVWVRYlhpSGw0Q2RKNFRlQnhfV3E2ZmRfcGx3RG51aDVSVzhOU25JT3FqT3EwazJGdTF5R0p2Y01YUGRNSkVwbnJmZllmaldqMHREeVg2SHRoVGswUkhDVGk4M3dWR1pzaWlXdW80TFlaZEtHN2NjNkZLRkFFdw?oc=5",
+      "source": "El Cronista",
+      "date": "2026-12-27T14:00:00+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Una turista argentina sufrió un ACV en Italia y quedó tetrapléjica",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ2R0clRpUlJPOXo5ejhvZnk5OWIyU2NOQlJxS1UzckYzOFNmbWI4cF84S0h0UWV3dnVGeWVOSTJZVTlVUlBqUk8tSWlOclFCMEt6MXJDV1dVaFFORHZXdVU4RUVrY2E3Yy1Lc1c2X0Rhbjg0VzItWkRLTkRPZDduT2l3ZmxqcV9pRmRjR3kyMHNXc2xVN01LaXBNb2wwUnJQRW5VRg?oc=5",
+      "source": "https://www.noticiero9.com.ar/",
+      "date": "2026-12-27T13:25:03+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar oficial y dólar blue este 27 de diciembre: a cuánto cotizan el mayorista, MEP y CCL",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVEc0WG5Da3FRQk11MDFUOGtJQnpYM2lheUY2QnlxcTMwSnZFT243ZUZORHNqQWRHTjVkdXFyVHZJZWVOY0VJblR2c0NQZldld3hXVHJyV2VwSDkxVHVaT3VBYV8yRzFiSEZLY1poRVhGWnl6M1FBRkFuNHBqY1ZMdE9DSVMxQzFyY0FWMzliMTk?oc=5",
+      "source": "» Cholila Online",
+      "date": "2026-12-27T13:18:43+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Copa Argentina 2027: Boca, campeón vigente, enfrentará a Atenas de Río Cuarto en los 32avos de final y River se medirá con Sol de América",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOWkxVd3dQTlVDWUlFb0FTR1gxWWV5Q3N0UEJqMl9nUmlTMW54VTZHaHRfdm1VaGhGMFZYc3ZjclB1Q3N0dDBHRUtJaFVIR0FRdEJZa1kwb1c2MkRCdnczVnpiZmcyY09aWUFwM1hod3o5NGVCTXRBVFJ1NDFWWWxZdjhxNHR4eUJRQzdOS25MMFNqSGFKaElCbTZIU2JRTldNNHp2cmdXSkJrbGc0enlpa0hXOTI3SElNdUphSTBiNmJPRTBXaV9tSHQtVWJjd3JSZzdzajBNcmdJRFl3Ry16TEVUWXFGcE9mMFFLZERHN2xlOVplaEFDTkdEUk1KdnowQzhZ?oc=5",
       "source": "MisionesOnline",
-      "date": "2026-12-27T00:17:05+00:00"
+      "date": "2026-12-27T13:17:24+00:00"
     },
     {
       "topic": "ar",
-      "title": "Dólar hoy, sábado 26 de diciembre: el blue a $1.705 y el oficial a $1.655",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdWVvZkpJT0VvM1A5WWdMNTI2dmpRcUZJLTM2Y2dEWHpFRUxZa1k0OW4wSmZNaHFmYmhMWk9zdVYwdXV4RUhrNS1TY2NCNDlZUU5va29JN0JCZ3M4NzB4QkV3dTRpMV84ZWZyVC1yQkxQbXUzZ3FxdXhqWGd0R2J5RVBuNF9kUGtrQ2hUOHJuUTB5ODNiZmFjWW50NUk4Qkh0bjFIUmJoR0xOblBVaGg4ZDJZNDN5OTZPRV9nQVpnUUJ0bWvSAcgBQVVfeXFMTlRHclVJTy1UVFB4aUxBU1VsdEx3Tm55c014NGxlYkZweG5MRVEzbTV0SjdoYTAyX3lvYjY2UEc5a1p2Yi1zbHZ4TDc4VWhwS2c4dlNYLTJmYmYyZFdMeE1vVTY1YU42TEhNUy1LUGtiWkNCc2dUU21zRnNUVkk4YWdWcGtxQ2NYNGpNNzBuOUYxeTNnd2hmZ0p4a0txa2JqaHR3UHdCY0NQQXo2S3ZzUVFwQ01XLUs2WUtCQnhoV0czZXhpTFIzUDg?oc=5",
-      "source": "NoticiasNQN",
-      "date": "2026-12-26T20:46:50+00:00"
+      "title": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 27 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNkgzTFRQT3YzTE92TE5acHpJcTJLUWFuWUFkelJqZGF6dl9ic1ZvaUJuaHE3cVVucXRTWnRpdnJDQ0QxalpHLWVGbE9YYWE1NEdxaHZBdGI5UjJpN2pJTTFaZmJpZkJkOWM0Ym45Ml9ISll5N1VISm5oUlhteDlxYUV4VEp4eVZINnFIQnh5VTV2REFEeXfSAZsBQVVfeXFMTWozRVhESjNESzdtSVpvbFhNRXdRd1hJZUt6S3Q2VW9kX1RQWkZsakNsRzFUZE5qRlZualdjWnk2dU1CT1ZWMWw0ZFFzTUcxM01tRXJuUXBZalR4LTBHbjFzZ1RqSkVjQTl2VG83elhsLUFJaVFZNmVkYUdCRFJfYjFXZFN4ODluZkYydDJJdG41Ul9taWRTeXV6MEE?oc=5",
+      "source": "C5N",
+      "date": "2026-12-27T12:12:00+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Crecida en la frontera: Argentina y Paraguay articulan traslados y cambios en los pasos",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeW15c3UwN24yNDA4LWRGa09Xa1QwR21QOFVZeElFYVNBbHFUUE9ZUXU3R1NEaUlaY0g1amdzSGJ3OHBuejhISjFMYXB0cDVORzh5bmtNeDEzMktjVC0tQVZ3S0RMd0FBSzdyb1pYU3d5T1NfeDRwbTltdTJfUHBYSG1uZHJRMXAzUm1xU29iRURpd0RvV0U4UmJuZ1FjRkNZemJMYW9ySXpralpYMTFkV0FSQnNvQ2R5eDJLMGFSWQ?oc=5",
+      "source": "https://www.noticiero9.com.ar/",
+      "date": "2026-12-27T11:37:03+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar BLUE HOY: a cuánto cotiza el 27 diciembre 2026",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTk5NM190WlZaY04tbHJXQktJTk1aOFVqUWdsbVQtTFFoeDdkVDdsSXc0TE0yWFNtOERhWHp0SXBZZ0tWYUxxZzJqYTNXRUhubTVvMXJhd3hpX0QwNzMwZzFQQm5FZXdtdEE2bVQ4VEthR3M0b0RQYU1uTndDMzR2elZVMDd5MDVY?oc=5",
+      "source": "Infocampo",
+      "date": "2026-12-27T10:00:32+00:00"
+    },
+    {
+      "topic": "ml",
+      "title": "IVA del 19% en Amazon, Temu y Shein en Colombia: qué cambia",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWjBYMkNRTkZiMnU3ZmdoZmJ0U2VGOVVoSzcxejJyb0FQRmxzRTIwSFJfdG1iQmZGNy12bjBpaXRJblRiY0hSMXFpd2Z3dUdZRU1tU1Zqb2Rmc2F3dlFjMlRTUm5NRkctb1dla096bng2TGVlRU1ZVWE4ekhxbmpNcDZTUVlGMkJsQ1M5dnNyS1pMN0hwUXl5ZWJ3a2hYSFZRTmVmQ1lUa1kzVV9kSmc0QTROSXd5OGt6cEFRX2ptVUE0WlN0QVc5eHZBRjZXYWFTdFNUQ0dUMXZVYkE0RDNXczJuenlnODd1QjZF?oc=5",
+      "source": "El Output",
+      "date": "2026-12-26T20:59:31+00:00"
     },
     {
       "topic": "ml",
@@ -102,41 +144,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNclpCVllFeUx0UXB3WDFXZUxPWWZtVXhTOFhubGlVczlaUHRYMUJSZWNoRV9XOHY1cExHOGF6NGtjb2lXbUNCWXlQZjZKWW1aR2x1MW5oNXJUOUd4eGNwNGZ1N0kwbkRZZnptUHRTNUdkZzduV2ZYMlB0LUdmN1AwLTNxMmRKTndSSzZTeWJUNGwxaEJOWmVmN1BMcnVudE5rc0QxUURmMlZaVmFUeHFZTDd2VmFHbUNzd1Zn?oc=5",
       "source": "MisionesOnline",
       "date": "2026-12-26T18:59:37+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Dólar blue: a cuánto cotizan hoy en Mendoza 26 diciembre 2026",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOTJtRnl6MzF1Vlp3NTYzOGxhVUhEeF9EemY0c3Y1Z1VjVHAzOTNDNlB1MHMxNnM4WFI0UFlBcmdQQ3BoNlQ0eS0wSkhnRTJiRHVQTnZTLTA2QWRpYnhlVkE1RDBnYjhfY1gzMjRvQm1PRm1vd1ZzS3ZFMXZfOHZwVjdnX1BuSG5WMnNyNVhVN195V0k?oc=5",
-      "source": "Infocampo",
-      "date": "2026-12-26T14:35:06+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Euro BLUE HOY: precio y cotización de este 26 diciembre 2026",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdEdRY1NNZ3hLeWdjX0tMS1NzdTlBM0lUR3BXcEdMOWVhQTZpXzNNMllyZkk3SWk5S0tiT0JpdC1RcnhFUlRPZlRVSnZ6TThLWnFfZG53TWJveDJqTWtzOHVOYWVhQjhaejlEODE5VV9UWWd0ZXJyQ2p1Z0V6amRkYmIzZXA4UQ?oc=5",
-      "source": "Infocampo",
-      "date": "2026-12-26T14:35:06+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "La Armada Argentina se sumó al operativo de asistencia en Isla del Cerrito por la crecida de los ríos",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWlM3Rm9GaWFWaEdZcnFWNEJaSUI2Q1ZoOE5kV3paRVFzejFhMURjbVl2TG9VVnlRSXBjem9DVDZlU1dmN1pZX2h2VjAzY3BIX2JfWHh2SjF4UHFsSGhnZnB4aTJsN0k3eUdfLXNweWxaMzRBS0lPTDMxeEtONDIzTncwRzNQQUk1elNodW0wa0ZVazh5TEo1OGkxVXZBbFozNHNUbENMZUpySmk1RzMxZnMzRTZhSWZtWEd0RWhxaUh2SXJ4S2ZKSUlENk5kTG1OemZFNVNDdlRJQQ?oc=5",
-      "source": "www.libertaddigital.com.ar",
-      "date": "2026-12-26T13:13:21+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Dólar blue: a cuánto cotizan hoy en Córdoba 26 diciembre 2026",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUUhyYUVnbHZjUmU0WFd4UDZRVUxlbUV2T3NkT1p2ZjdHY3NoNkZyWnpURHd0TjRDTWRGV3ZUS0xXZnozcjV3VmhnX2ZxZS1qSnBNUExpUGdIaDJrX1JEeEZBcmRDVVd2aVpwNGg3dl80TU1aTDFYcHdoN1VMVWpyNWxSVEJoZl9tRDRxRnpoMXo0RGc?oc=5",
-      "source": "Infocampo",
-      "date": "2026-12-26T13:10:08+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Dólar BLUE HOY: a cuánto cotiza el 26 diciembre 2026",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaUF2bWlGUzRjSC1LVDRNdkM1QTBUZXZWVjJaMTZReDZjc0VYVjdIVXBseWlIOFduNUl6dGxpM2dxeXBKdmZCQk9mbVJsN2JxeUc2TTFGRjNVYXZ0eGt2bWRPdlZ5Y19ZN1VvNUduNmF3aVZyMGFteG9ZQlZZdHZ2X1RhcDZncmRp?oc=5",
-      "source": "Infocampo",
-      "date": "2026-12-26T10:19:27+00:00"
     },
     {
       "topic": "ml",
@@ -179,13 +186,6 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcWNLM3FYbDdqRlBRU2FyQzlLTTA1UmxDbmhxNUs4TWhpUm9EODBzRXBYN1hzMmJja1A0MFNTLVlqMGo0UjNzT0dudVBsb3prcUFaM3gzbVlta1FlUG5lTFYyTG4xMzh6b2diTFkzUFg2bnhoelZnNC1RbjU2MndPbWhPbXBlSVdVUkhDODZ4bUN4UUJ0YVpTUEhRaGNZeVAyWFFhTW5XbzQtQ0xjLXp0MkpsbTA4YVQxbGNERVdOaWlKYUVJaTFzcU9FV08yOC1lVzVrYw?oc=5",
       "source": "Contexto Tucumán",
       "date": "2026-12-24T23:05:00+00:00"
-    },
-    {
-      "topic": "ml",
-      "title": "Una jueza de CABA ordenó devolver la mercadería secuestrada a vendedores ambulantes",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYVNxRlRIb01mdzhqRjFvMkxMa0xsQjVQUkw1b1ZsZl9oZzRyeUI2MGpwTHVRS29zUXU0VEdnajdRVHRVcUhIMHNXbzhSMkxaQ1JqcFhVRFh0cWloSUo2eFE3UWZZdU9ET1A5cUU4OGxrNG1nS1M4QUFUTDBpeUFOQzBKNHJ2WDhFeDdjYThtYWNWaFp5RHFjWDhMRk5MZERya0d0TEo1MWxWbGN4NTZNLVBlM0ZqSzhiNlE2QkFOeGE1MmF2UmZOek5VRGk?oc=5",
-      "source": "Contexto Tucumán",
-      "date": "2026-12-24T17:14:00+00:00"
     }
   ]
 }
