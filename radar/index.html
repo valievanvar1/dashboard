@@ -1,1 +1,277 @@
-__INDEX_HTML__
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Радар трендов — Tienda Svetodar</title>
+<style>
+:root{
+  --bg:#f6f7f9; --card:#ffffff; --ink:#1a1f27; --ink2:#5b6472; --line:#e4e7ec;
+  --accent:#e8640c; --accent-bg:#fdf0e6;
+  --up:#1a7f37; --up-bg:#e6f4ea; --down:#b35900; --down-bg:#fdf3e7;
+  --new:#0b5fff; --new-bg:#e8f0fe; --mut:#6b7280; --mut-bg:#f0f1f3;
+  --risk:#b42318; --risk-bg:#fdecea;
+}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:inherit}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:14px 16px;position:sticky;top:0;z-index:10}
+.hrow{max-width:1100px;margin:0 auto;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+h1{font-size:18px;margin:0}
+.upd{color:var(--ink2);font-size:13px}
+.upd a{color:var(--accent)}
+nav{max-width:1100px;margin:8px auto 0;display:flex;gap:4px;flex-wrap:wrap}
+nav button{border:1px solid var(--line);background:var(--card);padding:7px 13px;border-radius:999px;font-size:14px;cursor:pointer;color:var(--ink2)}
+nav button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+main{max-width:1100px;margin:16px auto;padding:0 16px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:16px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.tile .n{font-size:26px;font-weight:700;letter-spacing:-.5px}
+.tile .l{font-size:12.5px;color:var(--ink2)}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.controls input[type=search]{flex:1;min-width:200px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;font-size:15px;background:var(--card)}
+.controls select{padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:14px;max-width:220px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:10px}
+.badge{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.b-new{background:var(--new-bg);color:var(--new)}
+.b-up{background:var(--up-bg);color:var(--up)}
+.b-down{background:var(--down-bg);color:var(--down)}
+.b-mut{background:var(--mut-bg);color:var(--mut)}
+.b-acc{background:var(--accent-bg);color:var(--accent)}
+.b-risk{background:var(--risk-bg);color:var(--risk)}
+.heart{cursor:pointer;border:none;background:none;font-size:20px;line-height:1;padding:2px 6px;color:#c3c9d2;flex:none}
+.heart.on{color:#e0245e}
+.trow{display:flex;gap:8px;align-items:flex-start}
+.trow .body{flex:1;min-width:0}
+.t-title{font-weight:600}
+.t-title a{text-decoration:none}
+.t-title a:hover{text-decoration:underline;color:var(--accent)}
+.meta{font-size:13px;color:var(--ink2);margin-top:3px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.meta .cat{cursor:pointer;text-decoration:underline dotted}
+.price{font-weight:700;white-space:nowrap}
+.note{font-size:13px;color:var(--ink2);margin-top:5px}
+.small{font-size:13px;color:var(--ink2)}
+.sig-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px}
+.sig .st{margin-bottom:6px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.sig h3{margin:2px 0 6px;font-size:15.5px}
+.kv{font-size:13px;margin:2px 0}
+.kv b{color:var(--ink2);font-weight:600}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:8px 10px;border-top:1px solid var(--line);font-size:14px;vertical-align:top}
+thead th{border-top:none;background:#fafbfc;font-size:12.5px;color:var(--ink2);text-transform:uppercase;letter-spacing:.3px}
+tr:hover td{background:#fcfcfd}
+.num{text-align:right;white-space:nowrap}
+.empty{color:var(--ink2);text-align:center;padding:30px}
+h2{font-size:16px;margin:20px 0 10px}
+footer{max-width:1100px;margin:30px auto;padding:0 16px 40px;color:var(--ink2);font-size:13px}
+@media(max-width:600px){ th,td{padding:7px 6px;font-size:13px} nav button{padding:6px 10px;font-size:13px} }
+</style>
+</head>
+<body>
+<header>
+  <div class="hrow">
+    <h1>📡 Радар трендов — Tienda Svetodar</h1>
+    <span class="upd" id="upd"></span>
+  </div>
+  <nav id="nav"></nav>
+</header>
+<main id="main"><div class="empty">Загрузка данных…</div></main>
+<footer>Данные: тренды поиска и бестселлеры Mercado Libre (AR/BR) + Instagram-блогеры. Обновляется радаром еженедельно (вс). Избранное хранится в этом браузере. <a id="sheetlink" href="#" target="_blank">Google-таблица (полная база)</a></footer>
+<script>
+let D=null, VIEW='overview', Q='', CAT='', COUNTRY='', SORT='growth', PERIOD='week';
+const FAV_KEY='radar_favs';
+let FAV={}; try{FAV=JSON.parse(localStorage.getItem(FAV_KEY)||'{}')}catch(e){FAV={}}
+const saveFav=()=>{try{localStorage.setItem(FAV_KEY,JSON.stringify(FAV))}catch(e){}};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=n=>n?Number(n).toLocaleString('ru-RU'):'—';
+const fmtF=n=>{n=+n; if(n>=1e6)return (n/1e6).toFixed(1).replace('.0','')+'M'; if(n>=1e3)return Math.round(n/1e3)+'K'; return n};
+const STOP=new Set(['con','para','por','los','las','del','una','uno','the','and','color','premium','profesional','portatil','portátil','recargable','inalambrico','inalámbrica','inalambrica','usb','kit','mini','set','pack']);
+function toks(s){return new Set(String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9ñ]+/g,' ').split(' ').filter(w=>w.length>2&&!STOP.has(w)))}
+function jac(a,b){let i=0; for(const x of a) if(b.has(x)) i++; return i/(a.size+b.size-i)}
+function mlLink(country,q){const base=country==='BR'?'https://lista.mercadolivre.com.br/':'https://listado.mercadolibre.com.ar/';return base+encodeURIComponent(q).replace(/%20/g,'-')}
+
+// ---- группировка товаров по снимкам ----
+function buildProducts(){
+  const groups=[];
+  const rows=[...D.bestsellers].sort((a,b)=>a[0]<b[0]?-1:1);
+  for(const r of rows){
+    const [date,country,catId,cat,pos,title,badge,price,brand,note]=r;
+    const tk=toks(title);
+    let best=null,bs=0;
+    for(const g of groups){ if(g.country!==country) continue; const s=jac(tk,g.tk); if(s>bs){bs=s;best=g} }
+    if(best&&bs>=0.5){ best.rows.push(r); best.pos[date]=Math.min(best.pos[date]??999,pos); for(const x of tk) best.tk.add(x); best.last=r; }
+    else groups.push({country,tk,rows:[r],pos:{[date]:pos},first:r,last:r});
+  }
+  const snaps=D.snapshots, latest=snaps[snaps.length-1];
+  for(const g of groups){
+    g.id='p|'+g.country+'|'+[...toks(g.first[5])].sort().join('-');
+    g.title=g.last[5]; g.cat=g.last[3]; g.catId=g.last[2]; g.price=g.last[7]; g.badge=Math.max(...g.rows.map(r=>+r[6]||0));
+    g.brand=g.last[8]; g.note=g.last[9]; g.dates=Object.keys(g.pos).sort();
+    g.inLatest=!!g.pos[latest];
+    let prev=null;
+    if(PERIOD==='week'){ for(let i=snaps.length-2;i>=0;i--){ if(g.pos[snaps[i]]!=null){prev=g.pos[snaps[i]];break} } }
+    else { const d0=g.dates[0]; prev = (d0!==latest) ? g.pos[d0] : null; }
+    if(g.inLatest){
+      if(prev==null){ g.growth={k:'new',txt:'новый в снимке',d:999} }
+      else { const d=prev-g.pos[latest];
+        g.growth = d>0?{k:'up',txt:'▲ +'+d+' мест (#'+prev+'→#'+g.pos[latest]+')',d}
+                 : d<0?{k:'down',txt:'▼ '+d+' (#'+prev+'→#'+g.pos[latest]+')',d}
+                 : {k:'same',txt:'держится #'+g.pos[latest],d:0}; }
+    } else g.growth={k:'out',txt:'не в снимке '+latest.slice(5),d:-999};
+    g.histTxt=g.dates.map(dt=>dt.slice(5).split('-').reverse().join('.')+': #'+g.pos[dt]).join(' · ');
+  }
+  return groups;
+}
+function hBtn(id){return `<button class="heart ${FAV[id]?'on':''}" data-fav="${esc(id)}" title="В избранное">${FAV[id]?'♥':'♡'}</button>`}
+function growthBadge(g){
+  const m={new:['b-new','НОВЫЙ'],up:['b-up',''],down:['b-down',''],same:['b-mut',''],out:['b-mut','']};
+  const [cls]=m[g.k];
+  return `<span class="badge ${cls}">${g.k==='new'?'НОВЫЙ · ':''}${esc(g.txt)}</span>`;
+}
+function prodCard(g){
+  const risk=/ENACOM|АКБ|ANMAT|IP|Wi-Fi|риск/i.test(g.note||'')?`<span class="badge b-risk">риск</span>`:'';
+  return `<div class="card trow">
+    ${hBtn(g.id)}
+    <div class="body">
+      <div class="t-title"><a href="${mlLink(g.country,g.title)}" target="_blank" rel="noopener">${esc(g.title)}</a></div>
+      <div class="meta">
+        <span class="badge b-acc">${g.country}</span>
+        <span class="cat" data-cat="${esc(g.cat)}">${esc(g.cat)}</span>
+        <span class="price">${g.country==='BR'?'R$ ':'$ '}${fmt(g.price)}</span>
+        <span>продано: ${g.badge?('+'+fmt(g.badge)):'—'}</span>
+        ${g.brand?`<span>${esc(g.brand)}</span>`:''}
+      </div>
+      <div class="meta">${growthBadge(g.growth)} <span class="small">${esc(g.histTxt)}</span> ${risk}</div>
+      ${g.note?`<div class="note">${esc(g.note)}</div>`:''}
+    </div></div>`;
+}
+function sigStatus(st){
+  st=st||'';
+  if(st.startsWith('новый'))return `<span class="badge b-new">НОВЫЙ</span>`;
+  if(st.startsWith('подтверждается'))return `<span class="badge b-up">ПОДТВЕРЖДАЕТСЯ</span>`;
+  if(st.startsWith('наблюдать'))return `<span class="badge b-mut">НАБЛЮДАТЬ</span>`;
+  return `<span class="badge b-down">ВЫПАЛ / ПРОЧЕЕ</span>`;
+}
+function sigCard(s){
+  const [date,country,prod,src,insight,weight,pass,price,next,status]=s;
+  const id='sig|'+prod;
+  return `<div class="card sig">
+    <div class="st">${hBtn(id)} ${sigStatus(status)} <span class="badge b-acc">${esc(country)}</span> <span class="small">${esc(date)}</span></div>
+    <h3><a style="text-decoration:none" href="${mlLink(country.includes('BR')&&!country.includes('AR')?'BR':'AR',prod.replace(/[«»()].*$/,''))}" target="_blank">${esc(prod)}</a></h3>
+    <div class="kv"><b>Почему:</b> ${esc(insight)}</div>
+    <div class="kv"><b>Источники:</b> ${esc(src)}</div>
+    <div class="kv"><b>Вес:</b> ${esc(weight)} · <b>Цена ML:</b> ${esc(price)}</div>
+    <div class="kv"><b>Критерии:</b> ${esc(pass)}</div>
+    <div class="kv"><b>След. шаг:</b> ${esc(next)}</div>
+    <div class="kv"><b>Статус:</b> ${esc(status)}</div>
+  </div>`;
+}
+function matchQ(hay){ if(!Q)return true; const q=Q.toLowerCase(); return hay.toLowerCase().includes(q) }
+
+function render(){
+  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===VIEW));
+  const m=document.getElementById('main');
+  const P=buildProducts();
+  if(VIEW==='overview'){
+    const latest=D.snapshots[D.snapshots.length-1];
+    const nNew=D.signals.filter(s=>(s[9]||'').startsWith('новый')).length;
+    const nConf=D.signals.filter(s=>(s[9]||'').startsWith('подтверждается')).length;
+    const up=P.filter(g=>g.growth.k==='up'||g.growth.k==='new').length;
+    m.innerHTML=`<div class="tiles">
+      <div class="tile"><div class="n">${nNew}</div><div class="l">новых сигналов</div></div>
+      <div class="tile"><div class="n">${nConf}</div><div class="l">подтверждаются</div></div>
+      <div class="tile"><div class="n">${up}</div><div class="l">товаров растут / новые в топе</div></div>
+      <div class="tile"><div class="n">${P.length}</div><div class="l">товаров отслеживается</div></div>
+      <div class="tile"><div class="n">${D.bloggers.length}</div><div class="l">блогеров в базе</div></div>
+    </div>
+    <h2>Сигналы (кандидаты под критерии: ≤300 г, маржа ≥20 %, ≥5 000 ARS чистыми, авиа)</h2>
+    <div class="controls"><input type="search" id="q" placeholder="Поиск по сигналам…" value="${esc(Q)}">
+      <select id="fst"><option value="">все статусы</option><option>новый</option><option>подтверждается</option><option>наблюдать</option><option>выпал</option></select></div>
+    <div class="sig-grid">${[...D.signals].reverse().filter(s=>matchQ(s.join(' '))).filter(s=>!window._fst||((s[9]||'').startsWith(window._fst==='выпал'?'':window._fst)&&(window._fst!=='выпал'||!/^(новый|подтверждается|наблюдать)/.test(s[9]||'')))).map(sigCard).join('')||'<div class="empty">Ничего не найдено</div>'}</div>`;
+    const f=document.getElementById('fst'); if(window._fst)f.value=window._fst;
+    f.onchange=e=>{window._fst=e.target.value;render()};
+  }
+  if(VIEW==='products'){
+    const cats=[...new Set(P.map(g=>g.cat))].sort();
+    let list=P.filter(g=>(!COUNTRY||g.country===COUNTRY)&&(!CAT||g.cat===CAT)&&matchQ(g.title+' '+g.cat+' '+g.catId+' '+(g.note||'')+' '+(g.brand||'')));
+    if(SORT==='growth')list.sort((a,b)=>b.growth.d-a.growth.d||b.badge-a.badge);
+    if(SORT==='badge')list.sort((a,b)=>b.badge-a.badge);
+    if(SORT==='price')list.sort((a,b)=>a.price-b.price);
+    if(SORT==='pos')list.sort((a,b)=>(a.pos[D.snapshots[D.snapshots.length-1]]||99)-(b.pos[D.snapshots[D.snapshots.length-1]]||99));
+    m.innerHTML=`<div class="controls">
+      <input type="search" id="q" placeholder="Поиск: товар, категория, продавец…" value="${esc(Q)}">
+      <select id="fc"><option value="">AR + BR</option><option ${COUNTRY==='AR'?'selected':''}>AR</option><option ${COUNTRY==='BR'?'selected':''}>BR</option></select>
+      <select id="fcat"><option value="">все категории</option>${cats.map(c=>`<option ${CAT===c?'selected':''}>${esc(c)}</option>`).join('')}</select>
+      <select id="fs"><option value="growth" ${SORT==='growth'?'selected':''}>сортировка: рост мест</option><option value="badge" ${SORT==='badge'?'selected':''}>по проданным</option><option value="price" ${SORT==='price'?'selected':''}>по цене</option><option value="pos" ${SORT==='pos'?'selected':''}>по месту в топе</option></select>
+      <select id="fp"><option value="week" ${PERIOD==='week'?'selected':''}>рост за неделю</option><option value="month" ${PERIOD==='month'?'selected':''}>с первого снимка</option></select>
+    </div>
+    <div class="small" style="margin-bottom:10px">${list.length} товаров · клик по названию — поиск на Mercado Libre · клик по категории — фильтр</div>
+    ${list.map(prodCard).join('')||'<div class="empty">Ничего не найдено</div>'}`;
+    document.getElementById('fc').onchange=e=>{COUNTRY=e.target.value;render()};
+    document.getElementById('fcat').onchange=e=>{CAT=e.target.value;render()};
+    document.getElementById('fs').onchange=e=>{SORT=e.target.value;render()};
+    document.getElementById('fp').onchange=e=>{PERIOD=e.target.value;render()};
+  }
+  if(VIEW==='trends'){
+    const dates=[...new Set(D.trends.map(t=>t[0]))].sort().reverse();
+    const sel=window._tdate||dates[0];
+    const types=[...new Set(D.trends.filter(t=>t[0]===sel).map(t=>t[2]))];
+    const rows=D.trends.filter(t=>t[0]===sel&&(!window._ttype||t[2]===window._ttype)&&matchQ(t.join(' ')));
+    m.innerHTML=`<div class="controls">
+      <input type="search" id="q" placeholder="Поиск по запросам…" value="${esc(Q)}">
+      <select id="td">${dates.map(d=>`<option ${d===sel?'selected':''}>${d}</option>`).join('')}</select>
+      <select id="tt"><option value="">все типы</option>${types.map(t=>`<option ${window._ttype===t?'selected':''}>${esc(t)}</option>`).join('')}</select></div>
+    <table><thead><tr><th>#</th><th>Запрос</th><th>Тип</th><th>Категория</th><th>Изменение</th></tr></thead><tbody>
+    ${rows.map(t=>`<tr><td class="num">${t[3]}</td><td><a href="${mlLink('AR',t[4])}" target="_blank" style="font-weight:600;text-decoration:none">${esc(t[4])}</a></td><td>${esc(t[2])}</td><td>${esc(t[5])}</td><td>${/нов/i.test(t[6]||'')?'<span class="badge b-new">новый</span> ':''}${esc(t[6]||'')}</td></tr>`).join('')}
+    </tbody></table>`;
+    document.getElementById('td').onchange=e=>{window._tdate=e.target.value;render()};
+    document.getElementById('tt').onchange=e=>{window._ttype=e.target.value;render()};
+  }
+  if(VIEW==='bloggers'){
+    const rows=[...D.bloggers].sort((a,b)=>b[3]-a[3]).filter(b=>matchQ(b.join(' ')));
+    m.innerHTML=`<div class="controls"><input type="search" id="q" placeholder="Поиск по блогерам…" value="${esc(Q)}"></div>
+    <table><thead><tr><th></th><th>Аккаунт</th><th class="num">Подписчики</th><th class="num">Постов</th><th>Тип контента</th><th>Заметки</th></tr></thead><tbody>
+    ${rows.map(b=>`<tr><td>${hBtn('blg|'+b[0])}</td>
+      <td><a href="${esc(b[2])}" target="_blank" style="font-weight:600;text-decoration:none">@${esc(b[0])}</a>${b[1]?`<div class="small">${esc(b[1])}</div>`:''}</td>
+      <td class="num"><b>${fmtF(b[3])}</b></td><td class="num">${fmt(b[4])}</td>
+      <td>${esc(b[7])}${b[8]?`<div class="small">афилиат: ${esc(b[8])}</div>`:''}</td>
+      <td class="small">${esc(b[9]||'')}</td></tr>`).join('')}
+    </tbody></table>`;
+  }
+  if(VIEW==='posts'){
+    const rows=[...D.posts].reverse().filter(p=>matchQ(p.join(' ')));
+    m.innerHTML=`<div class="controls"><input type="search" id="q" placeholder="Поиск по постам…" value="${esc(Q)}"></div>
+    ${rows.map(p=>`<div class="card">
+      <div class="meta"><b>@${esc(p[1])}</b><span>${esc(p[2])}</span>${p[6]?`<span>${esc(p[6])}</span>`:''}${/^да/.test(p[7]||'')?'<span class="badge b-up">совпало с ML</span>':/^частично/.test(p[7]||'')?'<span class="badge b-mut">частично</span>':''}</div>
+      <div style="margin-top:4px"><b>${esc(p[5]||'')}</b></div>
+      <div class="note">${esc(p[4])}</div>
+      <div class="meta">${p[3]?`<a href="${esc(p[3])}" target="_blank">пост ↗</a>`:''}<span class="small">${esc(p[7]||'')}</span></div>
+    </div>`).join('')||'<div class="empty">Ничего не найдено</div>'}`;
+  }
+  if(VIEW==='favs'){
+    const pf=P.filter(g=>FAV[g.id]);
+    const sf=D.signals.filter(s=>FAV['sig|'+s[2]]);
+    const bf=D.bloggers.filter(b=>FAV['blg|'+b[0]]);
+    m.innerHTML=(pf.length+sf.length+bf.length===0)?'<div class="empty">Пока пусто — отмечай сердечком товары, сигналы и блогеров ♥</div>':
+      (sf.length?`<h2>♥ Сигналы</h2><div class="sig-grid">${sf.map(sigCard).join('')}</div>`:'')+
+      (pf.length?`<h2>♥ Товары</h2>${pf.map(prodCard).join('')}`:'')+
+      (bf.length?`<h2>♥ Блогеры</h2>${bf.map(b=>`<div class="card trow">${hBtn('blg|'+b[0])}<div class="body"><a href="${esc(b[2])}" target="_blank" style="font-weight:600">@${esc(b[0])}</a> · ${fmtF(b[3])} подписчиков<div class="small">${esc(b[7])} · ${esc(b[9]||'')}</div></div></div>`).join('')}`:'');
+  }
+  const q=document.getElementById('q');
+  if(q){q.oninput=e=>{Q=e.target.value;window._typing=true;clearTimeout(window._qt);window._qt=setTimeout(render,250)};
+    if(window._typing){q.focus();const v=q.value;try{q.setSelectionRange(v.length,v.length)}catch(e){};window._typing=false}}
+  m.querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{const id=b.dataset.fav;FAV[id]?delete FAV[id]:FAV[id]=1;saveFav();render()});
+  m.querySelectorAll('[data-cat]').forEach(el=>el.onclick=()=>{CAT=el.dataset.cat;VIEW='products';render()});
+}
+const TABS=[['overview','Обзор и сигналы'],['products','Товары'],['trends','Тренды поиска'],['bloggers','Блогеры'],['posts','Посты'],['favs','♥ Избранное']];
+document.getElementById('nav').innerHTML=TABS.map(([v,l])=>`<button data-v="${v}">${l}</button>`).join('');
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{VIEW=b.dataset.v;Q='';render();window.scrollTo(0,0)});
+Promise.all(['meta','signals','bestsellers','trends','bloggers','posts'].map(n=>fetch('data/'+n+'.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error(n+': '+r.status);return r.json()}))).then(([meta,signals,bestsellers,trends,bloggers,posts])=>{
+  D=Object.assign({},meta,{signals,bestsellers,trends,bloggers,posts});
+  document.getElementById('upd').innerHTML='снимки: '+D.snapshots.join(' · ')+' · обновлено '+D.updated;
+  document.getElementById('sheetlink').href=D.sheet;
+  render();
+}).catch(e=>{document.getElementById('main').innerHTML='<div class="empty">Не удалось загрузить данные: '+esc(e.message)+'</div>'});
+</script>
+</body>
+</html>
