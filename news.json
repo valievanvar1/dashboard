@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:39:21.115615+00:00",
+  "updated": "2026-12-28T16:57:25.663153+00:00",
   "topics": [
     {
       "id": "ml",
@@ -21,94 +21,136 @@
   "items": [
     {
       "topic": "ai",
-      "title": "WS-OS: Claude, напиши устойчивую к взлому ОС, не делай ошибок",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RS3ZPdktQUmMzZnZySmtBYUc5bnRNZUQ1TTFWZFNaRU5qSXVfRzhZN2dxUzUzWWFLaHdYRDV2cFNEUUlRUmhKSEhyVFl3Z9IBWEFVX3lxTFBsSlNoOE9UV0E2bHduSDg5YXcwaG5OWFlPYTlrTGNhRXhINGhLTlIxemhsQVBuQ0kwSFE3YUJoVi03YTdoTnltbDhqNDFxMVBVVzNmVUgwNzA?oc=5",
-      "source": "Хабр",
-      "date": "2026-12-28T09:30:20+00:00"
+      "title": "Приложение Claude Desktop скрытно проверяло компьютеры юзеров – что искали",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVk5hT1BtMC1kMjUycHB2LWxJT1g1UGx2a05ROGdyblozWkFVcU9Tbk8zWC16cy1WWTZoRWpZazdkaFZjTTZJS2VQR3BaYzJ4Z3MwSjJXSVF0aVNrTTBRV1BLbUVpNFZvdklrWjAxTFhxVi0zS1JaM0NZUjZyYTd4UUhDVEx6VDZ2MzcwOXF3akdvcnNXanYzMHJOcDQ4eEM0SDlDVDV4M21oYW9vY3c4dTl5MkNBQQ?oc=5",
+      "source": "Tochka.by",
+      "date": "2026-12-28T16:46:03+00:00"
     },
     {
       "topic": "ai",
-      "title": "Вышла Loyal Puli 1.5, модель Meta на 30B в 6,9 ГБ с запретом для Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUGNKeE9FMDFFcWQweGVJazZ6WUlzYTZESzRya3M5MnlWNGNvQ3B2TVJEaW1vTlA0US15b0xRUWhuVGsyNGRFbUUteEtzUkJWemI3Rndmc19rRVhRQl9WdmVoODZvc2dUNWJ0emg1OFVuNTBVb0hiQU12T0IyOEpwdFVBYzRBRWM?oc=5",
-      "source": "Pasquale Pillitteri",
-      "date": "2026-12-28T09:14:10+00:00"
-    },
-    {
-      "topic": "ai",
-      "title": "Claude Desktop скрытно проверял компьютеры пользователей",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50VEF2MDQxbHYtZnBlR1NtbWdrSms3T3BYWG9mRjhHb0VrQXBBaWlselZGd1RqbVM4RGlReldsY3BaLUhJcVYweDNvcWtxX2M?oc=5",
-      "source": "Comss",
-      "date": "2026-12-28T09:12:10+00:00"
-    },
-    {
-      "topic": "ai",
-      "title": "Разработчик Claude предложил разрешить ИИ убивать людей",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdVdYTENBUmpUb1pNLVhEWkR5S0hXNW9welFPUVg0MW5VQUhaRUpobFNZSEo0SUp5b25TU0dwTm4zeV9OZUh2cXBBRGplcmpjYnNYUVVGZG9qOG1IaWhnNjlzUjcweGJyc2tzTjh5VFZQM096TUxPYXRzREswNVc1ZkVkOWdfVG_SAYwBQVVfeXFMTXVRa3A2aFRmZVJxNWxOWEtTRnRDNVp0dzhMaURNc1NCVjVEandUQXJ0cHRPaFhpc2VMM1ZQbU83MXBmSGpxc1BsRU5Rd3NYZUtRaW84cjhIZVRhUzBIZGE2aTF5djdnR2YycFU0YVFYY2owNmROMU1qbGY0eGRxWEZ3YWc2U1EwRGJXWFE?oc=5",
-      "source": "Журнал «Код»",
-      "date": "2026-12-28T09:01:41+00:00"
-    },
-    {
-      "topic": "ai",
-      "title": "Блокировка Claude для россиян: чем заменить, доступные альтернативы и советы экспертов",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUG05V0pYRGdoaWZhWkZfaG5KYWRlNlJQUHVQREJ0d004SUUxcW1vSFNXMFp0LUExMk9RejF2cmF0cFN4S0NRYXlBYk41UnN3aE14T2lvOVRTSUhqV2w4aklrQkd2QlZmamxvRXRZWnRpOEk5ay0yekxXNmFwLVlBbUF6bW0wR0x3Uk1weG9uV0NUbm1xNVpJWkNiSWpIZDFmSmhRWUUxZ19IWFhXYXR5cU9pYUNZQmtiLWc2aHlKSQ?oc=5",
-      "source": "Финансы Mail",
-      "date": "2026-12-28T08:58:00+00:00"
-    },
-    {
-      "topic": "ai",
-      "title": "Anthropic признала, что скрытно проверяла компьютеры пользователей Claude. Инженер компании предложил разрешить нейросети убивать, а потом удалил твит",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOG1HNWhfTXZmODhBTndfLXhHMUFxQWpINUt4cFNhdkxvU3FlQTFkc3hlSE5OM0RSOHZVcVVGV0VrYi1LQWtCU3FJSzRIUU1BMWFwbVRtYUJiVnZiazdudFpRNGhoQTdWSkViYjZCX3BaQU15NGFvZEg5X2dXNlVHUjBHRGFNZGM4YXVnZUVJUUNsSWJwTGFjeW0zWFdfaVU4bmhhcUxDaThVVy1tOVpJZnVSdUFBd3pONGVmRVBHUdIBxAFBVV95cUxORWg4cDVVOUFhZmE2LUQzZlJuanpZeEhzcTE1NGJVa2VZNV9yb0gwbDhsY01WM0w5RmFuUkF6TlFlUEFNdU1uamZya3VTeVd2QWNVcWtUSkltTE15X3JEM3ZUY2NOeEdDQlM3bC05THNheUlUaDNGOHJpWUdEZzVaQVY0YTh6UUJCSzFZdlgxNGc5c0Q2RVd2bU1TandBVkxlWDNjT195RGxxbDlweDRoZE1nZHpKYmJQUTVjQTZGSmxMWXBh?oc=5",
-      "source": "Новая газета Европа",
-      "date": "2026-12-28T08:54:27+00:00"
+      "title": "Инженер Anthropic заявил, что ИИ Claude стоит разрешить убивать людей в некоторых случаях",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR0U4SldLUnJWcU96Mi1aODRvbG9Lc3FXWmI5VGg0ZWFPeHhEOG5xZllfMFRqbm9MWF93YUF3QTA5UWNSVkR4OEcxeDN3eWZMay13Y3cxbDdhenBjaE84andSMk9uamJQUFV4QjB6a2dUYktCM1FrR1djY0VtNWQyWVBGRU93b282ZFlIbXczWTRhRi1ZcWxQV29Sb3V3YnZvUnNJYl9BWncyenNCVnNwMG8yOUl0azZXSURhQTU2RDc3SG8?oc=5",
+      "source": "Shazoo",
+      "date": "2026-12-28T16:40:00+00:00"
     },
     {
       "topic": "ar",
-      "title": "Tres años de Milei en seis gráficos: inflación, dólar, salarios, pobreza, reservas y actividad",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONXpQdUxvZ3h1NWR2NXZWWTBDbWVGSmg4Y3VIUGhsejFkOUxpLXgyamcyM3Raa1dzN0VRTTJldDJRZlRSaGZ5eTM2Tjh2SWc5RV9QdmVsVkpGem9DekNFM0dSTm1fcXY4TTFvd0hWMXJMNXZTRmwzNkVEaUtVSVY3b016R1pWV2lHdGJGR0s5Z0F6UTRoT1gyZnFWRlhDSXlDc21sOGpYdmhXWmhibDByaWhiaXYtYkIzbDh2LVI5Zm5qMEVKUjMxNGNWUk5YcHlaQlBjVU1LT1l4YWtBSHfSAfIBQVVfeXFMTy1FaUxGVjVpN0lSU2VXdzNRSkxweG82blJyMmpSdGxlWFVVRTRfUW9jdjc3VGhrZk5tM1E0bVU4cUoyY2Voak1wSFhBbzYtU2NtQnlrUG5jZGEzNG1wemplN1BRWWNzUFhZOUFISVZJT3U2eWZOamYtMjFFcWdEMzJLQlJiRk9QNzQ3cVktNmF3a053SVh6OTdNLXJYN05QLS0wdG5SWGpPa3A3WDY0c1Q4U1lvWFh6VGU1OWVCdTJVSE0zV0RfakFBZUZTa3dPeTZJaDJrV3ViUXJHSEw2YTNVajZqUmU3a1YwNmQ2aGVoV3c?oc=5",
-      "source": "Bloomberg Línea",
-      "date": "2026-12-28T08:51:00+00:00"
+      "title": "Argentina se alinea con Estados Unidos contra Cuba",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLXhZSy1BaE1rc2lycnR0Y3ZwVWJIMU1NeU9wLU5YZjBUX0VOcTVLZmtLMnhmVmNHa05OaURRRkZkTDByX1pISGlLeGM3VVhBdHVaUmZIYk1CY25OUnpDaWxsbFVDWnJrRjVWTHZvdGlFUzJDSlU3UFZGWUNZSHNJVEdMSy1yV2VWRzZXLWl0LUhnMVNH?oc=5",
+      "source": "Página|12",
+      "date": "2026-12-28T16:33:41+00:00"
     },
     {
       "topic": "ai",
-      "title": "Приложение Claude тайно проверяло компьютеры: какие данные могло собрать",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OdjFVYjQ2dzZEZDUzM0pvRVZJUmxrQURYN21zNTFvNW9YLXJhOFRuSldxNDdwSUpLSHk1Unc5bkIxbzJ6eG4xRDRrZFFWZnpTdWJhcmtQZmtqQ3doR1g5VWk2UWFmUjYzSEE?oc=5",
-      "source": "recomixtech.com",
-      "date": "2026-12-28T08:42:40+00:00"
+      "title": "«Непрофессиональные выходки»: коллеги хотят объявить бойкот математику, доказавшему гипотезу Римана",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNzJ6NVFyck80OHdjNVNZMXNYbEllaFFXcno2RTlFYmxCY1IyZzF2el9mQWZwUlJnLVFMWHVWZ0pJQ2doTUNUc01rRi05M0N2OWJCVlBIMVNHSTdXZ0Q0UzdsUGVreExJd2hYMmJ2R3dMY3ZSR0hyMkxja2VBNWdBbjNhakMtSl9tSzA4SnM2Q0k4YWFIVVJDV0QtOVM3cXBJX2RLSW5VbTBuZHhQNm9mOW50NVBGMXF4VHRoc2NpbG9iUQ?oc=5",
+      "source": "RTVI",
+      "date": "2026-12-28T16:18:15+00:00"
     },
     {
       "topic": "ai",
-      "title": "В Claude Desktop нашли встроенный шпионский модуль — Anthropic тайно сканировала компьютеры пользователей",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWF9CRk9OQzBjQlRHN3RsOWlERXV1ZnRjaU81WFg0Wmlla1JuZkx4WGVlWXlCYkVsUkhiejdYQ1JRdzdwUUJKYzR0RWc4NWdoQlFjYXM3R1JmV1FNdWRwYXZDeHhiLVV0aU9uWTE3enZjck9MQlgwVC1OXzY3bS1uNTdHZDlycElXZmx1YU1rYlFPNVJ0MWNpMmM0MlNKY0phRG5mYXg0YXFjM1JzQWUydlVTU05TWFBOYjZLa3VKTFlJQ1RBUnc4Y9IBzgFBVV95cUxQaWJlUWo2bWd0aG55Y0VyakhfcXFIZGlqVHY0cmlGaVZzN051b2h5S2pxVHRYZGEtNWlPQkNNUVBTem5RMkZaZEtIY3J1dUlIZUg4TVBFeWhZVjVGNERicEVHUzZaeUhfTHROQ3RjTlZPLWJObzRlS212SW13Tnp5cEZWX2w1Z3d2eGxFMmJ2aXJWdzlIc21weER3Y3VWWVowTHdRWUNMRFQydWpIXzc5ZVhrcVk0dk1nZXBjZk44bkdUZXp3VHoxTkM1TGJhdw?oc=5",
-      "source": "3DNews",
-      "date": "2026-12-28T08:37:00+00:00"
+      "title": "Акции Anthropic остаются в боковом диапазоне, несмотря на активность покупателей внутри дня",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQnBLZVlTOGFfRFotaUU3Z2lUemJweS1RN0RGTjNJT2U1Zko3MUNGVzBqeG8tNlRUaDB6VDlDeFd0SF9LV1p1Q0drTXpTajdHSi1maXVscnp1WjhfSDNpbVNoQXZTRUFVR2ZScG5kaHJvRTZ2QnBDSWhmcVByb2g4ZVRfX2lwUkc5QS1UaXAxM2RNOU82dElFYQ?oc=5",
+      "source": "Traders Union",
+      "date": "2026-12-28T16:03:50+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Anthropic убрала скрытую проверку компьютеров из новых версий Claude Desktop",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONklpUUFqSnR5RDYweGVNbnU2eG4xWmdPaE9zYVFmNUZFUkR3Mkp5blZ1OWZaR3FfZWhDMC1TWC02OWs1a3ZzYm1lbE9sUWZZMzZULXk5NWthQlVfbE5HUi03SUVRRk4tWkJyY1daaEpmQmpJdWl3S2VyTlJhakFfNURlamtlZkhfSnhvUTV2czRiMEp3X0xfT1dfU2pod00?oc=5",
+      "source": "cisoclub",
+      "date": "2026-12-28T15:51:37+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "ИИ-воскресенье #7. Claude взялся за 3D-печать, суд запретил продажу умных очков, а мы подводим итоги",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVEMtRmRHSTZ3SWpvV2VnRWdMaWwtY3JRV2NSdlJFazJ3YWY3elRVak5UQ3hZTDRSRmU5RTFyRmtoSldiQnVuNG5ReU53ZGI0bkN3d1E5ZWZ3ZG56enNtR0ZFTFhwcjExLVNRaWdXTC1Od21RT3YxM0tBQ2NnSmtoZWRsT1lPdTdLTjBBZlJObDZyU0NUU3UwRV9SRU1uUmE1VV85Nk53MURJX1NXYzV0S01pNVFNVll6TmVVMENEdEJJM3UzdWNuRzZud2l5bWlxTWVNRDlOcmE3Sjd2?oc=5",
+      "source": "Mobile-review.com",
+      "date": "2026-12-28T15:42:43+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Дарио Амодеи: биография, карьера, состояние и личная жизнь",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5BM2tDY2RTLURKZVZrSU1UdWt4WFB3OU4zZWUyUGp6R3ZrY0w4a0JqTXBrQUU4ZEFFSGpSdXh6bXU1Zw?oc=5",
+      "source": "Frank Media",
+      "date": "2026-12-28T15:01:16+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Осторожно, в личках Смартлаба пошла волна рассылок от «европейских венчурных фондов» с продажей долей Anthropic и Revolut.",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03VEgwRGlWcWpkWTgzNkk5VXdCZ1BPU0hIcHdxemFwN200Wk5MTEFxLUdmV014bzVfWVlqMjhtLVdoazlpVnB5akprMUpRUQ?oc=5",
+      "source": "Smart-Lab",
+      "date": "2026-12-28T14:55:08+00:00"
     },
     {
       "topic": "ar",
-      "title": "Dólar oficial hoy: a cuánto cotiza en los bancos de la City este lunes 28 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTFlHVm9FUTlRSjNZQTVra1V5bm5oclFZZ2tCYlVRV2x6YjdIVk83RnJldDFjNm82NTQzMkd3X3hpUy1tX2xaUzN3ZFBkS3VEcGEtdTY3UFF0dHNJLUU3dC10Ukk1Ulg1NllIUnhyR0hIVnQyUHB2dUxYU3BtZmxlbWZVcDZaQzRtenNtRHh1bU1ZX1Z0Mm5ta19QV0ZhV0R0Tno1WkhOSEhWY3FCZHVGeDRXRGdvXzJobDFnZFZ0TzdfUE1ndmEyd9IB4wFBVV95cUxQQlFibU1ZaUttS0hZNDFrUjJ0SjY0TERvMlVTb1U3N1RabHZ2SXFvYnRCeVFKcEdxbDIzUFBuaXoxbTI2ZktKcFk5RF8ycVhjUmxtQVFiRVNINlhVZ0dWWllwM0Vna1FCMGFqRWtacURLWHpMU0hQZ0NLZ0hWQUItRTJuNmpVbXFQNXhMcDZQS2JNX2kwLUdPVzlkaXI0Ym1iRzR1VHV1T2FsMFVOWk1mTWZHR21EeklQQ1NleGI5VWxFczdnV2JxU0VEYkVKdmEyRE0xWFVIdVlzcm1USkhxODRpcw?oc=5",
+      "title": "Efemérides de hoy: qué pasó un 28 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVG9Sa25QQ0RBYXNIQUxpRXlYb0JFQmd1cUhoNDVNeVFHV2Jpb1BaZUptR09ZazRjdHFlc2ZscUR5VGlHYTJLVXl5ZFRIUkZ1akFadmR0R2VJRjhNa0pZbW9aZHBWRWw2eUx6SzR4eF9DaTE4N1ZoNVlQLXVSUGZSNGdLM1RBRExjWXplYzBn?oc=5",
+      "source": "Página|12",
+      "date": "2026-12-28T14:47:40+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Euro BLUE HOY: precio y cotización de este 28 diciembre 2026",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWGJGM0VsV29xMXljNjQxV0xqeFNVc3ZjcDlZaEJuYUlBQll1VTNYblpHVWVlMTNXRGFTMzY2TERhQ3FsMzdrSjFmSmNIR1hJVVkzM3pzbmlZd2daemJGeV9iQ0JaUHEtNW85U1prcndwUHMyaEFRZi1MSk1ILXpEckFTd0htZw?oc=5",
+      "source": "Infocampo",
+      "date": "2026-12-28T14:35:07+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Importaciones: la mejor estrategia para movilizar dólares y bajar el costo de la mercadería que no se vende",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObkE5TFJGNTJlVFo0V0d6Y3g0M19yOHhDQ1R6SDJqc1pTRXZBN0d4NHVxRC1EX253akhaUFNNeDBmSkUxcjFCcGRlTnhZbnBfeW0ycEMtV1BSZWw1SFdUTndqQ3lVN2ZMcDNocmY4eEI4RldqU3hMeUdYT1U1RERwMUJTS2dXQXZDN2pucnJCM2FtYVp2bHg3S25sZmswc05MTDhEbVR0UTBzYkNocDZLTnNwbEVfT1RNQk02T1dEV1o3dFdKc2lYdE5RVGpvcFUtLVpfcUpLV1JpTFVQMGRNcW5ETXfSAf8BQVVfeXFMUElsbHM2Z2JtNWpaVk5pYXpvbll2eGt5UllDeEVYcHlZUm5nVDRZclVCUFhBZ01ZZ3FiWnJKUnNvanBtTlFNTWljekZPQmc1dFBDamVVTnN3WDU3Z0xIWTZNSDBsTWZnSHRZNEhYV0l0TU9WXzl6azRvaVRka0JJc1hmSmIwTkhqRDlXdXhWS3c4YVhLX0ZjX0VXV2gxdHdXbkdwZFpObGZEXzJNbnNZRG5zTHhwenJlSWJPSFk2M3NlNlMyV3ZwNWp3RzlMRkhrU0pmU0xZdllaN2tPRGdDXzhEdWRTaXhfV0FyWGVfQzlTUm9DbEJVa0s5UzNRM2ZJ?oc=5",
       "source": "El Cronista",
-      "date": "2026-12-28T03:08:09+00:00"
+      "date": "2026-12-28T14:33:30+00:00"
     },
     {
       "topic": "ar",
-      "title": "The Guardian cuestionó a Milei por la recesión, la deuda y la dependencia",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSVo3WTJNWXFZNkc2ZVRVVGYybWJacjQzRWxKZmNBMngwS2J5VllyTUVBNEV0NFhnVHNpWWhrbUc1R0JRQjNmRHYzX2hFb3BWa3BUbkN2ckNSYk05VFd2bDY3MVlHYmNhVmxlWDh6dDdhMUZKMm1CNV9GeDZUS1lOUnBJZDRmWTRlTmIyc2NSanRqUWNMOHBrazdzV1RnZw?oc=5",
-      "source": "Economis",
-      "date": "2026-12-28T01:21:13+00:00"
+      "title": "Qué va a pasar con la economía argentina en 2027: inflación, dólar y crecimiento",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc21RcnlTODZBRS1MV29BYmp2YXZxVFR6MHdBLVNkUFkyQjVBMHFPSS1fTkpzX2NZSFozUUt3ejJOUU5yb1JNUkx0TFJtRTFuaEJUVXZLdkd4empMa2FJN1RSTDN4Uko0RWlrRkVZUXVrcVV1d09FcnVkRHBKYnhCVnUwLVkzOVlKQ2JoZDI4TVI4U3R4cmRldUhpSWhRd1BReldaMWdNeUhVOFY4TDFxSDFDU0doQ0l0VjVJMURFU0t5dkkwTGpyb3EzTlBhN0JqeGdlOVh1djQ1dC1wU0ZZU3RR?oc=5",
+      "source": "El Litoral",
+      "date": "2026-12-28T14:12:53+00:00"
+    },
+    {
+      "topic": "china",
+      "title": "Guelar, sobre el ataque a Cuba: \"Un estertor del fin del trumpismo\"",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFAzamJQOUNFUUtEZXc4YXN6aW05T21tZVhXTC1wdmpjbU9iREItN1NvbjV1QnBBOElVUk9nNU5MVlJ6R1M2QVNUQ2xUOG45cmNDaURXaEhjbFZ1S2N0dHVQc1dpUnUzZ3dkSEE3R25CRFFjbVQ0UWtZRnZwRWFVMjVJS1FobnpyM2dNVDI5OFo4RDU2eUtkZmVpVzg4aHJHWUZ4SGpGcXczdTV6?oc=5",
+      "source": "El Argentino Diario",
+      "date": "2026-12-28T13:28:40+00:00"
     },
     {
       "topic": "ar",
-      "title": "Aeropuertos Argentina finalizó la renovación de las pistas de Ezeiza",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGZ4NE5wMDUwaVpvdDFCNm5saGlzdTFZV2tHOTV4bEhGOGxicXpfUjRVZl8tMGVwSmRNRjNWcEFQM292MWdMeFdxTjRObW5uQmxrTGhXVDlwT2VPYWNOdGdxbEdIcndJcTBVejlVQmNCOGtjbnlJN2dmbDl1QW5kcklyczVSTWdsbGhVOTA2YmlMY2piZXpnU1YwQUwweTJQRU96NDc0dw?oc=5",
-      "source": "https://www.noticiero9.com.ar/",
-      "date": "2026-12-28T00:47:04+00:00"
+      "title": "Dólar hoy: a cuánto cotiza el oficial y los distintos tipos de cambio este lunes 28 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSmtTaENyUkFfUEFRaC00M1VCV1hja29xRE80OGhwbW5OU0FuUDk2dHdwWEFMTWhBbEJLMDJ0Z1dFQW05bG4xX3pSbl9GU0tLX0hHbzdPdWg1T1otekVCRnF2UDBFTkNEdlVuVE5oRHhadnExbHM0WFVBTkFsTEZPRkRIc3dDSk1SUzdKcjRMNGkxV1FHRm1uUm9PSHNpamF4WkNYTzlsX0wtUVRlOVBNSWJUcHBNbm5IWm91allhckpaVlNadGpIM3VLNGlkV1o5V0ZvT2w0UHNaZk1ZbW8zQ08wSm42TTjSAewBQVVfeXFMTS0teDBtd3lGYWNRdjFEWmZJTzc4REpuTGZUMUwzLTU0ZXRxUmsxSjQxOE5FVEl4MmdGX1F3Z21kU3hhVXAwNGd3bm9IVm84UDZKTVFyQUlwNDlORjAxbnRTbDhMc0lqWC1nNWpycHpmWkQzUGtYalJqakRuUGRIZzFZcE9saF84NHRkOUhEa19rTEJpemozRWdGdzZzUXBjWHAwMU1oU0JaNkdEeUVodnVSamREUGw4bWEyalFoUXlFOWpnNHpsbU5tNE9DUVM5LWU5VmhPWk8wNW5fWWpabnJzQU5LR1JhcjJjWk4?oc=5",
+      "source": "Voces Criticas - Salta",
+      "date": "2026-12-28T13:15:43+00:00"
     },
     {
       "topic": "ar",
-      "title": "El Gobierno anunció pasajes aéreos en hasta 18 cuotas sin interés",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSXpfN1dVMFJzeVRKOEYxREt4X2NsRVRBWHkxZ0x2Y0xmUGZEMFR6WmFkeVkxRm5iWVAtNF83a2RYbkhHb2Q2eW5VOUFjWWllMEhtVlFYc3dzZmNLWkN2cklSekxQNm42YXFodVRQaVBJV1lMeEMwZ0Q3d3E4QkNlRV80MnYtUDJYTFc3X29LdjhzLWlnQ0FHLVNzbFlvNXpEcmVyYUV4akRqQQ?oc=5",
-      "source": "www.libertaddigital.com.ar",
-      "date": "2026-12-27T23:05:07+00:00"
+      "title": "Dólar hoy EN VIVO: las cotizaciones del día del oficial y cuál es el precio del paralelo",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PM2lFSWVOYklLVmNPcFJKdWxxOXJWYzNxNEpUYW9YQ3ViNUp5NHE1cXJtQTlRbWJqVHh5NUtQTlp6cTI4b29NQno0dy1rdGRXRy1mYUpGRXFmOHNUd3NxbUlmUlRUdlFjbHRLNGd1eXk3WnVaaV92MXhpSFfSAYIBQVVfeXFMTlVYNUhNcVdtRnNXT1l0SnV1WTVua0QzSDNMdTRNcTV4b3E0WjFZeGc1dkdGSldOOEJpSThQRFV6d2NtQ0w2NUNwcW9oNktjXzY2MUFfQmVoTnFvXy1yRGEwd0Zwbmc2dG1xdVpXRUhDb3VCVFcwSWxIazFlWDd4cEZndw?oc=5",
+      "source": "Lmneuquen.com",
+      "date": "2026-12-28T13:12:00+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Llega “Balada para niños muertos” a Octubre/ar",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQenVHc01hUk9wOVlkZkxsbWhIRXdHZXJRY25FUmo3ZTNqWjY2N3B6bWNLU1pjVHJGcEg0bGctekNVRzBsMXNCMUp3d3M3N09idVRiOHpIcUdWclBXbGZIekhlQ0FTV2J6OEtic29XSnBwT2ZDeVRyV29MbWVSU0oxdnJucjM0ai1sS3hV?oc=5",
+      "source": "Página|12",
+      "date": "2026-12-28T12:46:28+00:00"
+    },
+    {
+      "topic": "ml",
+      "title": "Año Nuevo: cómo programar un mensaje de WhatsApp para que los saludos lleguen automáticamente a las 12 de la noche",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMTVUbmtmUUNDYVlycFU0bVZWRW5mREdUb3lGZVNQcks4M3JVVmFfUnNfWi05R2dZSzlkMzBGbGdoYlBjYWlOeTZIYldwblk4dGFkaFZNbTJ6VGZOckhBU3VxSU14aE4xbGRVT1RMZkQ2Wno1VGlFNzJ4YjhEdnVpR09xZkdrTDlNSXRxTm84Wlp1V3BMTkVDR2ZxOVowelRrNlpKbDhWZm4xZEh1QkhKS1FILVc4Z1l5MW40X2JXSG8xWExKa3lwVXFhVVRTZFVkdk5RbDJ2WGlYS28xdTBLY0MyMDNfcWVXWk5nbkt4M0oyM1hSeFpQb3Z5QjQ?oc=5",
+      "source": "Nuevo Norte Digital",
+      "date": "2026-12-28T08:00:00+00:00"
+    },
+    {
+      "topic": "ml",
+      "title": "Mercado Libre y la apuesta por seguir creciendo en Uruguay (Diego Gamba, el CEO del Año)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQXFkQURrXzRyd2xfSzNfR2ZELTkzTlBfVXQ2SjZuWE5tajNwdWNaX01TeXNzUDJsRXhoREJmeV9nRFA2djYzTENScTdZMTNQQV9NS2ZERnk1VTNTcG96ZkU4N1NsdXBlZTg4Y0hBQUx3T0pZS3A0a3hFU0xPbDhGN2UzV1d0Z1FRODR1b2luX2dhbWdRVjNGQ21ENjd5VnNLZW1USEdNQWRCQlcyVnRnMDR0c3ZqUTVWUTB0UDlkRzlBLTDSAcgBQVVfeXFMTnhHaV9qY0V2VlNIS28xQjF3OXVUX19USDhfMTFXbWluWU5DT2N3SENmRlFCdklnNFhNZHZUN0ExSTQ4N0hPWWVyWk9KZVFqa1BvSF9rSUdjWWJ5c0U3M0M0anVmbVBILXFVNndHX1hBZmNlS2RLa1I1SlFJTWRUcXRKVHA5VXVMdEFMbVh2dkJYRk5ydVNINFJ2amhER2JuVTRoLTZnb2x4dWxJUHcwZW5EdTFvM1dCRTE1NHExclU1a1pyYkozN2U?oc=5",
+      "source": "InfoNegocios Uruguay",
+      "date": "2026-12-28T03:12:29+00:00"
     },
     {
       "topic": "ml",
@@ -116,27 +158,6 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRzhCMUZfdFo0VzhCVnFORGFxVENYM29xQ05RMlVuZWhuOVA4WVB5V2ZUWWotZlFPZVlQOFhpSXY1NGdNZk9GUXdoSm5OcXBOXzMtMlkxNTZJcFRtQUtlekp4QlU0RTZ1TnVzdkR6RGFqaDFVZk5RSk5PMHJyc0huMVhhTmU4dXVCRHljZGRidWJCR1JNQlVYakRHMktTRmM4emhjR0ZoTEJ6Q3EydmpHWTVsVnZTLVg1N3didEFhQjlIcWY3dUVn?oc=5",
       "source": "El Sol de México",
       "date": "2026-12-27T22:46:59+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Alineado a Trump, Milei apuntó contra el gobierno de Cuba y ofreció ayuda argentina en medio de las amenazas de EE.UU.",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQlRTVnNhRVQ4bFNhX0Z6d2k2anJHTS01OTR5Qy05bjJIS1doeEJiMTJjeEZmRk1PYXdGSi16OGVkUVJCVUg1aS0ybG96SWZiWXVXNzkzMlE4N0Q4aGFKcE1oRHk3Sm9EUmlFemdMQkRxRVNRUVJnUTAxN2kwR24xTE90a0YtMEZ5RTBTdHg1VzlTNVhNZlV6VWw3cUN1cjlwRmpxS2JuNVhEMkM5VDdmZG1fanEwYmJLd3RHRzl0ZzRJcFhwTGU3S3oybFI1RG9oY0tiX0xUck93UkhrelBwb3BCc005UDVSNFFLSHJRaELSAYsCQVVfeXFMT0lWdWhEZVVsUnNYSUd2ZW8yS1lYV1QyOUpDa0tkeGwzUGFMVjJsc0RmS2VudU5FdV9OUW9ZUUtvSTFpVWFCSnZhVzhvektOcjBHdnRIRmEwRUk2Z193TUVKS0dTdGlRZTdDRDNxV1B2bFVBYjdoTVE3M25uSkR5YnBnTG1iX0VETjVWOEx5M2Rxb1lGOGJqTWp2M1ZxYmNRTkJsMEhpWjc3T2l3bURXSWJGVWxMdjhkeFBUU0lORXJoVldFSlFRdWdSX0ZOSENRWUxNZGxTZUFXU25XemdOdm93NVd2Wm9FM2JCRUZ3M2g4X1RIVnB4cHhBRC1vUnRnc3Z1Nm0zQWhTZU5J?oc=5",
-      "source": "El Cronista",
-      "date": "2026-12-27T22:17:58+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Pablo Franzini, CEO de Arauco Argentina: “Veo bien la continuidad de Passalacqua por otro mandato”",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUFBEa2cwUWs1ejI5TzdRaGFVRjBDVV9JMUpFMmotc1k4VXcxQWp2Yi0tRUNxQko4OWpqX0ExeTUxR1J6eVFmLUc2d3B6Z2c2bTAwVUFqU2tpb3ExQXd5eXU3a2ZneDN0a2g4OVpwSHJfRXBkWDhEUEIybjV5bm02T0ZkRFc?oc=5",
-      "source": "MisionesOnline",
-      "date": "2026-12-27T22:06:22+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Dólar en 2026: casi todas las monedas perdieron, pero en Argentina la inflación volvió a disparar el carry trade",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOX09xdkNwVGlHZTJNQVRMbk4tMlp4UGk5dW9HM1g5dkpOd3l4dmg3dDBxNjd4WlZESzc0T2hwMTlHd1hIeko5Sk94UmVWMUl3XzdZUnJ3STBWZ3VCVDdlbmVZUG02Z3N3bG45bnowQVkxaklEX3hwYnlPN09DQ2RjTDdSTFFpMVI1bmtjTjVucWFHLXI4RTFHSUZ0SzV2LXk1VWJObk5yaE9rWE5xczhueDh6M0ljeWhhTlFHdWZ1T3FSYk5zajBTWTgwYXA2OWRmNm50ZkVQTFlIWkZ5NXhaNVI3c2lOaVB1VTBfctIB9AFBVV95cUxQd2NuTkNyaUwwNTBzcHdwYUk4S1ZqeTNCWVZRYmtGRzJEeEhCUHBjeF9ZMmxUdlBxOWl5TEhicExxQzBjdldncTRpWU9vVHYyakFnMjQyeXhsLV9sc2x2ZkxPbE4tR042NEJfQkcwU2pveklrNUtQVDFuMjJsN2xndTNLVWhUVWpxeDNVYk5YQ0U5U3NmeXBPazVrU2h2azhRUElZaWNtVFpTSGxFT2lyUy1WVTQ3eE5qVXowZ0VzdjZiOFVvSmw1YjNhQjFCQU5GLXN6a19ucm1yN2xZQzlpLS0wZFo3ZFdJX0RBa1UtVHRUbk8t?oc=5",
-      "source": "Diario Río Negro",
-      "date": "2026-12-27T20:43:18+00:00"
     },
     {
       "topic": "ml",
@@ -154,6 +175,13 @@
     },
     {
       "topic": "ml",
+      "title": "Mercado Libre y Mercado Pago: beneficios fiscales y ventajas frente a sus competidores",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOY09IRmdXR3U3aWFxU1dkdVlGUlJOV01weEZzMkJvM1lxTS1fR2NrekdGOEcyTk1kSnFtSnVqakxJa0lkbkZhNXR0S0w5aktkUkZpVHk2TFpCd2Q3cmpDUENtMWliQ25BNHNKYTdvS1lfWjZoMXl1ejZlVHIxMVhxd3JWZUllTWxLSHBodHhMeUpoQ1pVTXBCMFhFbmFpRHhzZE1uZk8yZnNMa19QUFNCQlB3Nk9FTjNoREZoY3dmWUVfX3B6TFZRbmlFWmlvVDBubUNXNk8wTnJVcWM?oc=5",
+      "source": "El Esquiú",
+      "date": "2026-12-26T03:33:42+00:00"
+    },
+    {
+      "topic": "ml",
       "title": "Mercado Libre usa robots e inteligencia artificial en su red logística en México",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcnlwdnJFSXF1MjBOUlYyOGM0X1F2NGtSYTlKb21RaEtrTU1ZTkw5cVcwdUcybFdJM1BtZ1NMX0VVME82MmhhOGRyYk1zVUdPclJpVWtNbl9tOHpiTEJ3bDM0ZFJNZ0dFdDRfUzJMVEd2d3QwMzhLdmh4b0tsM1F0T2tLRUZwd0lWNWJ0dExlUWJOVEs0RU1iSDRlQk1hUnNqNXlUSld1d3VqRE5SRWUtVzBGbS1UOVFKNUdfUTJaM2NBR251OGlYdWFwWWhJZEVIdUE?oc=5",
       "source": "Debate",
@@ -165,34 +193,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMXlGWjllSVVsOEl1SWxqUGZLOERhVFJLMWctUlFEUnNVb19Qc0J0M0w1ZTJOVFVyT0FOSF94aEp4Y1dUNXdzYkNEcU8tb2JRZTZBLWFUMDRzbldIR0ZGODI0VktCN0ZsZWNUdEVNMHNNU2hIb2VFX1NFT05kMWtqTjRwYks0dUdVcmFvNmM1NHUtUVlxSUJ3QUh1T3k3LW5FbE1LOVlqdzdiemN1VHRMRW94M2xCMFFqQkRreHZjMGh1cDFXR3poS0wtWS1yTS05OG82ZTdnUi0taWJad2fSAfgBQVVfeXFMTkhta2YwUF9iRlFib1UwUHRYZUVzdTJSYnlFQW9kenJhdV9Hbm43Y0pybDZCZ1NQb3U3dGR1ajBvWVI2TlZyeHRaVVFnNjVNcnRuc1BrVXMyWFdGSjlmTUV2d2N3ekxielJ1eEllSF8xU0N0LWJONUhxUmdMTlAwZkpvVVJQaWE1c2lzRW5saXBzRWFnX3ZpT2xYakRoWkVlanJ6TWtUS193cmplWnk2UWlORUxsZ1V2UlRmbXJVSFQ2aHhTbU53eVM3My1zRWdUdzJrOXBmenZMVW1UZVhmbHZoalItMzJNM2RPcll6aGZQaGNnby1rcUU?oc=5",
       "source": "Infobae",
       "date": "2026-12-25T17:36:00+00:00"
-    },
-    {
-      "topic": "china",
-      "title": "ARCA abre trámite para devolver el 30 % del dólar tarjeta (mobile)",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ292QW5tWHZjbGFKQTVOenlsT012MnBJODBSTFlNNkhiazZvaW0wYkpESjhQQWNTdDhXQ05kX2FKLWtNNGg4ck1tMk5BOHBaUnI2bFlVR19GRk12SVlDWHFlYjBHUmlXX3NrRERTNld4WWU5bjBMN1lneTd6amNfTjlWUFVURUpfM0JHTG9KODFNLS1GLVhEcTljUTBMdy11RXZyNnROUlRqVUV5dTNhS2ctYTc?oc=5",
-      "source": "Mendoza 24",
-      "date": "2026-12-25T16:45:35+00:00"
-    },
-    {
-      "topic": "ml",
-      "title": "Así se preparan los caleños para la Feria de Cali: reactivación económica y entregas el mismo día lideran la temporada",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQaVB2RDhrSlFvNU1NNzlkUGRxM0M2NEx6WXMwczhRZGc2dVF1MmpoUmNwY0JiWmpnZGxhSWk2TUVEbnBhc08ydzh2SVcxU0JTZ2JfRTVpdnBNaWtBbFlFVjRMcEJWTlJPbjhXWjFZaV9ucVhSYVNHLW8taXp4UWFYRUo3LVBrTi11Nk1DTlJmVGtmV01jN21PZGtTS0hrVUc2Sm9udjJxaG1xbmhXVnd1ZXBRRFo0UlZDX0hGQW5wT0x6WnlLYl8wYTVfQ1d4RHRERjhCMUVSbERDbllXQ29jaUVsMW1zN0VEMWdiZHB2dDdYZDg3NW4tNzdONGE5UQ?oc=5",
-      "source": "La Nota Económica",
-      "date": "2026-12-25T14:33:58+00:00"
-    },
-    {
-      "topic": "ml",
-      "title": "Código Promocional TikTok Shop: hasta 50% en Diciembre 2026",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Bc3l0MmRrRE9DLXZHUkpJRC1xX19wY291bmE3U1ZqaFVLc3ZyNGdTNTIwODFPaEpHNm5nVmFQRkY3cTRQLVFMbkV0V2pXVzRIV2M4Ym5sV2o2QVdFN1JOV1d6dG85NHRlYzBBWk14X1Z3T2ZzQUE?oc=5",
-      "source": "El Universal",
-      "date": "2026-12-25T12:51:00+00:00"
-    },
-    {
-      "topic": "ml",
-      "title": "Cupón Rappi: hasta 50% en Pizzas en Diciembre 2026",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZzA3dUo2N2hKLWlLd3ZDT01qemVXU3RIOUstSFlWYk5ic3h3blFNLVlFTHJ2Y0tLMWJqekpJRnp1eWRmaTgyaDJxVkFWNUMtUm1pMWpzZWY5VWJKMmM1d3ZtVFgtRGxMRU1nMU1qNW9YYzVjdzZKQ2IxOHFNa09ORm9mYw?oc=5",
-      "source": "El Universal",
-      "date": "2026-12-25T11:48:00+00:00"
     }
   ]
 }
