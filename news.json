@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T09:29:24.562295+00:00",
+  "updated": "2027-01-01T16:51:47.730335+00:00",
   "topics": [
     {
       "id": "ml",
@@ -21,59 +21,108 @@
   "items": [
     {
       "topic": "ai",
-      "title": "SpaceX представили Grok 5: модель обошла Claude Opus 5.6 и Fable 5.2",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZZWZHVG5QQmNjZDFpNXJRbU5JZHNFUFVlSUduYUxlaVBHUzlDc0R2WF9ZSlUyVEZaOG1KM2hYQUZ1aFNhSkdFSk91MzAyUdIBWEFVX3lxTE05dkZsU2R0OS1GWGJfUUN4UjgwMHQ4MkVMZEo2czRoR0hCUndRM09FWDBjc0p2LXRpVWdfR1Y0YTlaajVKbmQ2aGU3WEtqaUQtbGNOSWxaTFk?oc=5",
-      "source": "Хабр",
-      "date": "2027-01-01T08:58:23+00:00"
-    },
-    {
-      "topic": "ai",
-      "title": "ИИ-инструменты для программистов передают постоянный идентификатор даже с отключенной аналитикой",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NaHNKZzBQbjJUX2xYdkNia3dSNlRGcmkwTDdYUEdxdHhqek83bGJtMmk5c1ZrZ2V0Q1U5Q1hBZ20xSGtobnBMekF0MENQeXM?oc=5",
-      "source": "Comss",
-      "date": "2027-01-01T08:36:05+00:00"
-    },
-    {
-      "topic": "ai",
       "title": "Как изменится ИИ в 2027-м? Прогнозы Альтмана, Амодея, Сулеймана и топовых ученых отрасли",
       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNRkFyb3pkUDVxaVo0WUY1QjVhUnd6T1FtVW5DVEt5cTFCeDJfVlJXbFJubU9KS21wbE5ocXZKeUVlb2NLamNzUVJMc2FOcGN6WDRRN18wek9IcXVERUJuZEEtYXdqQ2lxR3RiNFJDMUF5WWZVb01kZ3RDSHkzaEhyajIxRnBUR3pkeGstZ2JSb2FsWlZkcGo1ZUdUbzBpaUd4WEdBeWM2RlNxVUVVUlRTSk5xRzZLdVhUZEhWZ1dxRmN0WFR3SVZRTFB2QjlzazJEOHFKSVZKYkNUazRjSWhPWnV3MmRjT2lGV1A1bm5taGJxMjNQcEM5MEpVV1ZQWE5kOVZBYUdwVDhfYmhyU2F1LXhlcjRFcjZzV2dUNGFzQmFhRlpJ?oc=5",
       "source": "Forbes.ua",
-      "date": "2027-01-01T08:30:03+00:00"
+      "date": "2027-01-01T16:00:04+00:00"
     },
     {
       "topic": "ai",
-      "title": "Ни слова о видеокартах RTX 60 за 39 минут: Nvidia меняет курс и бросает вызов OpenAI, xAI и Anthropic на рынке ИИ-моделей",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdXZoV3dwanFTOFp2N2hXVHdvXzJWUURJbV9BTFRJTE5pRWZzLWRsWDNtUHlGMEJVb19CNElfM1prSFhYNGpNZ2VncnNib0lGZVJLc3ZCMzhvQ1FkUTVTcW5rZ2l2elllQy05bldjejVXSnRtNHdNV3BNbVpiM0djMXdaSkFEb28xTkdvWXk2QW5vRFhhX3VkVmxHNW9QY3ZKd0JhcUI5ZTVJVzJFeTJwMHdEVDRlU210RHhITmV3SlVMb2JRTjl1eV9LOG56ZFU0cVo0NGgyX0lyMmZvdjJHZVg3TmlWOG9WZTQ1ZEhGTWUzUGZn0gH6AUFVX3lxTE5MMGJfcklHNzVtQm1QYTdBUXY0Q29pMFdETXBocW1JX1k1bWdDMjh6bDEyQjBaYTQzQXF0amdpU2N5eE85REdfLWNhN0VXZXZRazNWTE5pRmJrYnFseXhoTk9VS2FkN3ZJYV9QZnpJSFJ1TUEwMzQzU3JjaDlzcEJlb3RjcVU2RVhfZDNCLWlmLWRuN2RmSGRFZ1IyM3VyTjhDZF9VdmJtOUtlWTd3SHJiVHE4STFrQjQ3NWVxY2Y1Y05iUFBWVFBxSFExTzVGcGQ1OHJnT25hU2l2bjAtNHdpUFVpbXFyRDQ1UHdpaEdkZHBGdUFFSzRfZXc?oc=5",
-      "source": "iXBT.com",
-      "date": "2027-01-01T07:48:00+00:00"
+      "title": "Основатель TRON мог получить 13% Anthropic, но прошел мимо — промах на $100 млрд",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyVVpJWVJ6VnpvOFRKVzd1SWpIeldTejVDU0E3TjNHczdGMXkydzJjVHVZQXVnRTVibXBKQ3JxWGU2YlFpWjl4N1R5dFJnYUM0YjAwb2VWNWM3OE1SZHlhM3RfZGdjTEVk?oc=5",
+      "source": "BeInCrypto",
+      "date": "2027-01-01T15:00:00+00:00"
     },
     {
       "topic": "ai",
-      "title": "Пользователи Claude подали коллективный иск к Anthropic из-за скрытого сканирующего ПО Umber Finch",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9KVUpaY0UwcVJTWHdjZnJlOUxidG5BM2s3djViWTVvbllScno4TWZ0UWwwY1VNRG9yM1hjSXIxekJQZTQ?oc=5",
-      "source": "Runet.news",
-      "date": "2027-01-01T06:41:07+00:00"
+      "title": "Поддельное обновление Chrome нацелено на данные для входа в Claude и Codex на компьютерах Mac",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNlJlcHBubFhCQ3Njazc3d19xVUk2SUdNTUluZThPTlhjVklRYlp1dG1RNjNsX3d2R2t1aHpScFlhMkhEQkdhajVpdVB4djFyMHlzWEFCTEMwSm9rOVBCcUNyUDNWaWpmUUVCMGt4R3c5UHJNc0tOWnk1RzM1WUg4Ny1YRjdVNnFJYTZFeGwtTEpfeUZrUDU1WS12b1FYd19Ta0FvanBpOU1RX1BJZ3NmQ1pKbFhYQnpKWThwN0VWZFdJN3J6aEV5MGNId1p2MGZ2N0pwblZ0dkVFdGM?oc=5",
+      "source": "Notebookcheck-ru.com",
+      "date": "2027-01-01T14:48:31+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Euro BLUE HOY: precio y cotización de este 1 enero 2027",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5ZXdFT3g3SGlnZG9JZ2NYdnFYSTFHS29qelFSMV9NQTkwNE1ZSEpTSUhtTE1NeThmbEtLU1pNZGFRd2M2NEp0czktaldhczNTQUg4WVUydXNlYWhuUDZQR0EyNV9YNnlCanJXTTZKdmV5OWF4SFJURmp6NU1sNWs?oc=5",
+      "source": "Infocampo",
+      "date": "2027-01-01T14:35:07+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Milei enfrenta dólar, inflación y empleo en año electoral",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE1raWZKdEpEUVRGVjhCM1VnS1ppb2lRTGF2WUhHWnZDX2VtV3lXZ1ZsejB1N0hVc0UzYnhHLTBGbjdZQXd3eUJUWFZqV3dMM1BHVHRMQy1ta0NxNVBOZ0dqS1FkZHRINzdKOFZBV3dNYWtobHVzalROdHo2SHd6TFVBSDRMX0hpclJVLVM1UGJDVU1mbUtZVUxR?oc=5",
+      "source": "Mnews diario digital",
+      "date": "2027-01-01T13:41:15+00:00"
     },
     {
       "topic": "ai",
-      "title": "Читатель предложил судить ИИ двумя мерами — точностью и рублями. Итог 2026: у Claude 65% верных решений, у GPT 49%, но в рублях впереди GPT. Обезьяна угадала 57% — и последняя по деньгам",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJM0xqMUZJUzlQcmZuZXRVN3RGOF9SdmFpYkdxeFUxNWJobFJwY1BBbWc2UHBETlYzdThHcXdlNjQtRi0yLUlYWXFiS1Fndw?oc=5",
-      "source": "Smart-Lab",
-      "date": "2027-01-01T06:30:53+00:00"
+      "title": "HONOR Play 90 Pro с батареей 8300 мАч и защитой IP69K уже в продаже",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2ZmSzBieTVTUkFEb3VqVm5HaEpBdHVCM3pwNFBkNktSSUo1a3B0ZWw1bVo4aUJHQXh3d0dPV3B3eFRxZzd3SWVfaWZQNmNHUng2Y1dzdWU3cnpTTGxPOWxfWmxQRlk4NXl2SFpudWFYVFZpYnBqY0lsT3FXeFBYM2dyWXZXVWRaWXJ4XzVIWmE0cXR3ZklBZ2pfRnpWSjBQSUpuS1ZRcG8ta2NsSUFwWWFkRzUtVzNiVlpSejdFNA?oc=5",
+      "source": "ZOOM.CNews.ru",
+      "date": "2027-01-01T13:01:39+00:00"
     },
     {
       "topic": "ai",
-      "title": "Anthropic отключила инженерам SpaceX и Tesla доступ к моделям Claude из-за их использования для обучения Grok • Портал РуМафия • Версия для печати • Портал РуМафия",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWm9YNG9zQl8yM09Mb0ZPbVFoblhwR0NmcVFTSFNtY0l2c19DbUMybVItS3luV0cydXFaRE5rWGJiNHFTNmhKdTRYemVEVWo0Rmp3d0dIelIzN2JnS2ZHUkVyeEplc29sVF9ENVlLanF0Tlg0Yk9kaEI5bE5rMEd0eE5kMlJzV1gwSHM1eWhYaXJNTVNXaDl3RF8tUVB0T1VvLXBfR1RIbmVKMGU2bXd6eDdwYzY4TDc3WTZKTmVjOEgweXQ5LXpyY2x0M0RZUFZkQjRUNEx4SWhOUU5LS2M3c3JPSVY4eVUw?oc=5",
-      "source": "RuMafia",
-      "date": "2027-01-01T06:12:21+00:00"
+      "title": "Пользователи Claude подали коллективный иск к Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYi1qeEh2Ny1WcUV6LVhNRTlFNGl2N1JyVmlORWRmQm5kZFFwTllWWXdORzR2QzFmeVdZN0FONktTM2phaDV0YkVTS0dGNDJ2SlNmVkwzLUxUdjB4SzRUUnRad04xeHg2a2NSQXBKamVGdVBKX054SE1TY2x5eGlXTVhkZTdmb2hLd2hGYmdYTW4?oc=5",
+      "source": "ZOOM.CNews.ru",
+      "date": "2027-01-01T12:54:26+00:00"
     },
     {
       "topic": "ai",
-      "title": "Anthropic предотвратила попытки взлома своих систем на фоне атаки на Google",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNck96b0FPc2E0M0xxa1lGR2xmMS1ubF9pWGlvVEJkc3dQRm4wS2sxLWY4YzZlSlgtS2xZYkxFRF9rcVZSdXZ3RElUX0NDMVBvRlAyZ29PQTRDUTFlR0VmMFI3b0JvY2NrLTZqd1IwY1l2N2FLTzIyWUlCY3ZVVGMxSjRmcGZlZkE3THdhRWprS1ZJcTlIOWJzRnhnZlZwcXktVFlvZXprSFk1Y1lQcUE5Ng?oc=5",
-      "source": "Kursiv Media Узбекистан",
-      "date": "2027-01-01T05:17:01+00:00"
+      "title": "Суд заморозил 12-летнее налоговое освобождение Oracle для 43-миллиардного дата-центра",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMXMxMHdWejRxT2QyaGtFUFJQeHB4djh1SUx4c3FReWVyTlFSU0lPY09oV1MxUUxGTl9rMEloM3d2dGVNZU9CUmZ2eU1Qdm9yaEpwZG1aLVNTN3VPM1pfWGpWdEJnckRCa3k1SWlOZ3dlM0dTdFFkemhIWjVNRDgzWG54QWQyUV9ndU42WWd0aFYyWE1LR0pFMzd0MHROTU9OZHhqSk1RYVZsV21xd2hyQUU1V051dTlwQ2NfbTRvbnhMMGthQ0tuVg?oc=5",
+      "source": "ZOOM.CNews.ru",
+      "date": "2027-01-01T12:39:54+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "OpenAI, Anthropic и Meta усиливают контроль за ИИ-моделями",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVWszUzNTazFOTEhXQTJIYWM2U1BrZlROckdyUTdvWE85OEpESUVrdWR1OVYxTnNKVXFQM0ltMEtrcGRiQXcwOXhKUzljN0ltNFVVT1pEd29vRWRqcDFOOGRVSnZFYkFKUkdBLXRaTFQ3WUhTdDJSMHFwS3pSenJnbkV3?oc=5",
+      "source": "UPweek",
+      "date": "2027-01-01T12:30:52+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Пользователи жалуются на деградацию GPT-6.3 Astra, Gemini Neon и Claude — некоторые тесты подтверждают падение качества",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdU15T0ZrZllITDNidkNFLVJlVzZSNFJSU3Z6RE16NVQyX3pvQnd1eXlqRlo5NnpaUEU3dElxYTBpR0FFWGtJTFdqXzNuQjNyRWRNMlhCU0oxSlZrb2JsbThCcEFxR1RzNUtwN1IybEFtWDlMQndkUnNkVUZfelJfZmhhSGkyVThsZ295cy1xOHRDYmlvODlNMDZ3MEJzZEtPZG1jRDRqaUZ1SFRjTURUY3lTVm95bl9WTHpRbVdqMHBVTW9mN25xZ285ZkQyT3NqQXRpOVFYWFhuWkdpNEZZaDB3?oc=5",
+      "source": "GoHa.Ru",
+      "date": "2027-01-01T12:10:43+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 1 de enero",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd24wdEFzaWhfTWw0ZGxhaWdqcHZLZDNsM3Rpdm5wTm9kNkpSQ3B3V0g1c0dtbENwR3ZXNDhIRnkxYmtWZXpQM1E1czhOdGhKdGRNeVBBcEVNQnJjbVkwUHlvUkk0bDhuenpNWjBjUnB2MmNBdHAxejAtLWFUQTRVUVEwenBkekp4YlJ2SWpUY9IBlAFBVV95cUxQUTZkcW8ycG9QbVFrc0dETHVDaTgwZUtueHltX1VNZE95TFVVenFZTXVQVGJOU2RoOG5WZG5zWkxLQ1pFUUNvQVoyb0swRU9hVEJKZmhoVFQ1UFlhX0R5WE9UYkc0MHNWTl9KUmMtckhmTG1vY3BWNUVoUUFQOGlmRzlmclRiNmJ5eEpUc1NTR1A1VjZm?oc=5",
+      "source": "C5N",
+      "date": "2027-01-01T12:08:00+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "El valor del dólar y la inflación que esperan los empresarios para diciembre 2026",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUmgtUTh1bjVaaGtZWG92Q1hYRGJEVERpMno5VDd2MG1kbmlvaDJvdnRSSGRiWkk4NjJHZzV4TkUtS2MwM1pYMF9WUkxfbWVXXzlTMkFnd0FIc09IRkd6NGZmRGstaFdGcVhkbGdfVU1FNGM4TG5hT1J3bFhQZWhIZ3lUUm5wMXlkMk5ralFwUnhIQ0l3ZHRkZVBxVlo4QzF1Nk9PeDBaYTNsZ0ZueTZPMy1kcUxvSEdKd2Q1X0hZUHVtWThfV2Fz0gHMAUFVX3lxTFA4cnk5aW12UU9Ub0x6X2VURW9qYVRUcXZCS1pTQWxZYWVBdEZheEQyNTBvZWtheFJZNUJjRmFXRXMtOGZidHRRSUpGdDVIYzQ4SzZPRWh1YUR3cjFIWmdDYTVHUm9STlVaa1VTVGZ0eXZQT0tMZFJuQk1mZ0dlZVpXY0I5bUJXTElJaGt1YjY5cndTV2ZCMDh5QnhEYUFXNnVzVVd2cm5MdE9lMlRwR0pfay0zX2kxLXFKV0xhVVJKQnptQTlpUlBnczJ0ZQ?oc=5",
+      "source": "iProfesional",
+      "date": "2027-01-01T11:44:37+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Argentina: dólar blue hoy a cuánto cotiza este viernes 01 de enero",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSTNNUElPZmVHQmw4WWRUaXc4OExoVXhrLUM4cWZFQ0MtdE9jZy0waWRLYkltbE9WVThrbUkwcC1QRlNWZDJQV2dZUl8tdHdLTlRMSktMbm02bGJIWU9lSFA2UzdmbGVWWjZqaS01Y3BUcVdxZ3ZBYWdmRTRBUjhqVjVnZVFYbXVSUWdtQUxIX0hiSlhGRzJ5N1ZIVkk4S19IRFBKeUpXbzRKX1JDczBzRHNR?oc=5",
+      "source": "RPP Noticias",
+      "date": "2027-01-01T10:59:39+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar hoy, dólar blue hoy: a cuánto cotiza este viernes 1 de enero",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0hjR1o2dkd1eFE3SzJJa2drTHVYX2RFU3N3QmVtaTlDZi10U01ndGhESXlEZ0pVdnM0dTVHWXhnaDh5XzdZUEpCUHo0WnhheG8xNHdKOTdXUHBad3VsWDVDVjByc2tpQWhzdFY3dk5RX2FEY29KcW1ZWUZvUlV4V3BLT280V3JCN3hWeHNxeVdDUUtMcXVySVZtOEVPSTE1NTc0Nk1oY3VFM2U4b1RJLXdmTzBSYXZlaTRodWl6WjLSAcYBQVVfeXFMTy1Sd2pWXzB1S1FiY0p3NW1LUkFTd3Q0TXJEbklOdEZEUnhMMXJhbHdsYVlQcEQ0bjhBSTFwNW1MVGF6aWI0SnVVUzYwVERDLWNfLThKZkY0bWxiSmEyZFNsSkpqYm1fNXRsRFpTUjRESThMSURoc3NCdmcwLXBicHd6OU0zSXFKTGtoaWlpRzZwTkVuT0hZcm9OeHVuR1Jvb0hfQkhDNlVYT1ZGbGRLSmVyYnZ5UDFTZ2lUWVZ2bnA0bERQZ3ZR?oc=5",
+      "source": "Cadena 3 Argentina",
+      "date": "2027-01-01T10:03:29+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar blue cerró a $1715: a cuánto cotizan el oficial y el paralelo al 31 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2VDblNablpRTTFWdGxnV2xOV0VlSUNoV1R6d3ZoeHlHSTVTbkU4UzU3ZDNrTldFRl9LaFpfMHlQbE9xMG91MVFsSk5jNThfdFR5ajVjWTJRdHdFSF8zSms5UldWbGhENk0yWjAzeXZqUWtHbl9nTUpsT0JDbGRLUUk0Wkg4cmlQS3pBVy1MakFtbjBrN2lOTEtlWWRzbzVxSmtTeDhXcndoamxXY2JlWFVraw?oc=5",
+      "source": "Prensa Libre Online",
+      "date": "2027-01-01T09:30:31+00:00"
     },
     {
       "topic": "china",
@@ -83,18 +132,18 @@
       "date": "2026-12-31T23:30:01+00:00"
     },
     {
+      "topic": "ar",
+      "title": "Dólar hoy, jueves 31 de diciembre: el blue a $1.715 y el oficial a $1.655",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbXJ2eE1OVlFaTEFLRVphdUNzaG1CUVZqR3VHaUhyOWJEOGVxdHBQRVAxQTk0RUFzem56RDlqMW9ydlBzakd4NndqczQzTDcwQVM2cTVEek02cTlHOE41YWJQWkh5b3FHY2tEeGVTZ09wT3VwYVJDRW9rSWFtYXdtMklBZkxILXJNVjlIdjlyQzhucFlZZVBNOXpaVTd6cWZSc2drdDZ4S0NSVE5fT1llMEpYZXhzVlNObnVNWVNiMzFQZFHSAcgBQVVfeXFMT0ZVOEZuWE53a0VKOXNscm5vSmxUU1FWcVlCeE8tUWc2d1A2bUhWQWlMMXcycXU1clp5RVNUcmF6WC10bDBERkZrdURacEp0Rm9Pbl91WkhrWm0xVDctRW05bXJuU0d0YWk0Y0kwOHA1Q2JhNXJodVR3TG1rY1Q2R2h2WFAyT2ZCbk52eVktMDRidVJIM3ZHT2VEWFByX3BKVVNoTEpOZ0tMZVlIbEJ2QUswbk93U1JMbDlYLXdQYlI1Qy1OWmlXOEE?oc=5",
+      "source": "NoticiasNQN",
+      "date": "2026-12-31T20:15:53+00:00"
+    },
+    {
       "topic": "ml",
       "title": "Dos vendedores ambulantes fueron detenidos en San Telmo tras agredir a tres policías",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbG50OEpDTUJhT214SzN4Qkt3R3R2UmtjZVlzZ2I1V3ZaOGItNnJ1TTRnZXI1a3VuREFTc0NtT2p0cHdRcy1JYWZwUW9Va0ZWRVBkUS1TcVEtU3Y4S0I4MEZsREpaX294TU9qSHJMOWw2VEZWcTNqSWx4dW1nOGZRMkMxNDVfR1pYMHhmR2xEdUJpU3NzRWtJUTRNejlHUUV5ZDhSb0ZlYmcxRzZuSlg4a1ZaMThHUQ?oc=5",
       "source": "Pura Ciudad",
       "date": "2026-12-31T19:44:15+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Dólar hoy, dólar blue hoy: a cuánto cerró este jueves 31 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa0NLTFB3VURma1p2WFdCbkpuLUFkazJWR3g0eHJDSzBaUkdiTVdJOXduTVlEUTZCbkdwcmNzbDVVNVhmTldPeHRac2lHbjlnczhGZzdKQ0J6aVRhTXgtUTFEQ0I1blUwRlFxMDAwOE9OVjItYXhXeU5WMGtiM05PRUxBaHlnWGNRTFdCYl9VckJPcTlxb05RZUhkYnlEeUhUZmxqbGpxZ3ZmdU11cVd3cFNqSzlzaF81aDJrbUZyaFhNTnh10gHKAUFVX3lxTE00M3VWSzZ4NFljVm9DNm0weHRtV1BoT19ockhxTWYzTmh2ZU1MMlItandpazFUNDVUT0dmNTZYUHZjRTVwRnJreGlkWkFWTWJqOE9HOU5pTWp5Y1JtQUhNSERoanJwZEVWbDQwWGxFemVmdEFwQkNrbktkTk1MdFRyOEk4UmlFcGlNSGQ3VWV3T3JKbXQ2WVhxaV9OU3ZaQXlaZnkwUTZQX0VfLURKX2NTZnJoR28zM2FnWmRtMnhub3RPb2puZ0syM2c?oc=5",
-      "source": "Cadena 3 Argentina",
-      "date": "2026-12-31T19:07:31+00:00"
     },
     {
       "topic": "china",
@@ -111,34 +160,6 @@
       "date": "2026-12-31T18:03:37+00:00"
     },
     {
-      "topic": "ar",
-      "title": "Mercados. Dólar blue hoy en Córdoba: a cuánto cotizó este jueves 31 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZTZTU0Rvbk5aa3ZTbGRiSHVVQjllYWFoVlAzaUZDUVZnZUJDSGt5ZnVuNXlRdzk2LVE5b0JPR0x5SmxNS3JBeDZnYXZNRE1MaUpFU20xNDI5UmpEbHlyUVZlLTM2YTVmczZGTFcydFFWNFJwTTB1UXRVWTJkUFdlM1hhVGwwb3VIUVZ6dk9MajhJcUQzSFNtSld5Rm54ODEyS0R3?oc=5",
-      "source": "La Voz del Interior",
-      "date": "2026-12-31T17:19:51+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Cómo cierran el ultimo día del año el dólar oficial, blue y financieros | Punto Biz",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUUkVoNVNnME82MjVoUl9hendncmk3RTRCSEUwSlBhLVgwMUlodUo5cUpreVV2QmlRdUdvZXNfS2JPQTZsMy1acVZRekVaVi1MamdKcC1QRDVNaVp3OFE?oc=5",
-      "source": "www.examedia.com.ar",
-      "date": "2026-12-31T17:01:06+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Cómo cerraron el último día del año el dólar oficial, blue y financieros",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbmRaQWFYQ3BMdTNGc3dJNnJIZmRLSTZEc3dXZVdDcjBJWEhHSEotcTI1akoxYU9WYXpmc0tXV0tqeFZYRFlxZ3RtQnNSdWpYSWR0YkZVcmc5Qi1kVmxaY19mY2NBd2dRX3VQM19FWkJ6UGkzM25RMW9WYXBFeEcxbkZnbjBNLWJKcTRLZUFScWpiMG00QTd1ZUFVUEhldkRrQ1JJX01sVHdVRS1fT1BMd0Nfd2YxVDdDWlE?oc=5",
-      "source": "Punto Biz",
-      "date": "2026-12-31T15:03:11+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Euro BLUE HOY: precio y cotización de este 31 diciembre 2026",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWUpZc0VJMVFHWXBmYjdZR1JHNFZCWk52aERDb0dXUjRSaUtwcHdBNEpPSUxFbW9qUWtyRlJNanVUUWRoR0ZHd2JSNHR6TWsyY2ZlcHdfVjc1RWNrMjFXOW1Kck5GVlNsTzhxVG1oRkxzS25aU2lvZWtfeEFhNWJaM3pmcDF3UQ?oc=5",
-      "source": "Infocampo",
-      "date": "2026-12-31T14:35:05+00:00"
-    },
-    {
       "topic": "ml",
       "title": "Cerca de 5000 personas se capacitaron en la Escuela Municipal en 2026",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT2psRjFtWGkyS2haUW5VRHJPbWNJTmFWSVNwVjdMRkZoWGx4R0FpcnVtMU9abVFqVVJxSkdKVldOZ1l5M0dVTXZzaVN0dFF5allCWmxwRDJ5MFFPVU5hemt0bXNCbUJXdUt0VlhPUGFHNklSV0d5QTdiS1VWRzJKaGc2c21aaE5FWi1BeDFVRVlNWWlWa1Fld05qVWMydkFNQ19Jdw?oc=5",
@@ -146,25 +167,11 @@
       "date": "2026-12-31T12:05:37+00:00"
     },
     {
-      "topic": "ar",
-      "title": "Argentina: dólar blue hoy a cuánto cotiza este jueves 31 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLWtialpzUXRfWXVCUWRwRTJEQlNUbTRKTkxaOTJqV3RzcmxjTGVMMmtQc0lpcDBqMUtDdjhRS2owOS1rRmotUW8tcDBaOVkwNWZBc1VkQXhzUHBQU25peUJ0czkzb1NNQmhjOUo3dG1RaVBkWVNRSnFqb1NYeUlnMHItZGl1Sm82X0Q3WUNxMXB1aUVrbnlsMVM4YlpfcXhDRklEdEpQalp6YzFUcG91VjVDRkxDUQ?oc=5",
-      "source": "RPP Noticias",
-      "date": "2026-12-31T10:59:39+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Dólar hoy EN VIVO: las cotizaciones del día del oficial y cuál es el precio del paralelo",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PM2lFSWVOYklLVmNPcFJKdWxxOXJWYzNxNEpUYW9YQ3ViNUp5NHE1cXJtQTlRbWJqVHh5NUtQTlp6cTI4b29NQno0dy1rdGRXRy1mYUpGRXFmOHNUd3NxbUlmUlRUdlFjbHRLNGd1eXk3WnVaaV92MXhpSFfSAYIBQVVfeXFMTlVYNUhNcVdtRnNXT1l0SnV1WTVua0QzSDNMdTRNcTV4b3E0WjFZeGc1dkdGSldOOEJpSThQRFV6d2NtQ0w2NUNwcW9oNktjXzY2MUFfQmVoTnFvXy1yRGEwd0Zwbmc2dG1xdVpXRUhDb3VCVFcwSWxIazFlWDd4cEZndw?oc=5",
-      "source": "Lmneuquen.com",
-      "date": "2026-12-31T10:48:00+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "El dólar oficial cerró en 1.655 pesos y el blue llegó a 1.715",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTmZwdkZBREVqU2JNOF9qbmk2TndfWmUtaGhTeFE1UHJXaUJ2SS1RZnBLQkxWRWhPQXhFdWVFbkJObXVwbW1rNTBORWl1bHZmVy1HUlNDZVlmUlRlcHhqUTE2bUpsSS1aT0FTYU9HTUYzajhMYmNIOXFZaHhVSVdqMkJScS1VSGMzWk9WR0xrUF9FQWlyNlNqb0hRbjFUQlE?oc=5",
-      "source": "TeleSol Diario",
-      "date": "2026-12-31T10:29:53+00:00"
+      "topic": "ml",
+      "title": "Cupón Rappi: hasta 55% en Burger King en Enero 2027",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZzA3dUo2N2hKLWlLd3ZDT01qemVXU3RIOUstSFlWYk5ic3h3blFNLVlFTHJ2Y0tLMWJqekpJRnp1eWRmaTgyaDJxVkFWNUMtUm1pMWpzZWY5VWJKMmM1d3ZtVFgtRGxMRU1nMU1qNW9YYzVjdzZKQ2IxOHFNa09ORm9mYw?oc=5",
+      "source": "El Universal",
+      "date": "2026-12-31T11:45:00+00:00"
     },
     {
       "topic": "ml",
@@ -193,13 +200,6 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yRWhpRjUtUURMa1ZhcWpPTEcxRWtJWHdybTByTVFQQ040M0pNcGdOLVR5MXNacE1YdXdTVE10dFM1TjZsdVJQR09oYzd1My1ndEZZQV91V21hQ2tOQmF3QVljY1hfbXg0Z3V4Q0JCcGFVUHBxZ2c?oc=5",
       "source": "QPASA",
       "date": "2026-12-30T00:35:25+00:00"
-    },
-    {
-      "topic": "ml",
-      "title": "Mercado Libre en Misiones: su centro de Garupá sumará casi 350 empleos",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzRJY0hKSG9vNENIUHhWMVBia09sN1FRYlBZXzI3Mk4zWDhwS2d4NmwxNzR2UU1hTkd5ZTFtVVZIODhINnY2NFN3VEZoTTR2NFhjN3VWRm8xclNoRTNGVU5PemNsOC1vNTFuT20yX1pfazlhdGEzRlYwU1k5WVVkelhVajhNZVFXcUdJY1M2RnpHdFdsa1kydk5kS3BhRGotSkx3Y0UtTlcwaVZUOEZNLTQyaFRQOTQ?oc=5",
-      "source": "Agroempresario",
-      "date": "2026-12-29T21:05:00+00:00"
     }
   ]
 }
