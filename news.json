@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T09:16:24.944589+00:00",
+  "updated": "2027-01-02T16:42:55.087766+00:00",
   "topics": [
     {
       "id": "ml",
@@ -21,59 +21,122 @@
   "items": [
     {
       "topic": "ai",
-      "title": "Михаил Федоров: каждый руководитель должен кодить, а мой день планирует Claude",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaDgzYXo4NlJVbHhDa1NYWDVPbGMzd1Y2aDlCdVI5d0NFLVF6LUROSGdoNGhQSUZEWngwQWZZdV9NVk9fenlaSkpRby1tbkNEdkE3MFVhVVMydC0xWnl0NGlVTDNaMnk3UExjT29Pcm04M29nSXc1MXZ6SHlQYVp5Y3U0b1NyTmpOMmE1VGhaWldBUQ?oc=5",
-      "source": "techtoday.in.ua",
-      "date": "2027-01-02T08:42:00+00:00"
-    },
-    {
-      "topic": "ai",
-      "title": "Salesforce отменила плату за Claude и ChatGPT, сохранив сборы за ИИ-агентов",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03NEtSS0c5bHdaOFo1U1pGR1VHZjdHT1RDWERTeF9qaFMyMUpYMm53TUl2d1JlNTd1SkRta084TXlSQTdIQk5vNklNbjJWc3hYNFlDOVVZeUZ3d0ZVQ2U4RmNRX2wtWmZMZE9ndlZSMkw1cDI5Q1pVaTBPRzU?oc=5",
+      "title": "Anthropic с 1 января проверяет возраст части новых аккаунтов Claude в США",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRFVLTGZKVXJwYWlMZzlvRlVkQ0RTSlFzZm5oSFA0NzV4RW5PODhacVptRFBhNDUtbFd6cFY2ZEMzOTZDOEhGOUJ1WVgzSjFoV2w1UkZudTZiWHE1Y3pKM2lLLUlqbDhlXzI5a0pHZDQxS2YtVUpDWVJJOWkzcEQ1b3Bn?oc=5",
       "source": "Techora.ru",
-      "date": "2027-01-02T07:44:10+00:00"
+      "date": "2027-01-02T16:30:14+00:00"
     },
     {
       "topic": "ai",
-      "title": "Против Anthropic подали коллективный иск из-за скрытой проверки ПК с Claude",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS01GbzFsaERnTURXTFZrRHdHMkxabDhMdFFEcmVYR1FsaTloekcwazQ1OUdSWkEzVmlNc2FHa04tamhOQ3lFaDdzUXVNSzRDNXZiNXdaTjdxd29oNWkwSmtaM3B3WmxzclJnUTVsSjZxc1MyMUhlaHdBUVRuNzVteW0tSFE?oc=5",
-      "source": "Techora.ru",
-      "date": "2027-01-02T07:33:28+00:00"
+      "title": "Тим Суини говорит, что Grok 5 от Илона Маска равен Claude Opus 5.6 и GPT-6.3 Astra, но втрое быстрее",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVk1xSE9NSktIZGtteEwxb1RpMDNYTDZCVTkzNGdBUkhGSXN1YUw1WFV0ZGFNQ1hiVW0xN1RiXzlMcUR4MG9XaEZfdTBKN2x6MWw2dXNhVFhLVFlFaFEyTHVydTRGWUpNNHlQMkhLclBKM1VSVElQdkhJYk5Rc3p3WUtpMlktUlVCaVhtQzJJM3Z4WExZRDBNb2NKaU56UGpZa2l2SEpzZVNqTFZwTWpYQll3emFJd0lkN18yVzJsNE5sQQ?oc=5",
+      "source": "GoHa.Ru",
+      "date": "2027-01-02T16:22:14+00:00"
     },
     {
       "topic": "ai",
-      "title": "Итоги 2026 года: что ИИ изменил в разработке и безопасности",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUaGdEVmhGd3dIbmJZbGRMS2UycXhnT3hCLWFteW9yTjRyT05oUW14NFg1SmVJam9kLWxkS2VWOHZiWl9zVldzYVJDTkt5YjA?oc=5",
-      "source": "Comss",
-      "date": "2027-01-02T07:21:25+00:00"
+      "title": "Anthropic случайно раскрыла данные пользователей Claude стороннему поставщику",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBTbFhtTHBhNndtNUpPTXIwaC04MmhPQXBSQ1g1VGNXRDRZbUwyYXJwYUt0bENiaDIxQTZQX21LRmxVTEk?oc=5",
+      "source": "Runet.news",
+      "date": "2027-01-02T16:10:41+00:00"
     },
     {
       "topic": "ai",
-      "title": "Anthropic два с половиной года передавала данные пользователей Claude: что именно узнали посторонние",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQXdjU3FJQ3c4VlA0WTEyWVgxdXZxVlhZaGVsV1FUUHNzM1hlWERDcjA2dW4xX0x1TVdZd296Y2pqS0JueTktSXFoQld5RDNLRDY1V2k3YnZqWWlDU2VCdXZ0cWJsUjdMMUt4UWRzZFFzV3JfTUh4YlpSbW1kTjJaTzVwUkdndENNanU4b0lWUUl6Tko5X01KTmFMTVU5NHZwMWpKYnp1alIxY3h2WEt2ME96cGxPa0cyZmlTWmJQMmR6X25TeHRtYS00SzV4RnA2MkthRDVXaHhEdWFNeHJRdC1Gdw?oc=5",
-      "source": "Men Today",
-      "date": "2027-01-02T07:20:00+00:00"
+      "title": "Нейросети научились определять поломку автомобиля по записи звука",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51RlAyeHd5Z3JfZ3lmZF9VZ040R3JEckR4UmFpM09RUHNaNm5ZN3RlWHdYLUJiMHZ3Tm5wdG02RDRiVE14MWtlN0xLTkthZTBRaWstdFZrMXZCZTllUkdCUWZkLUtEY3dhTDhIenMzUkQ1NzZfWlB1Vng5VdIBgAFBVV95cUxNcFFObkR2VFB0OU4tWTdEUkliVDg0ZmFZZUI4TjJEY3k4NE85OFJyWjBLbndGMmY5anJIMUFyTE91SUFDRGlXMGFDbmpzZmExTUUwUjN4bWx5cmZCNV9KakpObGZpV2FlOTQ5SmNoRlZFcmNhZE1INU0tbmVneXJrSQ?oc=5",
+      "source": "За рулем",
+      "date": "2027-01-02T15:25:00+00:00"
     },
     {
       "topic": "ai",
-      "title": "Худшие функции Telegram за всё время: мёртвые, раздражающие и вредные",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJVGZUMFZCbzBxT1JqME1GcTY1UGNmQjZKSFB3Y1RXakU1MXplNm5zSWI4dFlEbHpUUDhXY1hRYThQd0tOcnlzYUROQjh4YzFk?oc=5",
-      "source": "Код.ру",
-      "date": "2027-01-02T06:03:33+00:00"
+      "title": "Зачем ждать The Witcher 4, когда можно сделать свою? Claude Opus и UE5 позволили собрать игру за девять дней",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWXNfUGJFQS1KY2xOak50anpETl8xWkljaThXVTdNX0dFQmZKZ0VDWjBtMmJLT05tTFNJZFVQV0NLSXlES3FRMFR3WTNTQ2UwdGxwTzY0QkNjUm9CcXFSMDJMOHFEaElWc0dXdjJmTERRX1RIZkZUTU1MOWpwRzVjU0pIUm9zNFJhQWFUUFU4MzYwVHJRVHVvbm05X3Y5dzZBX1ZxVFlEQU5CQUJDbC14UHk5WmdjcW5FZVI1U1l6RmFLdTlRdm5uT3RGcXQta2s?oc=5",
+      "source": "GoHa.Ru",
+      "date": "2027-01-02T15:03:02+00:00"
     },
     {
       "topic": "ai",
-      "title": "Фейковое обновление Chrome, кража доступов к Claude Code и другие события кибербезопасности",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS2tqQ2xLaXRaX1pfWTNxUENqelp4VW1WXzRLV200ZTZ2eTZYaTN4VXFZVjNqVGRXTVg1dXpURnNSeVZGelZvT1VmYTVNY3hYNktzYXRQcmxSaF9ESXFiUGx5aGVUY1N3MGZkUEpnUXpjcWlKbzRWMmNkczV3YlpyQmRoZnp0OUtSczZLbTNQa2VPcTN0VVlPd3NDZ1NQQmwwT3MtaldxSGttNHRUNTFEa2RZUHhYMjIz?oc=5",
-      "source": "ForkLog",
-      "date": "2027-01-02T04:00:00+00:00"
+      "title": "Claude Opus 5.6 создал неофициальный ремастер Banjo-Tooie за 48 часов, использовав 16 миллиардов токенов",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTlFEWXlMZ1AtYkhZTXphUXFRVHVaeG4ySDhhSTg4NEM2TERkSVktM2FucTJJak5QNFQ2dW1oM1dBeGQ4T2tEbWNvdzBZbG1RcE8ySEVraHR1U0FuLXRzN3BZN1plMEluMDZvTGV6eWFRRHJ5STRWTE80WFo4MDlLT2NIbFBsc3FXUjFybVdXX01lUXgzeTU2UW9Tb1EtMmgxbWFwcnhwLVE0YkU1QmlaQXVuS2dzeVNJTjlzM1JjdEJzS2xrcFU3dmhpM1FnZVZKUFRRTnRsakM3QWFFNkgwaHFBS0c?oc=5",
+      "source": "Notebookcheck-ru.com",
+      "date": "2027-01-02T15:02:00+00:00"
     },
     {
       "topic": "ai",
-      "title": "Anthropic по ошибке передавала заголовки чатов Claude компании Sift",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43eDN0eWNLVV9pYU5aNmpWTUhXWWVXT3l0VU5KX05SdXVxeGkwLXRFVGJVWHNCUExaa3ZNeVNkVFh4dl9penhPb1JGNTVIQUZwQktEV3A2TG5qS09XdWxESkt5YnRBRVd2bFByWnhFMUVlLUJxU3BnMl9R?oc=5",
-      "source": "airpress.kz",
-      "date": "2027-01-02T03:49:50+00:00"
+      "title": "Anthropic ошибочно передавала названия чатов Claude в Sift",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV2tjVURlNUZmczQwUUJ1TGhzaWwzcVVGdWJHbHNKd1BLekp0Y0JLTW5RMlFaWlRHaEpwRXJ5aXhQTjhFQU9lVWE3MFBBS2hadE5qdWlqZGVmVHpOYTRjSkhFei1xM09EcjNaSEtRcFlsaVFNNVhUc2JNd3NHRFJ2QVhROHQzbTFFNmJPQmFYcXVBeU9NdzRFamdB?oc=5",
+      "source": "https://digirpt.com/",
+      "date": "2027-01-02T14:56:01+00:00"
+    },
+    {
+      "topic": "ai",
+      "title": "Pangram против трюка с Википедией, мы проверили детектор",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYWd4X3JucERRR0dGM3RCNlhjemVvQ1RCWDJiVllfRmY3QnhzSUwtLTgtWXphNm9Nc0hnX2s3LUZPSnhQb0hrZGY5eTdJSFBmME44UTJ4a2xoV3Q1NmFDMm9reXZ4VUloTUJjOXMzdElnc29WdGlDcmdPMWdnQVRCNFBxcXNpYnY2eXpQbU05eDRpcnkzbGhsVkZrOWpiT3c?oc=5",
+      "source": "Pasquale Pillitteri",
+      "date": "2027-01-02T14:53:00+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar blue: a cuánto cotizan hoy en Mendoza 2 enero 2027",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcVU0cTQtY0p5Slo5NWxBVjVhdzRka2xkLW9mdG42QWg3TDNEWEt2SURVY0dTZFcwclFoMDJ6aVhnN0RueWNPM1FEdEp1WTAtOWhXTGFIaVlncUdTUGlBdS1pQWk2ZUZpTTFlRlNBb2N1SmIzVEVpbk5QdE85YzhLUC1YZ1BkTGFYd2otbQ?oc=5",
+      "source": "Infocampo",
+      "date": "2027-01-02T14:35:04+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Euro BLUE HOY: precio y cotización de este 2 enero 2027",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4RzV0MVdzSzYxa3J0R1EzRkxlSUtsVnZmaGtkaHF6eXhSLWN0TG41S3ZuMUlwVTZWRE82MjdZTm5SNXdLYkZJRXBvRFpZRUVOOG5SNGs2aS02VWl5ZTBaVF9rSW0xajIzaHBEcTRVVGNQODVEdTV2SEV5ZzJvTzQ?oc=5",
+      "source": "Infocampo",
+      "date": "2027-01-02T14:35:03+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar blue: a cuánto cotizan hoy en Córdoba 2 enero 2027",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN05udzVxOEZkVEhHNGxSR0lhYmxwTnVRTnk3Zm1QZGJQellDLW9GcUpxN3RET2VueHZLZjAyZ21MY1dGTDRDZHpYcjgzYW50QjlqS0Z1YWttemxEMFBmSmFaaFk3OE1USzV1TTJoX3NPVXJ3OUJ4U1RfZ0h5NTVxaFd1UVVGWnZ3REgyYQ?oc=5",
+      "source": "Infocampo",
+      "date": "2027-01-02T13:10:07+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 2 de enero",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3EwZ1hDZkxDWWtFSDRsS0R4cXc2cVpsaVBMNVVqaUY4TXNFUDhwS0xxR21jN1lOQVh2LXNNYlpncFNPSzRMVGsxOVFSUTBUeEt6YkRRenZiN3Fma1ZjU1MzSS1YY3VjdWNmTmNEWXh0cWliSWw5b0dldkNoNGhwZUZyeHFRRnBucno1aUZ4MNIBlAFBVV95cUxNNkJuVWtXMDYtbTAtekpnRlU0blZfQThHQXhWV2NhMjFPNlZBeDVSdHJIcjEyblk2NVU4TkJmTWdUTW5TN2I3OVR4aU5nXzhrRTFsQjVsTzRVQkRMODNGRHlENFhNc2FZNTFRMzByUVNhUmoyN04yYmFmNWQ3Tk1tTWVBV0x3UDJaendrVmZ5MmE2bVRC?oc=5",
+      "source": "C5N",
+      "date": "2027-01-02T12:00:00+00:00"
+    },
+    {
+      "topic": "china",
+      "title": "Crecen un 137% las importaciones de autos chinos mientras cae la producción nacional",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNWkwSXR2TkJ3bi1zd1Q0NWZwRnhQWDRhaklJMzlNU1ZRTGw4OEsyd0hqTHhoM293cVpnZV9mM09zUjM1Zms4WmRxbUxwX1daaXBDRGtNWEZJZUM4SnZiU0twRW9jdTZQeWJsczJlU085WVU3MHNrU1Q4N2FEQi1LZWhBeU5fQ19CanU3U1FWVHprUVZQVHRNS1NLM3NIWFZFU3dhOXNaNE9QQ1Yxc0hJVjU4QlpGdkZsazFGaXhVY0NYUQ?oc=5",
+      "source": "Necochea Digital",
+      "date": "2027-01-02T10:35:54+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 2 de enero",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMmlTV1JTYzBiSHliMzczM0YzTWdxbWQyRnFKNFRrcGMwMzJlU1ZwWldFQWFBRFpJc1ZQSXdaMlFWU2NKRHhJdlMxSnYyQXFuWDRRUjh5aHpMZWJVWXFBM0lZa2Z0X3o0bm0tOVJlZTdheU5HaFM4R3dCSW5vbmVRNVIteWpsdjBZWGRMTFp4M3pIVmZmYTJBdjNPejNZc0RXaVFGUlJ0QlVId0tzRk5fTVlnVnN3YTdzNEFPVmx3?oc=5",
+      "source": "La Nación",
+      "date": "2027-01-02T10:01:00+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar BLUE HOY: a cuánto cotiza el 2 enero 2027",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX2VMcmRRUm12alhUaUFyN1VoSXJoQ0YyT0RBOXgxVzJEWXBhQkwyVXozOUFseVVYNDFqZlRFbkd1YWxsR3N3Z1hYN1ctbFBWWUQ4WlNieU1MeEF1QnZLOU83X3dTUlRKU2Jkc2ZiNWFEcXZJQzNrQ2RzNWhnLWp0Wm1n?oc=5",
+      "source": "Infocampo",
+      "date": "2027-01-02T10:00:23+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "DÓLAR BLUE HOY: a cuánto cotiza este SÁBADO 2 de ENERO",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUWxFUlRmMkppUzVKVmliTzRyaWczN0l0dURaTnBTbzVUaktNSWgzSkZDNFVmT1REWk43RGRseEtzbFF2UFh2THVMWGJYQnE4YmZCV3dZVlAtWUdfX3dpRnFNbDRCWGZuanp0QjBXaTBHQUdEYXduSGdLQW0zelBQSUZxMUx5bldybnVONVlaMFVwTFRyQmhnanM3dU5sZ9IBuAFBVV95cUxQNFRxR0pKYjItaXk2N2Zwa2tVZW1PUjFFcGM1ak0tM09HYl84VGRGVFIzTl9peEt6Rmd2QmllbXQyU2poM2t6ZVpFZF9xTEZ5VVFWRlZ1WjI4T1JaaHN1N0pVNU8wR2lJd25TenF0WjdFUnJhd0hKNUlVWUdzMUNHSnVjVTBjTGYtWnpMaEFRU2lacUVMVE54R2dSZlJyTFNIQkVJbHM0bm1MTG1fN3cwSnp6Z214QWNX?oc=5",
+      "source": "El Cronista",
+      "date": "2027-01-02T03:08:36+00:00"
+    },
+    {
+      "topic": "ar",
+      "title": "Dólar MEP",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Wb0RzNUpBeXk2YjNfS09WSUJyQk1Jbm9CZkRXWlVvU2V5MkZ6OFJWZGN1b25ZUGlISGJDa3hfQlNES3hfNE9lQjFBdHVIdEFjdDQ0TWhrMGI2YTllaWlscGxSTDQ?oc=5",
+      "source": "El Cronista",
+      "date": "2027-01-02T03:04:00+00:00"
     },
     {
       "topic": "ml",
@@ -90,67 +153,11 @@
       "date": "2027-01-01T21:54:00+00:00"
     },
     {
-      "topic": "ar",
-      "title": "Dólar hoy, viernes 1 de enero: el blue a $1.715 y el oficial a $1.655",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmRkT05LOGM1cldYMU5SaVAzNGNjMFVqak5mTUh1TXVqV3FiSHZhc1A0b05PZDdyakVTVWp6MktlUHhjeHgtTGQydlRRMUgyUkROcmUzZXRGcHg3Q3FUX1VwM3RyeHl6Vl9DYjVVVEQzNGQ0MmFfaE9ObnZ6c2VHWTRJSVNmMFRNb3ZUbHBwdkxfczBrY3pWMmFDdFJ1SzlVTmFoU0kyOUYxZHlLQlJQTEVQallXY2JsNWU3cFlR0gHDAUFVX3lxTE5uZDJFQzhobDg4VGlzNG4tV1dXb0Y1LTJmQ0NDbHotblBUMlRUb1R6aFMtWHpoc2ItSVFkRDNERWtibXVaNlliNWtKQ2QwaWZ1dS1ZSzJGSVRzRTUtR0FQaXRtem5MUm1PeV81ZHFndXlvdm5sbGRBbU5jb0lhNHI1WGhyTVc4SkRsSzhTUkczbXMxUW16SVhrQWRPRUsyaURRVjZJTV9aaHBjNXI5QjduemV6VjhaOVExeThuYk14TXdmdw?oc=5",
-      "source": "NoticiasNQN",
-      "date": "2027-01-01T19:40:05+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Dólar, inflación, empleo y riesgo país: las cinco variables que marcarán la economía argentina en 2027",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcVl0UDZSSk9XWk5PT05YZ3RIcUxjSmx0OTZuSGxtaUdya09QUHlyRlhhWUcyQnFGeVFrZ25wcU96cWVFekNFTlJVVnY5enRiVW9nREtNMk14M2ZUOXZTSUZJTWdPXy1ZX2VELUtoTUNwNVZxczhLQVh0Uk5uVVZINFJWRElzN2VJYXJHQmFUNVh4MUxIODB2bGhCdFZLX0hSS3RzUEY4dFluNUlfMEt5YWc0V19KY2hFcTJ5TElIOXpYSzdremtiZ0FoVExnY3c?oc=5",
-      "source": "QZ | Noticias",
-      "date": "2027-01-01T19:06:49+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Euro BLUE HOY: precio y cotización de este 1 enero 2027",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5ZXdFT3g3SGlnZG9JZ2NYdnFYSTFHS29qelFSMV9NQTkwNE1ZSEpTSUhtTE1NeThmbEtLU1pNZGFRd2M2NEp0czktaldhczNTQUg4WVUydXNlYWhuUDZQR0EyNV9YNnlCanJXTTZKdmV5OWF4SFJURmp6NU1sNWs?oc=5",
-      "source": "Infocampo",
-      "date": "2027-01-01T14:35:07+00:00"
-    },
-    {
       "topic": "ml",
       "title": "Cómo decide el algoritmo de Mercado Libre qué pymes salen primero en la app",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMDhfOVF0RDE4RjlUbmJjOFpjaUhzQzdsOEZJNHdmbUlUaVMxc3NkUTlpN3R0LTdnclh6eU04Y19DczNCeC1aODNYSzRtYXNXWUV6ME9fbkYwekw3RTJWU0Y4RUJBNUFqRVdmZHVVTlF2TE9NUUs5VVd0YU44dlNLdmxCNnFwbmh4eXlrdnVaS2xmbGFabTFQT2FNeVB3R3NXRmpKdnRrVm4tVXhmaFBTVmJURmxCVlnSAbwBQVVfeXFMTXk0TjBWOHRGakdickp3dUVic0thZmduZ3dGQUJ6eFI4bi10d253QzFzYmxqaU9Pd01oN1dSUVJJTUI4dlphMUhIUmV4VnpnWWJlSTJtbXh6SHJmUC1UdzcxcjhsbEpuNFZMNS1uV2UyTFM3VlVZbE83U1NRYm1nRkF3RUpWTUwtbHhnbDFWOTVLMHJXR2FVWUt3Z2psalFoaXg4MEUteE5odDVwVzAtTm54ZmkyTGtNQVN0REY?oc=5",
       "source": "iProUP",
       "date": "2027-01-01T14:00:00+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Milei enfrenta dólar, inflación y empleo en año electoral",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tb0tjc20ybUttRDJjZWNYdW0tSkxwbjJxZEcza0tjWVQ1dVUwWk8wNmFNSW1HZFlLOTFiV25PVFBhSnJQbnlQMUdQLWg?oc=5",
-      "source": "Mnews diario digital",
-      "date": "2027-01-01T13:44:32+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 1 de enero",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd24wdEFzaWhfTWw0ZGxhaWdqcHZLZDNsM3Rpdm5wTm9kNkpSQ3B3V0g1c0dtbENwR3ZXNDhIRnkxYmtWZXpQM1E1czhOdGhKdGRNeVBBcEVNQnJjbVkwUHlvUkk0bDhuenpNWjBjUnB2MmNBdHAxejAtLWFUQTRVUVEwenBkekp4YlJ2SWpUY9IBlAFBVV95cUxQUTZkcW8ycG9QbVFrc0dETHVDaTgwZUtueHltX1VNZE95TFVVenFZTXVQVGJOU2RoOG5WZG5zWkxLQ1pFUUNvQVoyb0swRU9hVEJKZmhoVFQ1UFlhX0R5WE9UYkc0MHNWTl9KUmMtckhmTG1vY3BWNUVoUUFQOGlmRzlmclRiNmJ5eEpUc1NTR1A1VjZm?oc=5",
-      "source": "C5N",
-      "date": "2027-01-01T12:08:00+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "El valor del dólar y la inflación que esperan los empresarios para diciembre 2026",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUmgtUTh1bjVaaGtZWG92Q1hYRGJEVERpMno5VDd2MG1kbmlvaDJvdnRSSGRiWkk4NjJHZzV4TkUtS2MwM1pYMF9WUkxfbWVXXzlTMkFnd0FIc09IRkd6NGZmRGstaFdGcVhkbGdfVU1FNGM4TG5hT1J3bFhQZWhIZ3lUUm5wMXlkMk5ralFwUnhIQ0l3ZHRkZVBxVlo4QzF1Nk9PeDBaYTNsZ0ZueTZPMy1kcUxvSEdKd2Q1X0hZUHVtWThfV2Fz0gHMAUFVX3lxTFA4cnk5aW12UU9Ub0x6X2VURW9qYVRUcXZCS1pTQWxZYWVBdEZheEQyNTBvZWtheFJZNUJjRmFXRXMtOGZidHRRSUpGdDVIYzQ4SzZPRWh1YUR3cjFIWmdDYTVHUm9STlVaa1VTVGZ0eXZQT0tMZFJuQk1mZ0dlZVpXY0I5bUJXTElJaGt1YjY5cndTV2ZCMDh5QnhEYUFXNnVzVVd2cm5MdE9lMlRwR0pfay0zX2kxLXFKV0xhVVJKQnptQTlpUlBnczJ0ZQ?oc=5",
-      "source": "iProfesional",
-      "date": "2027-01-01T11:44:37+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Argentina: dólar blue hoy a cuánto cotiza este viernes 01 de enero",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSTNNUElPZmVHQmw4WWRUaXc4OExoVXhrLUM4cWZFQ0MtdE9jZy0waWRLYkltbE9WVThrbUkwcC1QRlNWZDJQV2dZUl8tdHdLTlRMSktMbm02bGJIWU9lSFA2UzdmbGVWWjZqaS01Y3BUcVdxZ3ZBYWdmRTRBUjhqVjVnZVFYbXVSUWdtQUxIX0hiSlhGRzJ5N1ZIVkk4S19IRFBKeUpXbzRKX1JDczBzRHNR?oc=5",
-      "source": "RPP Noticias",
-      "date": "2027-01-01T10:59:39+00:00"
-    },
-    {
-      "topic": "ar",
-      "title": "Dólar BLUE HOY: a cuánto cotiza el 1 enero 2027",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWmNWTG5SZnJLemF1LXZ2aWc5d2NGR3ZqRlJoM2kyNWs0LW5oM215aTI2WlpIZ2lkZnI4dHlaa284cmNEZFlhbXh4RDNEdG55MFBVSU94RXVmM0xmaG1rQW9pbGNlSXJLYlR5VFFLaFA4a0lXcXNHUHlMZDYzT0NFYkJR?oc=5",
-      "source": "Infocampo",
-      "date": "2027-01-01T10:09:39+00:00"
     },
     {
       "topic": "china",
@@ -193,20 +200,6 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZzA3dUo2N2hKLWlLd3ZDT01qemVXU3RIOUstSFlWYk5ic3h3blFNLVlFTHJ2Y0tLMWJqekpJRnp1eWRmaTgyaDJxVkFWNUMtUm1pMWpzZWY5VWJKMmM1d3ZtVFgtRGxMRU1nMU1qNW9YYzVjdzZKQ2IxOHFNa09ORm9mYw?oc=5",
       "source": "El Universal",
       "date": "2026-12-31T11:45:00+00:00"
-    },
-    {
-      "topic": "ml",
-      "title": "Visión Misionera 2027 | Mercado Libre prevé inaugurar su centro logístico en Garupá a principios de 2027 y proyecta generar hasta 1.500 empleos indirectos",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXVwa0FRXzY5X3RTSkZSY3ZkTWwzTTVSakxqS2otNUEyYzlwbDlIbkJXZWZxWXBNeXNlVndPSFlUU0w1cW5wTHVHMDlwWlFRX285LTU2Z0NkMEhfcjJnS2hsS0E4QVlkTHU2RUtZTEFiTENRMlBVOUdxRWVMMGFLRmc3THhQSVVKRHVjNzV0ZEFhNlRNa3c2aFhvVC1SYjJyYnN0UWZwVWZxWTJNZVFQTEVKR0ZhaUI4REo0?oc=5",
-      "source": "MisionesOnline",
-      "date": "2026-12-30T14:43:37+00:00"
-    },
-    {
-      "topic": "ml",
-      "title": "Galperin le paga a Espinoza una sobre tasa de más de 300 millones por mes para operar en La Matanza",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMXdSbGZsNDBiQUlsME5raHQ5dW9uSFFKa2JhWHd5MW84ZW1nejJYNl9ZbXdZcUNFRUlWQWFISWkxaXN2OVVkZ1Q5bGpDWGk0MWw0cWV5UFllSGlpOGhyTnp0QVJtUndFLUNfWEM0eWFIOVdrUlpBV0YzN0FxY2Vtd0VOVndNaWtJVFp3dFR6RW5lSjlVZkRfVDBad2Q1Vzhla0tYZ3AycW1ZTUtnVUxpTnNLdlEzSU1INlh1aFlsZG0zVzRZeXhub3NsTmZUaUpnNGJGSWMtMFY3R28?oc=5",
-      "source": "Semanario de Junín",
-      "date": "2026-12-30T14:07:17+00:00"
     }
   ]
 }
